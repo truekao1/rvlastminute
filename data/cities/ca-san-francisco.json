@@ -1,0 +1,307 @@
+{
+  "slug": "ca-san-francisco",
+  "city": "San Francisco",
+  "citySlug": "san-francisco",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "San Francisco Bay Area depots, including Millbrae, San Mateo, San Leandro, Hayward, Newark, Dublin, Concord and San Jose — none of the big-brand depots are inside San Francisco city limits",
+  "lastUpdated": "2026-11-28",
+  "intro": "These San Francisco Bay Area listings were checked on operator-owned depot or rental pages on November 28, 2026. None of the big-brand depots we verified sit inside the city itself: roadsurfer is in Millbrae next to SFO, Cruise America has depots in San Mateo and Newark, Road Bear is in San Leandro near OAK, Travellers Autobarn is in Hayward, and El Monte RV’s San Francisco branch is in Dublin. Two independents, Live 2 RV in Concord and BayCampr in San Jose, round out the list. Winter is the hard part for a last-minute weekend: El Monte RV is closed most Sundays and Road Bear most Saturdays until March 15, and the only Sunday openings published this season are El Monte RV’s four exception dates (11/29, 12/20, 12/27 and 1/3). Hours and one-way flags are copied from each operator’s page; seasonal tables are noted where published. This is a starting sample of verified depots, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. If a price appears, it is labeled as listed on a date.",
+  "listings": [
+    {
+      "name": "Cruise America — San Francisco (Newark)",
+      "area": "Newark, East Bay (near the Dumbarton Bridge)",
+      "address": "5623 John Muir Drive, Newark, CA 94560",
+      "phone": "(510) 661-6719",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/california/san-francisco-newark",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/san-francisco-newark",
+      "hours": {
+        "monday": "8:30 AM – 5:00 PM",
+        "tuesday": "8:30 AM – 5:00 PM",
+        "wednesday": "8:30 AM – 5:00 PM",
+        "thursday": "8:30 AM – 5:00 PM",
+        "friday": "8:30 AM – 5:00 PM",
+        "saturday": "9:00 AM – 4:00 PM",
+        "sunday": "Closed",
+        "notes": "These day fields are the rental hours the official San Francisco (Newark) page publishes for Oct 11 – Apr 4. For Apr 6 – Oct 10 the same page lists Mon–Sat 8:00 AM – 5:00 PM, Sunday closed. The page lists this depot as an RV Sales and Rental Center; sales hours are listed separately."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "offersNotes": "The location page’s FAQ says Cruise America offers one-way rentals between locations (additional fees may apply) and offers pet-friendly RV rentals, with rules to keep pets secure and not leave them alone in the RV on hot days. Delivery is not mentioned.",
+      "visitNotes": "The official page lists 30-foot Large, 25-foot Standard and 21-foot Compact motorhomes in this depot’s rental inventory. The page suggests BART from SFO to Fremont Station, then a short rideshare or taxi.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America San Francisco (Newark) location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/california/san-francisco-newark"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Cruise America — San Mateo (Peninsula Rentals)",
+      "area": "San Mateo, on the Peninsula south of SFO",
+      "address": "1899 S Norfolk St., San Mateo, CA 94403",
+      "phone": "(650) 577-9201",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/california/san-mateo",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/san-mateo",
+      "hours": {
+        "monday": "9:00 AM – 4:00 PM",
+        "tuesday": "9:00 AM – 4:00 PM",
+        "wednesday": "9:00 AM – 4:00 PM",
+        "thursday": "9:00 AM – 4:00 PM",
+        "friday": "9:00 AM – 4:00 PM",
+        "saturday": "9:00 AM – 4:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours on the official San Mateo page, checked November 28, 2026: Monday–Saturday 9:00 AM – 4:00 PM, Sunday closed. The page lists the depot as “Peninsula Rentals RV Rental Center.” No seasonal table is published on this page."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The San Mateo location page we checked did not state one-way, pet or delivery rules for this depot, so those flags are left off. Ask about all three when you book.",
+      "visitNotes": "The official page lists 30-foot Large and 25-foot Standard motorhomes in this depot’s rental inventory.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America San Mateo location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/california/san-mateo"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "El Monte RV — San Francisco (Dublin)",
+      "area": "Dublin, Tri-Valley (East Bay)",
+      "address": "6301 Scarlett Ct., Dublin, CA 94568",
+      "phone": "(925) 803-0331",
+      "website": "https://www.elmonterv.com/rv-rental-locations/san-francisco-california",
+      "bookingUrl": "https://www.elmonterv.com/rv-rental-locations/san-francisco-california",
+      "hours": {
+        "monday": "9:00 AM – 4:00 PM",
+        "tuesday": "9:00 AM – 4:00 PM",
+        "wednesday": "9:00 AM – 4:00 PM",
+        "thursday": "9:00 AM – 4:00 PM",
+        "friday": "9:00 AM – 4:00 PM",
+        "saturday": "9:00 AM – 4:00 PM",
+        "sunday": "Closed most Sundays until Mar 15 (open 9:00 AM – 4:00 PM on 11/29, 12/20, 12/27 and 1/3)",
+        "notes": "These day fields are the branch hours the official San Francisco rental page publishes for Oct 1 – Mar 31 (daily 9:00 AM – 4:00 PM), with the page’s note that the branch is closed on Sundays from November 1 through March 15 except 11/29, 12/20, 12/27 and 01/03. For Apr 1 – Sep 30 the page lists Mon–Fri 8:00 AM – 5:00 PM, Saturday 8:00 AM – 5:00 PM by appointment only, and Sunday 8:00 AM – 4:00 PM. Standard weekday pickup is after 1:00 PM; drop-off is before 10:00 AM. After-hours pickups are not offered. The branch is closed on New Year’s Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas Day."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "El Monte RV’s official one-way rentals page gives picking up in San Francisco and dropping off in San Diego as a one-way example. Confirm the route and any fee when you book. Pets and delivery are not stated for this branch.",
+      "visitNotes": "The branch page says it is 39.2 miles from SFO and 20.0 miles from OAK. All drivers must be present at pickup.",
+      "feeNotes": "As listed on 2026-11-28: $1,500 security deposit due at pickup by credit card in the primary renter’s name; late returns are charged the time-slot difference plus $50 per additional hour.",
+      "sources": [
+        {
+          "label": "El Monte RV San Francisco branch page",
+          "url": "https://www.elmonterv.com/rv-rental-locations/san-francisco-california"
+        },
+        {
+          "label": "El Monte RV one-way rentals page",
+          "url": "https://www.elmonterv.com/one-way-rv-rentals"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Road Bear RV — San Francisco (San Leandro)",
+      "area": "San Leandro, East Bay (about 3.6 miles from OAK)",
+      "address": "420 San Leandro Blvd, San Leandro, CA 94577",
+      "phone": "+1 (510) 564-4444",
+      "website": "https://www.roadbearrv.com/rv-rental-locations/san-francisco-california",
+      "bookingUrl": "https://www.roadbearrv.com/rv-rental-locations/san-francisco-california",
+      "hours": {
+        "monday": "9:00 AM – 4:00 PM",
+        "tuesday": "9:00 AM – 4:00 PM",
+        "wednesday": "9:00 AM – 4:00 PM",
+        "thursday": "9:00 AM – 4:00 PM",
+        "friday": "9:00 AM – 4:00 PM",
+        "saturday": "Closed most Saturdays until Mar 15 (open 9:00 AM – 1:00 PM on 11/28, 12/19, 12/26 and 1/2)",
+        "sunday": "Closed",
+        "notes": "These day fields are the branch hours the official San Francisco location page publishes for Oct 1 – Mar 31: Monday–Friday 9:00 AM – 4:00 PM, Saturday 9:00 AM – 1:00 PM but closed on Saturdays from November 1 through March 15 except 11/28, 12/19, 12/26 and 01/02, Sunday closed. For Apr 1 – Sep 30 the page lists Mon–Fri 8:00 AM – 5:00 PM and Saturday 8:00 AM – 1:00 PM by appointment only, Sunday closed. Pickup is after 1:00 PM (standard weekday pickup 1–4 PM); drop-off is before 10:00 AM. Closed on major holidays."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "Road Bear RV’s official one-way deals page lists San Francisco as a pick-up and drop-off location. Confirm the route and any fee when you book. Pets and delivery are not stated for this branch.",
+      "visitNotes": "The page offers shuttle transfers from select SFO-area hotels, by request only, booked through online check-in at least 31 days before the rental. It lists the branch as 14.0 miles from SFO.",
+      "feeNotes": "As listed on 2026-11-28: no prepaid cleaning fee, but at least $500 is charged at drop-off if cleaning is needed (as high as $3,000); late returns are charged the time-slot difference plus $50 per additional hour.",
+      "sources": [
+        {
+          "label": "Road Bear RV San Francisco location page",
+          "url": "https://www.roadbearrv.com/rv-rental-locations/san-francisco-california"
+        },
+        {
+          "label": "Road Bear RV one-way deals page",
+          "url": "https://www.roadbearrv.com/rental-deals/one-ways"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Travellers Autobarn — San Francisco (Hayward)",
+      "area": "Hayward, East Bay near I-880",
+      "address": "1997 W Winton Avenue, Hayward, CA 94545",
+      "phone": "1-800-469-4790",
+      "website": "https://www.travellers-autobarnrv.com/rv-rental-locations-usa/san-francisco",
+      "bookingUrl": "https://www.travellers-autobarnrv.com/rv-rental-locations-usa/san-francisco",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "9:00 AM – 5:00 PM",
+        "sunday": "Closed",
+        "notes": "The official San Francisco branch page lists Monday to Saturday 9:00 AM – 5:00 PM and closed Sundays and public holidays. Pickup is listed as 10:00 AM – 4:00 PM and returns as 9:00 AM – 3:00 PM, Monday to Saturday. The page says contactless pickup outside normal office hours can be arranged by phone."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The branch page’s FAQ says you can book a one-way campervan rental from San Francisco to the Los Angeles or Las Vegas depots. Pets and delivery are not stated.",
+      "visitNotes": "Campervans, not large motorhomes: the page lists the MiniVan, Chubby, Beeva, Kuga and Hi5 models. Minimum rental period is listed as 4 to 10 days depending on van and season.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Travellers Autobarn San Francisco branch page",
+          "url": "https://www.travellers-autobarnrv.com/rv-rental-locations-usa/san-francisco"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "roadsurfer — San Francisco (Millbrae)",
+      "area": "Millbrae, next to SFO",
+      "address": "200 El Camino Real, Millbrae, CA 94030",
+      "website": "https://roadsurfer.com/rv-rental/usa/california/san-francisco/",
+      "bookingUrl": "https://roadsurfer.com/rv-rental/usa/california/san-francisco/",
+      "hours": {
+        "monday": "Open — clock times not published",
+        "tuesday": "Open — clock times not published",
+        "wednesday": "Open — clock times not published",
+        "thursday": "Open — clock times not published",
+        "friday": "Open — clock times not published",
+        "saturday": "Open — clock times not published",
+        "sunday": "Closed",
+        "notes": "The official San Francisco station page publishes the Millbrae address but not a clock-hours table. roadsurfer’s official prices page, checked the same day, says vehicles can be collected or returned Monday to Saturday and are not released or accepted on Sundays and public holidays, with a fee for collection before 2 PM or return after 11 AM. Choose a time during booking and confirm with the station."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The station page describes one-way rentals from San Francisco to other roadsurfer stations in North America, including Los Angeles, Las Vegas, Phoenix, Salt Lake City, Seattle, Denver and Miami. Pets and delivery are not stated.",
+      "visitNotes": "The page lists Class C cabover and Class B camper vans for this station. It does not cache live availability; check dates on the booking page.",
+      "feeNotes": "As listed on 2026-11-28: the station page says the one-way rental fee starts at $349 and is applied during booking. Confirm the current fee for your route.",
+      "sources": [
+        {
+          "label": "roadsurfer San Francisco station page",
+          "url": "https://roadsurfer.com/rv-rental/usa/california/san-francisco/"
+        },
+        {
+          "label": "roadsurfer prices and pickup-hours page",
+          "url": "https://roadsurfer.com/rv-rental/prices/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Live 2 RV — Concord",
+      "area": "Concord, Contra Costa County (East Bay)",
+      "address": "4030 Folsom Ct., Concord, CA 94520",
+      "phone": "(925) 329-1216",
+      "website": "https://www.live2rv.com/",
+      "bookingUrl": "https://www.live2rv.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official site lists the address and phone but does not publish office or pickup hours. Call to arrange a pickup time."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "Independent San Francisco Bay Area RV rental company. The home page does not state one-way, pet or delivery terms, so those flags are left off.",
+      "visitNotes": "The home page lists kitchen gear, camping chairs and a folding table as included, with bedding, bike rack, barbecue and propane refill as quoted add-ons.",
+      "feeNotes": "As listed on 2026-11-28: interior cleaning on return $95–$300; roadside assistance $13–$15 daily; windshield protection $30–$40; interior damage protection $69.",
+      "sources": [
+        {
+          "label": "Live 2 RV home page",
+          "url": "https://www.live2rv.com/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "BayCampr — San Jose",
+      "area": "San Jose (South Bay, Almaden area)",
+      "address": "18750 Annie Ln, San Jose, CA 95120",
+      "phone": "408-982-7576",
+      "website": "https://www.baycampr.com/",
+      "bookingUrl": "https://www.baycampr.com/booknow",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The booking page publishes standard pickup 1:00 PM – 4:00 PM and return 9:00 AM – 12:00 PM, without saying which days. Early pickup or late return may be available for a fee at checkout."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": true,
+        "delivery": true
+      },
+      "offersNotes": "The booking page says some BayCampr rentals are pet-friendly; check the individual RV listing for pet policies and fees. The home page says it can deliver an RV and set it up on-site for events. One-way rentals are not mentioned.",
+      "visitNotes": "Independent local rental business with motorhomes and travel trailers. Motorhome rentals include 150 miles per day; travel trailers have unlimited miles.",
+      "feeNotes": "As listed on 2026-11-28: extra miles $0.49/mile for the first 500 additional miles, then $0.59/mile.",
+      "sources": [
+        {
+          "label": "BayCampr booking page (pickup times, pets, mileage)",
+          "url": "https://www.baycampr.com/booknow"
+        },
+        {
+          "label": "BayCampr home page (event delivery)",
+          "url": "https://www.baycampr.com/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-28"
+    }
+  ]
+}
