@@ -1,0 +1,316 @@
+{
+  "slug": "ma-boston",
+  "city": "Boston",
+  "citySlug": "boston",
+  "state": "MA",
+  "stateName": "Massachusetts",
+  "focus": "Greater Boston depots outside the city: Worcester, Boylston, Sterling, Bellingham, Acton, Lawrence and Merrimac in Massachusetts, plus North Hampton, New Hampshire — no big-brand RV depot we verified is inside Boston itself",
+  "lastUpdated": "2026-11-29",
+  "intro": "These Greater Boston listings were checked on operator-owned pages on November 29, 2026. None of the depots we verified is inside Boston: Cruise America rents from agent locations in Worcester, Bellingham and Lawrence and from Ocean Breeze RV in North Hampton, New Hampshire; Fuller RV in Boylston and Flagg RV in Sterling are independent fleets in Central Massachusetts; North Shore RV Rentals is in Merrimac; and Walden Campervans rents campervans from Acton. El Monte RV does not list a Boston depot on its own site. Winter is the hard part for a last-minute weekend: every Cruise America depot here is closed Sundays, Flagg is closed both weekend days and has multi-night minimums, and North Shore is by appointment only from November 1 to April 20. Fuller RV publishes Saturday and Sunday hours and says same-day rentals are possible if inventory allows. Peer-to-peer platforms such as RVshare and Outdoorsy show live local inventory; we link to them instead of copying listings.",
+  "listings": [
+    {
+      "name": "Cruise America — Boston (Worcester)",
+      "area": "Worcester, about 45 miles west of Boston",
+      "address": "156 SW Cutoff, Worcester, MA 01604",
+      "phone": "(774) 420-2031",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-worcester",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-worcester",
+      "hours": {
+        "monday": "10:00 AM – 5:00 PM",
+        "tuesday": "10:00 AM – 5:00 PM",
+        "wednesday": "10:00 AM – 5:00 PM",
+        "thursday": "10:00 AM – 5:00 PM",
+        "friday": "10:00 AM – 5:00 PM",
+        "saturday": "10:00 AM – 3:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official Boston (Worcester) page. The page lists the depot as an RV Rental Center at MetroWest Auto Sales."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The location page we checked did not say anything about one-way or pet rules for this depot, so those flags are left off. Ask about both when you book.",
+      "visitNotes": "The official page lists 30-foot Large, 25-foot Standard and 21-foot Compact motorhomes in this depot’s rental inventory.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America Boston (Worcester) location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-worcester"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Cruise America — Boston (Bellingham)",
+      "area": "Bellingham, southwest of Boston near I-495",
+      "address": "1114 S Main Street, Bellingham, MA 02019",
+      "phone": "(508) 505-9079",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-bellingham",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-bellingham",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "9:00 AM – 1:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official Boston (Bellingham) page. The page lists the depot as an RV Rental Center at Speedway Auto Repair."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The location page we checked did not say anything about one-way or pet rules for this depot, so those flags are left off. Ask about both when you book.",
+      "visitNotes": "The official page lists 30-foot Large and 25-foot Standard motorhomes in this depot’s rental inventory.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America Boston (Bellingham) location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-bellingham"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Cruise America — Boston (Lawrence)",
+      "area": "Lawrence, Merrimack Valley north of Boston",
+      "address": "637 Andover Street, Lawrence, MA 01843",
+      "phone": "(978) 258-7583",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-lawrence",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-lawrence",
+      "hours": {
+        "monday": "8:30 AM – 4:30 PM",
+        "tuesday": "8:30 AM – 4:30 PM",
+        "wednesday": "8:30 AM – 4:30 PM",
+        "thursday": "8:30 AM – 4:30 PM",
+        "friday": "8:30 AM – 4:30 PM",
+        "saturday": "8:00 AM – 3:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official Boston (Lawrence) page. The page lists the depot as an RV Rental Center at Castaway Realty."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The location page we checked did not say anything about one-way or pet rules for this depot, so those flags are left off. Ask about both when you book.",
+      "visitNotes": "The official page lists 30-foot Large and 25-foot Standard motorhomes in this depot’s rental inventory.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America Boston (Lawrence) location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/massachusetts/boston-lawrence"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Cruise America — North Hampton, NH",
+      "area": "North Hampton, New Hampshire, on the Seacoast north of Boston",
+      "address": "121 Lafayette Rd, North Hampton, NH 03862",
+      "phone": "(603) 964-0050",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/new-hampshire/north-hampton",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/new-hampshire/north-hampton",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "9:00 AM – 2:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official North Hampton page. The page lists this depot as an RV Sales and Rental Center at Ocean Breeze RV; sales hours are listed separately."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The location page we checked did not say anything about one-way or pet rules for this depot, so those flags are left off. Ask about both when you book.",
+      "visitNotes": "The official page lists 30-foot Large, 25-foot Standard and 21-foot Compact motorhomes in this depot’s rental inventory. It is in New Hampshire, not Massachusetts; we include it because it is one of the closest Cruise America depots to Boston’s North Shore.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America North Hampton, NH location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/new-hampshire/north-hampton"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Fuller RV Rentals & Sales — Boylston",
+      "area": "Boylston, Central Massachusetts (Route 140), near Worcester",
+      "address": "150 Shrewsbury St (Route 140), Boylston, MA",
+      "phone": "(508) 869-2905",
+      "website": "https://www.fullerrv.com/",
+      "bookingUrl": "https://www.fullerrv.com/",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "11:00 AM – 4:00 PM",
+        "sunday": "12:00 PM – 4:00 PM",
+        "notes": "Hours of operation as published on the home page. The site lists the street address without a ZIP code. The home page says the company is available by phone 24/7 for customer questions."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": true
+      },
+      "offersNotes": "The FAQ says Fuller offers one-way rentals for moves (you drive to your destination and Fuller picks the unit up, or the reverse), with the cost included in the estimate. It allows pets for an extra charge, and offers delivery, set-up and pick-up as well as chauffeur-driven service.",
+      "visitNotes": "Family-owned independent fleet. The FAQ lists Class A, Class B+, Class B and Class C motorhomes plus travel trailers, a fifth-wheel and a toy hauler; units range from 21 to 38 feet per the home page. The FAQ says same-day rentals are possible if inventory allows, the minimum rental is 1 day, renters must be at least 25, and an orientation of 1 to 3 hours is mandatory.",
+      "feeNotes": "As listed on 2026-11-29 in the FAQ: vehicle prep $80 in season (June–September) and $180 off season; mandatory insurance $29.95 per day; Massachusetts tax 6.25%; 100 free miles per day on motorhomes; pets $200 per pet (dog weight limit 40 lbs); security deposits $500–$2,600 depending on the unit.",
+      "sources": [
+        {
+          "label": "Fuller RV home page (hours, address, fleet)",
+          "url": "https://www.fullerrv.com/"
+        },
+        {
+          "label": "Fuller RV FAQs",
+          "url": "https://www.fullerrv.com/faqs.htm"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Flagg RV Rentals — Sterling",
+      "area": "Sterling, Central Massachusetts, north of Worcester",
+      "address": "145 Greenland Rd, Suite #1, Sterling, MA 01564",
+      "phone": "774-813-5892",
+      "website": "https://www.flaggrvrentals.com/",
+      "bookingUrl": "https://www.flaggrvrentals.com/",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the home page. The FAQ says pick-up is after 1 PM on the departure day (earlier may be arranged) and returns are before 10 AM."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "offersNotes": "The FAQ allows a small dog up to 40 lbs with a pet fee and a pet addendum. One-way rentals and delivery are not mentioned.",
+      "visitNotes": "Independent fleet of Class C motorhomes and travel trailers. The FAQ says the minimum rental is 7 nights from May 24 to September 15 and 4 nights in the off-season, and winter rentals are possible with the units winterized. Not a fit for a same-weekend two-night trip.",
+      "feeNotes": "As listed on 2026-11-29 in the FAQ: 24’ Class C from $207/night, 30’ Class C from $239/night, travel trailers from $144/night (rates vary by season); $49 preparation fee; $12/night pet fee; $139 winter de-winterizing fee; first 100 miles per day free; $2,000 security deposit at pick-up.",
+      "sources": [
+        {
+          "label": "Flagg RV Rentals home page (address, rental hours)",
+          "url": "https://www.flaggrvrentals.com/"
+        },
+        {
+          "label": "Flagg RV Rentals FAQs",
+          "url": "https://www.flaggrvrentals.com/faqs"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "North Shore RV Rentals — Merrimac",
+      "area": "Merrimac, North Shore / Merrimack Valley, on Route 110 off I-495",
+      "address": "123 W. Main Street, Merrimac, MA 01860",
+      "phone": "978-395-7789",
+      "website": "https://northshorervrentals.com/",
+      "bookingUrl": "https://northshorervrentals.com/contact/",
+      "hours": {
+        "monday": "10:00 AM – 4:00 PM",
+        "tuesday": "10:00 AM – 4:00 PM",
+        "wednesday": "10:00 AM – 4:00 PM",
+        "thursday": "10:00 AM – 4:00 PM",
+        "friday": "10:00 AM – 4:00 PM",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "Office hours as published on the contact page. Rental pickup is Monday–Friday 1–4 PM and weekends by appointment; drop-off is by 11 AM. The same page says off-season (November 1 – April 20) is by appointment only, which applies tonight."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": true
+      },
+      "offersNotes": "The FAQ says dogs are allowed (not cats) for a per-dog charge, and that the company will deliver, set up and pick up at a campground (extra cost and restrictions apply). One-way rentals are not mentioned.",
+      "visitNotes": "Family-owned business renting pop-up campers, travel trailers and Class C motorhomes (22-, 24- and 28-foot Thor Chateau units listed). EZ Pass is included on the motorhomes, per the motorhome page.",
+      "feeNotes": "As listed on 2026-11-29: motorhome 3-night rentals $765–$825 with additional nights $255–$275, $55 prep fee, $1,000 security deposit, 100 free miles per day (motorhome page says $.35/mile after; the FAQ says $.30/mile); $60 per dog per rental; $45 tank-dump fee.",
+      "sources": [
+        {
+          "label": "North Shore RV Rentals contact page (hours)",
+          "url": "https://northshorervrentals.com/contact/"
+        },
+        {
+          "label": "North Shore RV Rentals FAQ",
+          "url": "https://northshorervrentals.com/faq/"
+        },
+        {
+          "label": "North Shore RV Rentals motor home page",
+          "url": "https://northshorervrentals.com/motorhome_rentals/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Walden Campervans — Acton",
+      "area": "Acton, about 25 miles west of Boston",
+      "address": "115 River Street, Acton, MA",
+      "phone": null,
+      "website": "https://www.waldencampervans.com/",
+      "bookingUrl": "https://www.waldencampervans.com/book-now",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The site publishes a standard pickup time of 1 PM (rates page: 1–3 PM) and return by noon, with an add-on for pickup as early as 10 AM and return as late as 4 PM. It does not publish which days pickups run."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "offersNotes": "The FAQ says you can bring a dog by adding the “bring your dog” package at checkout. It says airport pickups are not offered at this time. One-way rentals are not mentioned.",
+      "visitNotes": "Custom 18–20-foot campervans. The FAQ says the location is about 38 minutes from Logan Airport, and that in winter the vans are rented “dry” (no running water) with a fresh-water jug provided. You can leave your car at the location for a nightly fee.",
+      "feeNotes": "As listed on 2026-11-29: “bring your dog” package $200; car parking at the pickup location $10 per night; $500 security deposit.",
+      "sources": [
+        {
+          "label": "Walden Campervans FAQs (address, pickup, dogs, winter)",
+          "url": "https://www.waldencampervans.com/faqs"
+        },
+        {
+          "label": "Walden Campervans rates page",
+          "url": "https://www.waldencampervans.com/rates"
+        },
+        {
+          "label": "Walden Campervans home page",
+          "url": "https://www.waldencampervans.com/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-29"
+    }
+  ]
+}
