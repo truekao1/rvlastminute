@@ -1,0 +1,303 @@
+{
+  "slug": "wa-seattle",
+  "city": "Seattle",
+  "citySlug": "seattle",
+  "state": "WA",
+  "stateName": "Washington",
+  "focus": "Seattle–Tacoma depots, including South Seattle, SoDo, Des Moines, Everett, Fall City, Tacoma and Gig Harbor",
+  "lastUpdated": "2026-11-30",
+  "intro": "These Seattle-area listings were checked on operator-owned depot or rental pages on November 30, 2026. El Monte RV and Road Bear share a branch in South Seattle near Boeing Field, roadsurfer has a station in SoDo, and Blacksford sits just south of SEA in Des Moines with free airport pickup. Cruise America has depots in Everett, Fall City and Gig Harbor, and Indie Campers’ Seattle depot is in Tacoma. Winter is the hard part for a last-minute weekend: El Monte RV and Road Bear are closed on Saturdays until March 31 except for prescheduled pick-ups and returns, and most depots are closed on Sundays. Blacksford and Indie Campers publish daily hours. Hours and one-way flags are copied from each operator’s page; seasonal tables are noted where published. This is a starting sample of verified depots, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. If a price appears, it is labeled as listed on a date.",
+  "listings": [
+    {
+      "name": "Cruise America — Seattle (Everett)",
+      "area": "Everett, north of Seattle (Highway 99)",
+      "address": "12201 WA-99, Everett, WA 98204",
+      "phone": "(425) 355-8935",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/washington/seattle-everett",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/washington/seattle-everett",
+      "hours": {
+        "monday": "8:30 AM – 5:00 PM",
+        "tuesday": "8:30 AM – 5:00 PM",
+        "wednesday": "8:30 AM – 5:00 PM",
+        "thursday": "8:30 AM – 5:00 PM",
+        "friday": "8:30 AM – 5:00 PM",
+        "saturday": "9:00 AM – 4:00 PM",
+        "sunday": "Closed",
+        "notes": "These day fields are the rental hours the official Seattle (Everett) page publishes for Oct 11 – Apr 4. For Apr 6 – Oct 10 the same page lists Mon–Sat 8:00 AM – 5:00 PM, Sunday closed. The page lists this depot as an RV Sales and Rental Center; sales hours are listed separately."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "offersNotes": "The location page’s FAQ says Cruise America offers one-way rentals between locations (additional fees may apply) and offers pet-friendly RV rentals. Delivery is not mentioned.",
+      "visitNotes": "The official page lists 30-foot Large, 25-foot Standard, 21-foot Compact and Ultra Compact motorhomes plus a Travel Trailer in this depot’s rental inventory.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America Seattle (Everett) location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/washington/seattle-everett"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Cruise America — Seattle (Fall City)",
+      "area": "Fall City, east of Seattle (Snoqualmie Valley)",
+      "address": "33358 SE Redmond-Fall City Rd, Fall City, WA 98024",
+      "phone": "(425) 441-8488",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/washington/seattle-fall-city",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/washington/seattle-fall-city",
+      "hours": {
+        "monday": "10:00 AM – 6:00 PM",
+        "tuesday": "10:00 AM – 6:00 PM",
+        "wednesday": "10:00 AM – 6:00 PM",
+        "thursday": "10:00 AM – 6:00 PM",
+        "friday": "10:00 AM – 6:00 PM",
+        "saturday": "10:00 AM – 5:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours as published on the official Seattle (Fall City) page. The depot is run as the Fall City Trading Post RV Rental Center. No separate summer schedule was shown when checked."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "offersNotes": "The location page’s FAQ says Cruise America offers one-way rentals between locations (additional fees may apply) and offers pet-friendly RV rentals. Delivery is not mentioned.",
+      "visitNotes": "The official page lists 30-foot Large and 25-foot Standard motorhomes in this depot’s rental inventory.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America Seattle (Fall City) location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/washington/seattle-fall-city"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Cruise America — Tacoma (Gig Harbor)",
+      "area": "Gig Harbor, west of Tacoma",
+      "address": "11621 Burnham Dr, Gig Harbor, WA 98332",
+      "phone": "(253) 509-0234",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/washington/tacoma",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/washington/tacoma",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "9:00 AM – 5:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours as published on the official Tacoma page. The depot is run as the Latala RV Rental Center in Gig Harbor, across the Narrows Bridge from Tacoma."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The Tacoma location page does not state one-way, pet or delivery policies. Ask the depot before booking a one-way trip or bringing a pet.",
+      "visitNotes": "The official page lists 30-foot Large and 25-foot Standard motorhomes plus a Travel Trailer in this depot’s rental inventory.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Cruise America Tacoma location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/washington/tacoma"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "El Monte RV — Seattle",
+      "area": "South Seattle near Boeing Field (about 8.2 miles from SEA)",
+      "address": "1541 S 96th St, Seattle, WA 98108",
+      "phone": "+1 (206) 334-7303",
+      "website": "https://www.elmonterv.com/rv-rental-locations/seattle-washington",
+      "bookingUrl": "https://www.elmonterv.com/rv-rental-locations/seattle-washington",
+      "hours": {
+        "monday": "9:00 AM – 4:00 PM",
+        "tuesday": "9:00 AM – 4:00 PM",
+        "wednesday": "9:00 AM – 4:00 PM",
+        "thursday": "9:00 AM – 4:00 PM",
+        "friday": "9:00 AM – 4:00 PM",
+        "saturday": "Closed until Mar 31 except prescheduled pick-ups and returns",
+        "sunday": "Closed",
+        "notes": "These day fields are the branch hours the official Seattle location page publishes for Oct 1 – Mar 31: Monday–Friday 9:00 AM – 4:00 PM; Saturday closed except for prescheduled pick-ups and returns; Sunday closed. For Apr 1 – Sep 30 the page lists Mon–Fri 8:00 AM – 5:00 PM, Saturday 8:00 AM – 1:00 PM, Sunday closed. Pickup is after 1:00 PM; drop-off is before 10:00 AM; no after-hours pickups. Closed New Year’s Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "El Monte RV’s official one-way page suggests picking up in Seattle and driving the Oregon coast to California. Confirm the route and any fee when you book. Pets and delivery are not stated for this branch.",
+      "visitNotes": "The page lists the branch as 8.2 miles from SEA and gives toll-free reservations at 888-337-2214. The branch shares its address with Road Bear RV.",
+      "feeNotes": "As listed on 2026-11-30: a $1,500 security deposit is taken by credit card; late returns are charged the time-slot difference plus $50 per hour.",
+      "sources": [
+        {
+          "label": "El Monte RV Seattle location page",
+          "url": "https://www.elmonterv.com/rv-rental-locations/seattle-washington"
+        },
+        {
+          "label": "El Monte RV one-way rentals page",
+          "url": "https://www.elmonterv.com/one-way-rv-rentals"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Road Bear RV — Seattle",
+      "area": "South Seattle near Boeing Field (about 8.2 miles from SEA)",
+      "address": "1541 S 96th St, Seattle, WA 98108",
+      "phone": "+1 (206) 334-7303",
+      "website": "https://www.roadbearrv.com/rv-rental-locations/seattle-washington",
+      "bookingUrl": "https://www.roadbearrv.com/rv-rental-locations/seattle-washington",
+      "hours": {
+        "monday": "9:00 AM – 4:00 PM",
+        "tuesday": "9:00 AM – 4:00 PM",
+        "wednesday": "9:00 AM – 4:00 PM",
+        "thursday": "9:00 AM – 4:00 PM",
+        "friday": "9:00 AM – 4:00 PM",
+        "saturday": "Closed until Mar 31 except prescheduled pick-ups and returns",
+        "sunday": "Closed",
+        "notes": "These day fields are the branch hours the official Seattle location page publishes for Oct 1 – Mar 31: Monday–Friday 9:00 AM – 4:00 PM; Saturday closed except for prescheduled pick-ups and returns; Sunday closed. For Apr 1 – Sep 30 the page lists Mon–Fri 8:00 AM – 5:00 PM, Saturday 8:00 AM – 1:00 PM, Sunday closed. Pickup is after 1:00 PM (standard weekday pickup 1–4 PM); drop-off is before 10:00 AM; no after-hours pickups. Closed New Year’s Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "Road Bear RV’s official one-way deals page lists Seattle as a pick-up and drop-off location. Confirm the route and any fee when you book. Pets and delivery are not stated for this branch.",
+      "visitNotes": "The page offers shuttle transfers from select SEA-area hotels (for example Skybridge, Red Roof Inn and Hilton Seattle Airport) and gives toll-free reservations at 866-491-9853. The branch shares its address with El Monte RV.",
+      "feeNotes": "As listed on 2026-11-30: late returns are charged the time-slot difference plus $50 per additional hour.",
+      "sources": [
+        {
+          "label": "Road Bear RV Seattle location page",
+          "url": "https://www.roadbearrv.com/rv-rental-locations/seattle-washington"
+        },
+        {
+          "label": "Road Bear RV one-way deals page",
+          "url": "https://www.roadbearrv.com/rental-deals/one-ways"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "roadsurfer — Seattle",
+      "area": "SoDo / Industrial District, south of downtown",
+      "address": "3820 6th Ave S, Seattle, WA 98108",
+      "website": "https://roadsurfer.com/rv-rental/usa/washington/seattle/",
+      "bookingUrl": "https://roadsurfer.com/rv-rental/usa/washington/seattle/",
+      "hours": {
+        "monday": "10:00 AM – 5:00 PM",
+        "tuesday": "10:00 AM – 5:00 PM",
+        "wednesday": "10:00 AM – 5:00 PM",
+        "thursday": "10:00 AM – 5:00 PM",
+        "friday": "10:00 AM – 5:00 PM",
+        "saturday": "Open — clock times not published",
+        "sunday": "Closed",
+        "notes": "Weekday clock hours are from the official Seattle station page’s structured data (Monday–Friday 10:00–17:00). roadsurfer’s official prices page, checked the same day, says vehicles can be collected or returned Monday to Saturday and are not released or accepted on Sundays and public holidays. Saturday clock times are not published; confirm when you book."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The station page says one-way rentals from Seattle can be returned to Las Vegas, San Francisco, Los Angeles, Denver, Phoenix, Salt Lake City and Miami. Pets and delivery are not stated.",
+      "visitNotes": "The page shows this street address under Seattle Pick-Up Location, but its embedded structured data lists 14626 28th Ave Ct S, SeaTac, WA 98168; confirm the pickup address in your booking. The page says there is no parking at the station and suggests Link light rail from SEA to International District/Chinatown, then a bus or walk. It lists Class B and Class C cabover models.",
+      "feeNotes": "As listed on 2026-11-30: the station page says the one-way rental fee starts at $349 and is applied during booking.",
+      "sources": [
+        {
+          "label": "roadsurfer Seattle station page",
+          "url": "https://roadsurfer.com/rv-rental/usa/washington/seattle/"
+        },
+        {
+          "label": "roadsurfer prices and pickup-hours page",
+          "url": "https://roadsurfer.com/rv-rental/prices/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Indie Campers — Seattle (Tacoma)",
+      "area": "Tacoma (Dome District / Port of Tacoma area)",
+      "address": "301 E 11th St, Tacoma, WA 98421",
+      "phone": "+1 (206) 851-1409",
+      "website": "https://indiecampers.com/discover/en-us/rent-an-rv/seattle",
+      "bookingUrl": "https://indiecampers.com/discover/en-us/rent-an-rv/seattle",
+      "hours": {
+        "monday": "8:00 AM – 6:00 PM",
+        "tuesday": "8:00 AM – 6:00 PM",
+        "wednesday": "8:00 AM – 6:00 PM",
+        "thursday": "8:00 AM – 6:00 PM",
+        "friday": "8:00 AM – 6:00 PM",
+        "saturday": "8:00 AM – 6:00 PM",
+        "sunday": "8:00 AM – 6:00 PM",
+        "notes": "Hours are taken from the official Seattle page’s structured data (Monday–Sunday, 08:00–18:00). Confirm pickup and return windows when you book."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The official Seattle page has a “One-Way RV Rentals from Seattle” section and says one-way fees vary. Confirm availability and fees when booking.",
+      "visitNotes": "Indie Campers’ Seattle page lists this Tacoma street address (structured data gives the locality as Seattle and postal code 98421). It is about 30 miles south of downtown Seattle.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Indie Campers Seattle page",
+          "url": "https://indiecampers.com/discover/en-us/rent-an-rv/seattle"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Blacksford — Seattle (Des Moines)",
+      "area": "Des Moines, just south of SEA airport",
+      "address": "22505 Pacific Hwy S, Des Moines, WA 98198",
+      "phone": "206-278-4860",
+      "website": "https://www.blacksford.com/rv-rental-seattle",
+      "bookingUrl": "https://www.blacksford.com/rv-rental-seattle",
+      "hours": {
+        "monday": "8:00 AM – 6:00 PM",
+        "tuesday": "8:00 AM – 6:00 PM",
+        "wednesday": "8:00 AM – 6:00 PM",
+        "thursday": "8:00 AM – 6:00 PM",
+        "friday": "8:00 AM – 6:00 PM",
+        "saturday": "8:00 AM – 6:00 PM",
+        "sunday": "8:00 AM – 6:00 PM",
+        "notes": "The official Seattle page lists hours as 8am–6pm daily, with airport pickup 8am–6pm daily."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "offersNotes": "The page’s FAQ says one-way rentals between Seattle, Bozeman, Las Vegas and Phoenix are available on request through reservations@blacksford.com. Well-behaved dogs under 75 pounds are allowed with prior approval; cats and other animals are not.",
+      "visitNotes": "The page offers free transport to and from SEA airport (text or call on landing) and lists Winnebago, Thor and Nexus motorhomes with unlimited mileage and generator use.",
+      "feeNotes": "As listed on 2026-11-30: dogs are $50/day (max $250 per rental) plus a $2,000 refundable security deposit, and a $500 cleaning fee applies if a pet causes damage or leaves excessive dirt or fur.",
+      "sources": [
+        {
+          "label": "Blacksford Seattle page",
+          "url": "https://www.blacksford.com/rv-rental-seattle"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-11-30"
+    }
+  ]
+}
