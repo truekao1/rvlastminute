@@ -1,0 +1,316 @@
+{
+  "slug": "ca-riverside",
+  "city": "Riverside",
+  "citySlug": "riverside",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "Riverside–San Bernardino (Inland Empire) depots, including Riverside, San Bernardino, Colton, Fontana, Hesperia, Murrieta and Temecula",
+  "lastUpdated": "2026-12-01",
+  "intro": "These Riverside–San Bernardino (Inland Empire) listings were checked on operator-owned depot or rental pages on December 1, 2026. Cruise America rents from Crest RV on Main Street in Riverside, El Monte RV has branches in San Bernardino and in Hesperia (its Victorville branch), and Colton’s RV Center Drive has two independent fleets, Inland Empire RV Rentals and Share My RV. We also include Leisure 4 Rent, a three-coach owner fleet in Fontana, and two Temecula Valley operators, Fireside RV Rental and RV Rentals Way of Life, that deliver and set up RVs at lakes, campgrounds and events. For a last-minute weekend, Cruise America is open Saturday mornings, Inland Empire RV Rentals is open Saturdays (Sunday returns only), and El Monte RV San Bernardino opens only on a few listed Saturdays this winter; Victorville is closed weekends. Hours and one-way flags are copied from each operator’s page; several small fleets do not publish hours. This is a starting sample of verified depots, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. If a price appears, it is labeled as listed on a date.",
+  "listings": [
+    {
+      "name": "Cruise America — Riverside (Crest RV)",
+      "area": "Main Street, Riverside (near downtown and the Santa Ana River)",
+      "address": "2822 Main Street, Riverside, CA 92501",
+      "phone": "(951) 565-2006",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/california/riverside",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/riverside",
+      "hours": {
+        "monday": "9:00 AM – 4:00 PM",
+        "tuesday": "9:00 AM – 4:00 PM",
+        "wednesday": "9:00 AM – 4:00 PM",
+        "thursday": "9:00 AM – 4:00 PM",
+        "friday": "9:00 AM – 4:00 PM",
+        "saturday": "9:00 AM – 12:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official Riverside location page, which lists the depot as Crest RV RV Rental Center. No seasonal table is shown on that page."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). Delivery is not mentioned.",
+      "visitNotes": "The location page lists the 30-foot Large motorhome in its Riverside inventory. Saturday hours end at noon.",
+      "feeNotes": "As listed on 2026-12-01 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; the $300 reservation down payment is non-refundable once a one-way is confirmed.",
+      "sources": [
+        {
+          "label": "Cruise America Riverside location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/california/riverside"
+        },
+        {
+          "label": "Cruise America rental FAQs",
+          "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "El Monte RV — San Bernardino",
+      "area": "E Redlands Blvd, San Bernardino (4.9 miles from San Bernardino International Airport; 18.8 miles from ONT)",
+      "address": "565 E Redlands Blvd., San Bernardino, CA 92408",
+      "phone": "+1 (909) 885-2000",
+      "website": "https://www.elmonterv.com/rv-rental-locations/san-bernardino-california",
+      "bookingUrl": "https://www.elmonterv.com/rv-rental-locations/san-bernardino-california",
+      "hours": {
+        "monday": "9:00 AM – 4:00 PM",
+        "tuesday": "9:00 AM – 4:00 PM",
+        "wednesday": "9:00 AM – 4:00 PM",
+        "thursday": "9:00 AM – 4:00 PM",
+        "friday": "9:00 AM – 4:00 PM",
+        "saturday": "Closed except Dec 19, Dec 26, Jan 2, Jan 23 and Feb 6",
+        "sunday": "Closed",
+        "notes": "These day fields are the branch hours the official San Bernardino page publishes for Oct 1 – Mar 31: Monday–Friday 9:00 AM – 4:00 PM, Saturday and Sunday closed, with listed Saturday openings on 11/28, 12/19, 12/26, 01/02, 01/23 and 02/06. For Apr 1 – Sep 30 the page lists the same Monday–Friday 9:00 AM – 4:00 PM, weekends closed. Pickup is after 1:00 PM on weekdays and drop-off is before 10:00 AM; no after-hours pickups. Closed New Year’s Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "El Monte RV’s official one-way rentals page lists San Bernardino among its locations. Confirm the route and any fee when you book. Pets and delivery are not stated for this branch.",
+      "visitNotes": "The page gives toll-free reservations at 888-337-2214 and says the reservation team books online 24/7. Pick-up takes 1–2 hours; the main renter and all drivers must be present.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "El Monte RV San Bernardino location page",
+          "url": "https://www.elmonterv.com/rv-rental-locations/san-bernardino-california"
+        },
+        {
+          "label": "El Monte RV one-way rentals page",
+          "url": "https://www.elmonterv.com/one-way-rv-rentals"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "El Monte RV — Victorville (Hesperia)",
+      "area": "High Desert, Mariposa Road in Hesperia (51.5 miles from ONT)",
+      "address": "11854 Mariposa Road, Hesperia, CA 92345",
+      "phone": "+1 (760) 947-0646",
+      "website": "https://www.elmonterv.com/rv-rental-locations/victorville-california",
+      "bookingUrl": "https://www.elmonterv.com/rv-rental-locations/victorville-california",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Branch hours as published on the official Victorville location page: Monday–Friday 9:00 AM – 5:00 PM, Saturday–Sunday closed. Pickup is after 1:00 PM on weekdays and drop-off is before 10:00 AM; the FAQ says after-hours pickups cannot be accommodated. Closed on major holidays."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "El Monte RV’s official one-way rentals page lists Victorville among its locations. Confirm the route and any fee when you book. Pets and delivery are not stated for this branch.",
+      "visitNotes": "Closed on weekends, so a Friday pickup has to be scheduled during weekday hours. Toll-free reservations 888-337-2214.",
+      "feeNotes": "As listed on 2026-12-01 on the location FAQ: late returns are charged the time-slot difference plus $50 for each additional hour; no refund for early returns or late pickups.",
+      "sources": [
+        {
+          "label": "El Monte RV Victorville location page",
+          "url": "https://www.elmonterv.com/rv-rental-locations/victorville-california"
+        },
+        {
+          "label": "El Monte RV one-way rentals page",
+          "url": "https://www.elmonterv.com/one-way-rv-rentals"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Inland Empire RV Rentals — Colton",
+      "area": "RV Center Drive, Colton (off I-10 near San Bernardino)",
+      "address": "1313 RV Center Drive, Colton, CA 92324",
+      "phone": "(909) 451-3337",
+      "website": "https://inlandempirervs.com/",
+      "bookingUrl": "https://inlandempirervs.com/reservations",
+      "hours": {
+        "monday": "10:00 AM – 5:00 PM",
+        "tuesday": "10:00 AM – 5:00 PM",
+        "wednesday": "10:00 AM – 5:00 PM",
+        "thursday": "10:00 AM – 5:00 PM",
+        "friday": "10:00 AM – 5:00 PM",
+        "saturday": "10:00 AM – 4:00 PM",
+        "sunday": "12:00 PM – 4:00 PM (returns only)",
+        "notes": "Hours as published on the operator’s home page: Mon to Fri 10 AM to 5 PM, Sat 10 AM to 4 PM, Sun 12 PM to 4 PM (returns only)."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": true
+      },
+      "offersNotes": "The home page says any motorhome or trailer can be delivered directly to your location. One-way rentals and pets are not mentioned.",
+      "visitNotes": "Fleet listed: Class A diesel and gas motorhomes, Class C motorhomes, travel trailers and toy haulers. The operator also does RV repair, body work, storage and sales. Se habla español.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Inland Empire RV Rentals home page",
+          "url": "https://inlandempirervs.com/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Share My RV — Colton",
+      "area": "RV Center Drive, Colton",
+      "address": "1315 RV Center Drive, Colton, CA 92324",
+      "phone": "(909) 295-3200",
+      "website": "https://sharemyrv.biz/",
+      "bookingUrl": "https://sharemyrv.biz/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The operator’s site does not publish hours."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "The site lists privately owned Class A diesel pushers, Class C motorhomes, travel trailers and toy haulers, and says it serves San Bernardino and Riverside counties. One-way, pets and delivery are not mentioned.",
+      "visitNotes": "Quotes are by phone or the site’s contact form.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Share My RV home page",
+          "url": "https://sharemyrv.biz/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Leisure 4 Rent — Fontana",
+      "area": "Fontana, west Inland Empire",
+      "address": "14620 Rancho Vista Dr., Fontana, CA 92335",
+      "phone": "(909) 428-6775",
+      "website": "https://leisure4rent.com/",
+      "bookingUrl": "https://leisure4rent.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The operator’s site does not publish hours."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "offersNotes": "A small fleet of three motorhomes (2019 Jayco, 2015 Fleetwood, 2020 Winnebago Minnie Winnie). The site says all of its rentals are also listed on Outdoorsy. One-way, pets and delivery are not mentioned.",
+      "visitNotes": "Small owner-operated fleet; availability is limited to three coaches.",
+      "feeNotes": "As listed on 2026-12-01 on the home page: $210 per night (2019 Jayco and 2020 Winnebago) and $252 per night (2015 Fleetwood). Check the live listing for current rates and fees.",
+      "sources": [
+        {
+          "label": "Leisure 4 Rent home page",
+          "url": "https://leisure4rent.com/"
+        },
+        {
+          "label": "Leisure 4 Rent contact page",
+          "url": "https://leisure4rent.com/contact"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Fireside RV Rental — Temecula Valley (Murrieta)",
+      "area": "Murrieta / Temecula Valley, southwest Riverside County",
+      "address": "39525 Los Alamos Rd, Suite C-141, Murrieta, CA 92563",
+      "phone": "(951) 297-9140",
+      "website": "https://temecula.firesidervrental.com/",
+      "bookingUrl": "https://temecula.firesidervrental.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The operator’s site does not publish hours."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": true
+      },
+      "offersNotes": "The delivery page says Fireside delivers and sets up RVs at campgrounds, RV parks and event sites across Riverside, San Diego and Orange counties (delivery is an added fee), or you can pick up locally. Inventory includes travel trailers and Class A and Class C motorhomes. One-way rentals and pets are not mentioned.",
+      "visitNotes": "The site footer gives the Murrieta address; the delivery page’s FAQ says to contact them for the exact pickup address and instructions.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Fireside RV Rental Temecula home page",
+          "url": "https://temecula.firesidervrental.com/"
+        },
+        {
+          "label": "Fireside RV Rental Temecula delivery page",
+          "url": "https://temecula.firesidervrental.com/delivery/"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "RV Rentals Way of Life — Temecula",
+      "area": "Old Town Temecula, with a second pickup location in Indian Wells (Coachella Valley)",
+      "address": "28924 Old Town Front St #202B, Temecula, CA 92590",
+      "phone": "951-691-1244",
+      "website": "https://www.rvrentalswayoflife.com/",
+      "bookingUrl": "https://www.rvrentalswayoflife.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The operator’s Map & Hours page lists its offices but does not publish hours."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": true
+      },
+      "offersNotes": "The site describes travel trailer and RV rentals with optional delivery and setup, and lists delivery discounts for Vail Lake, Lake Perris, Lake Skinner, Pechanga and Jurupa parks. Class C rentals are listed as coming soon. One-way rentals and pets are not mentioned.",
+      "visitNotes": "Pick-up locations listed on the site: 28924 Old Town Front St #202B, Temecula; 75280 US Highway 111, Suite 88-3, Indian Wells; and San Diego. A yard is listed at 34777 Simpson Rd, Winchester. Call or text to book; the site advertises price matching.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "RV Rentals Way of Life home page",
+          "url": "https://www.rvrentalswayoflife.com/"
+        },
+        {
+          "label": "RV Rentals Way of Life map & hours page",
+          "url": "https://www.rvrentalswayoflife.com/map-hours-directions-rvs-dealership--hours"
+        }
+      ],
+      "category": "rv-rental",
+      "lastChecked": "2026-12-01"
+    }
+  ]
+}
