@@ -1,0 +1,336 @@
+{
+ "slug": "ca-san-diego",
+ "city": "San Diego",
+ "citySlug": "san-diego",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "San Diego County depots, including Santee, El Cajon, Lakeside, Lemon Grove, Poway and Oceanside",
+ "lastUpdated": "2026-12-02",
+ "intro": "These San Diego–area listings were checked on operator-owned depot or rental pages on December 2, 2026. Cruise America rents from three dealer depots — Lakeside and Poway (both listed as San Diego) and Oceanside — and El Monte RV has a branch on Mission Gorge Road in Santee. East County also has three independent fleets: Adventure KT in Santee, El Cajon RV Rentals on Millar Avenue, and Stress Free RVs, which meets renters by appointment at Sycuan Market in El Cajon. Indie Campers runs a campervan and motorhome pick-up center in Lemon Grove. For a last-minute weekend, El Monte RV Santee is open Saturdays 8 AM – 4 PM, Cruise America depots open Saturday mornings (Lakeside until 2 PM), Adventure KT opens Saturdays by appointment, and Stress Free RVs books weekend appointments; every depot that publishes Sunday hours is closed Sundays except Stress Free RVs. Adventure KT, El Cajon RV Rentals and Stress Free RVs deliver trailers or RVs to local campgrounds. Hours and one-way flags are copied from each operator’s page; two operators do not publish hours. This is a starting sample of verified depots, not a full inventory of San Diego County, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. If a price appears, it is labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — San Diego (Lakeside)",
+   "area": "Hwy 8 Business, Lakeside (East County, off I-8)",
+   "address": "13606 Hwy 8 Business, Lakeside, CA 92040",
+   "phone": "(619) 333-1923",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/california/san-diego-lakeside",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/san-diego-lakeside",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 2:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official location page, which lists the depot as SD Trailers, RV’s & Trucks RV Rental Center. No seasonal table is shown on that page."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). Delivery is not mentioned.",
+   "visitNotes": "The location page lists the 25-foot Standard and 30-foot Large motorhomes in its inventory. Saturday hours are morning or midday only; Sunday is closed.",
+   "feeNotes": "As listed on 2026-12-02 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; the $300 reservation down payment is non-refundable once a one-way is confirmed.",
+   "sources": [
+    {
+     "label": "Cruise America location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/california/san-diego-lakeside"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Cruise America — San Diego (Poway)",
+   "area": "Poway Rd, Poway (North County inland, off I-15)",
+   "address": "13056 Poway Rd., Poway, CA 92064",
+   "phone": "(858) 513-1083",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/california/san-diego-poway",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/san-diego-poway",
+   "hours": {
+    "monday": "8:00 AM – 5:00 PM",
+    "tuesday": "8:00 AM – 5:00 PM",
+    "wednesday": "8:00 AM – 5:00 PM",
+    "thursday": "8:00 AM – 5:00 PM",
+    "friday": "8:00 AM – 5:00 PM",
+    "saturday": "8:00 AM – 12:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official location page, which lists the depot as T.K.O. International Inc RV Rental Center. No seasonal table is shown on that page."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). Delivery is not mentioned.",
+   "visitNotes": "The location page lists the 25-foot Standard and 30-foot Large motorhomes in its inventory. Saturday hours are morning or midday only; Sunday is closed.",
+   "feeNotes": "As listed on 2026-12-02 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; the $300 reservation down payment is non-refundable once a one-way is confirmed.",
+   "sources": [
+    {
+     "label": "Cruise America location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/california/san-diego-poway"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Cruise America — Oceanside",
+   "area": "Industry St, Oceanside (North County coast)",
+   "address": "2372A Industry Street, Oceanside, CA 92054",
+   "phone": "(760) 722-0634",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/california/oceanside",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/oceanside",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 12:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official location page, which lists the depot as Warner’s Truck Rental RV Rental Center. No seasonal table is shown on that page."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). Delivery is not mentioned.",
+   "visitNotes": "The location page lists the 25-foot Standard and 30-foot Large motorhomes in its inventory. Saturday hours are morning or midday only; Sunday is closed.",
+   "feeNotes": "As listed on 2026-12-02 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; the $300 reservation down payment is non-refundable once a one-way is confirmed.",
+   "sources": [
+    {
+     "label": "Cruise America location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/california/oceanside"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "El Monte RV — San Diego (Santee)",
+   "area": "Mission Gorge Rd, Santee (East County; 19.7 miles from San Diego International Airport per El Monte RV)",
+   "address": "8665 Mission Gorge Rd., Santee, CA 92071",
+   "phone": "+1 (619) 448-4769",
+   "website": "https://www.elmonterv.com/rv-rental-locations/san-diego-california",
+   "bookingUrl": "https://www.elmonterv.com/rv-rental-locations/san-diego-california",
+   "hours": {
+    "monday": "8:00 AM – 4:00 PM",
+    "tuesday": "8:00 AM – 4:00 PM",
+    "wednesday": "8:00 AM – 4:00 PM",
+    "thursday": "8:00 AM – 4:00 PM",
+    "friday": "8:00 AM – 4:00 PM",
+    "saturday": "8:00 AM – 4:00 PM",
+    "sunday": "Closed",
+    "notes": "Branch hours as published on the official San Diego page for Oct 1 – Mar 31: Monday–Saturday 8:00 AM – 4:00 PM, Sunday closed. The page lists the same hours for Apr 1 – Sep 30. Pickup is after 1:00 PM on weekdays and drop-off is before 10:00 AM; the page says after-hours pickups are not possible. Closed New Year’s Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "El Monte RV’s one-way rentals page describes picking up in San Francisco and dropping off in San Diego as an example one-way trip. Confirm the route and any fee when you book. Pets and delivery are not stated on the San Diego branch page.",
+   "visitNotes": "Toll-free reservations 888-337-2214; the page says booking is online 24/7. Classes listed for this branch: Class C Small, Medium, Large and Family Sleeper.",
+   "feeNotes": "As listed on 2026-12-02 on the branch page: a $1,500 security deposit is due at pickup on a credit card in the primary renter’s name (higher during major events).",
+   "sources": [
+    {
+     "label": "El Monte RV San Diego location page",
+     "url": "https://www.elmonterv.com/rv-rental-locations/san-diego-california"
+    },
+    {
+     "label": "El Monte RV one-way rentals page",
+     "url": "https://www.elmonterv.com/one-way-rv-rentals"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Adventure KT RV Rentals — Santee",
+   "area": "N Magnolia Ave, Santee (East County)",
+   "address": "8837 N Magnolia Ave, Santee, CA 92071",
+   "phone": "(619) 749-1115",
+   "website": "https://adventurekt.com/",
+   "bookingUrl": "https://adventurekt.com/",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "9:00 AM – 4:00 PM",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 4:00 PM",
+    "saturday": "By appointment",
+    "sunday": "Closed",
+    "notes": "Hours as published on the contact page: M–F 9–4, Saturdays by appointment, Sundays closed; the page says to call first and that hours can vary by season. The FAQ says departures and deliveries are 1–4 PM Monday–Saturday, and a Sunday departure may be arranged for a fee if staff are available."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "The FAQ says Adventure KT can deliver and pick up an RV or trailer at most local campsites or your home, and that one dog under 35 lbs is allowed in most of its RVs (one pet per RV). One-way rentals are not mentioned.",
+   "visitNotes": "Local fleet of Class A and Class C motorhomes and travel trailers kept in Santee. The FAQ says reservations must be made at least 24 hours before departure, with a 3-night minimum in winter, fall and spring.",
+   "feeNotes": "As listed on 2026-12-02 on the FAQ: $10 per day pet fee; $85 Sunday departure fee (when available); $50 guaranteed early departure fee. Check the live booking for current rates and fees.",
+   "sources": [
+    {
+     "label": "Adventure KT home page",
+     "url": "https://adventurekt.com/"
+    },
+    {
+     "label": "Adventure KT contact page",
+     "url": "https://adventurekt.com/contact/"
+    },
+    {
+     "label": "Adventure KT FAQ",
+     "url": "https://adventurekt.com/faq/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "El Cajon RV Rentals",
+   "area": "Millar Ave, El Cajon (East County)",
+   "address": "244 Millar Ave, El Cajon, CA 92020",
+   "phone": "(619) 571-4200",
+   "website": "https://elcajonrvrentals.com/",
+   "bookingUrl": "https://elcajonrvrentals.com/rent-rvs/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s site does not publish office hours. Its FAQ/policy page says departure appointments are normally scheduled 11 AM – 5 PM, subject to coach availability; call 24 hours ahead to confirm a time."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The delivery page says El Cajon RV Rentals delivers and sets up at campgrounds and parks in San Diego County, Riverside County, Palm Desert, Glamis, Ocotillo and other areas. The policy page says pets are not allowed unless approved. One-way rentals are not mentioned.",
+   "visitNotes": "Family-owned fleet of travel trailers and Class C motorhomes. The policy page says renters must be at least 25.",
+   "feeNotes": "As listed on 2026-12-02 on the home page: trailers about $175–$250 per night and a Four Winds 24F Class C motorhome $200–$250 per night. Check with the operator for current rates.",
+   "sources": [
+    {
+     "label": "El Cajon RV Rentals home page",
+     "url": "https://elcajonrvrentals.com/"
+    },
+    {
+     "label": "El Cajon RV Rentals contact page",
+     "url": "https://elcajonrvrentals.com/contacts/"
+    },
+    {
+     "label": "El Cajon RV Rentals FAQ/policy page",
+     "url": "https://elcajonrvrentals.com/faqs/"
+    },
+    {
+     "label": "El Cajon RV Rentals delivery page",
+     "url": "https://elcajonrvrentals.com/delivery-and-setup-service/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Stress Free RVs — El Cajon pickup (Sycuan Market)",
+   "area": "Dehesa Rd, El Cajon (East County; appointment-only meeting location)",
+   "address": "Sycuan Market, 4915 Dehesa Rd, El Cajon, CA 92019",
+   "phone": "619-935-3733",
+   "website": "https://stressfreervs.com/",
+   "bookingUrl": "https://stressfreervs.com/",
+   "hours": {
+    "monday": "10:00 AM – 6:00 PM (appointment only)",
+    "tuesday": "10:00 AM – 6:00 PM (appointment only)",
+    "wednesday": "10:00 AM – 6:00 PM (appointment only)",
+    "thursday": "10:00 AM – 6:00 PM (appointment only)",
+    "friday": "10:00 AM – 6:00 PM (appointment only)",
+    "saturday": "10:00 AM – 4:00 PM (appointment only)",
+    "sunday": "10:00 AM – 4:00 PM (appointment only)",
+    "notes": "Hours of operation as published on the operator’s site: Monday–Friday 10 AM – 6 PM, Saturday–Sunday 10 AM – 4 PM, appointment only; last inspections start by 4 PM. All rentals start and end at the Sycuan Market meeting location by appointment. The site says there are no walk-ins and that its San Diego street address is a mailing address only."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "The site says towable trailers can be delivered and set up at campgrounds, festivals and other accessible locations, while motorhomes are self-drive. The FAQ says most RVs and trailers are pet-friendly for well-behaved dogs. One-way rentals are not mentioned.",
+   "visitNotes": "Standard trip start is 3:00 PM and return is by 11:00 AM at Sycuan Market or your delivery location (FAQ). Fleet includes travel trailers, toy haulers, fifth wheels and Class A, B and C motorhomes.",
+   "feeNotes": "As listed on 2026-12-02: nightly rates starting at $99 (travel trailer), $125 (Class B), $135 (Class C), $145 (toy hauler), $165 (Class A) and $175 (fifth wheel), holidays and special events excluded; $100 pet cleaning fee; Early Start $99 and Late Return $75. Delivery fees vary by location (for example $350 to San Diego Metro KOA in Chula Vista).",
+   "sources": [
+    {
+     "label": "Stress Free RVs home page",
+     "url": "https://stressfreervs.com/"
+    },
+    {
+     "label": "Stress Free RVs FAQ",
+     "url": "https://stressfreervs.com/faq"
+    },
+    {
+     "label": "Stress Free RVs San Diego Metro KOA delivery page",
+     "url": "https://stressfreervs.com/delivery/koametrosd"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Indie Campers — San Diego (Lemon Grove)",
+   "area": "North Ave, Lemon Grove (just east of San Diego)",
+   "address": "7620 North Ave, Lemon Grove, CA 91945",
+   "phone": "+1 855-785-5096",
+   "website": "https://indiecampers.com/discover/en-us/rent-an-rv/san-diego",
+   "bookingUrl": "https://indiecampers.com/discover/en-us/rent-an-rv/san-diego",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The San Diego page does not publish pickup-center hours; times are set when you book."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "The San Diego page says one-way rentals are available from San Diego to all active Indie Campers US pick-up centers, and its FAQ says the RVs are pet-friendly (one pet per motorhome, up to 30 kg, with the extra cleaning service purchased at booking). Delivery is not mentioned.",
+   "visitNotes": "Campervans and motorhomes; the page lists the San Diego pick-up center address and says miles are unlimited.",
+   "feeNotes": null,
+   "sources": [
+    {
+     "label": "Indie Campers San Diego page",
+     "url": "https://indiecampers.com/discover/en-us/rent-an-rv/san-diego"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-02"
+  }
+ ]
+}
