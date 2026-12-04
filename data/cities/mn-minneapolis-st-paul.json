@@ -1,0 +1,355 @@
+{
+ "slug": "mn-minneapolis-st-paul",
+ "city": "Minneapolis–St. Paul",
+ "citySlug": "minneapolis-st-paul",
+ "state": "MN",
+ "stateName": "Minnesota",
+ "focus": "Twin Cities metro depots in Hastings, Oakdale, Rogers, Ramsey, Shakopee and Minneapolis, plus a delivery-focused franchise in Buffalo",
+ "lastUpdated": "2026-12-03",
+ "intro": "These Twin Cities listings were checked on operator-owned pages on December 3, 2026. Cruise America’s only metro depot is in Hastings, southeast of St. Paul. Two Minnesota fleets have more than one metro pick-up point: Fractional Toys rents Class C motorhomes from Oakdale (east) and Rogers (northwest), and Pleasureland RV lists Ramsey and Shakopee among its rental pick-up locations. Voyager Campervans rents 2- and 4-person campervans from south Minneapolis by appointment, Adventure Camper Company rents pet-friendly travel trailers from Shakopee with delivery, and the Fireside RV Rental franchise in Buffalo delivers Class C motorhomes and trailers. For a last-minute weekend, Cruise America Hastings is open Saturdays until 3 PM and Voyager books weekend appointments; Fractional Toys Oakdale says no rental pick-ups or returns on winter weekends, and Pleasureland sets pick-up times within a week of the trip. Pleasureland has a 7-day motorhome minimum from May 20 to Labor Day. Hours and flags are copied from each operator’s page; several do not publish hours. This is a starting sample of verified depots, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — St. Paul (Hastings)",
+   "area": "Vermillion St (US-61), Hastings (southeast of St. Paul)",
+   "address": "3175 Vermillion St, Hastings, MN 55033",
+   "phone": "(651) 560-7080",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/minnesota/st-paul-hastings",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/minnesota/st-paul-hastings",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 3:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official St. Paul location page, which lists the depot as Pro Power Rental RV Rental Center in Hastings. No seasonal table is shown on that page."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "Cruise America’s rental FAQ says pets are welcome (customer cleans up after the pet or pays a cleaning fee) and describes one-way rentals across its US and Canada rental locations, priced by pick-up and drop-off location, dates and availability. Delivery is not mentioned.",
+   "visitNotes": "The location page lists the 30-foot Large, 25-foot Standard and 21-foot Compact motorhomes in its St. Paul inventory. This is Cruise America’s only Twin Cities–area depot; Saturday hours end at 3 PM and Sunday is closed.",
+   "feeNotes": "As listed on 2026-12-03 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; the $300 reservation down payment is not refundable once confirmed.",
+   "sources": [
+    {
+     "label": "Cruise America St. Paul location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/minnesota/st-paul-hastings"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Fractional Toys — Oakdale",
+   "area": "Hudson Rd at I-94 and I-694/494, Oakdale (east metro)",
+   "address": "2967 Hudson Rd Suite D, Oakdale, MN 55128",
+   "phone": "(651) 340-0937",
+   "website": "https://fractionaltoys.com/About-Us/Locations/Oakdale",
+   "bookingUrl": "https://fractionaltoys.com/Rentals/Rental-Fleet/Motorhomes",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "By appointment only (no rental pick-ups or returns)",
+    "sunday": "By appointment only (no rental pick-ups or returns)",
+    "notes": "The Oakdale location page publishes these as its “Winter 2022/2023 Hours of Operation”: Monday–Friday 9 AM – 5 PM; Saturday and Sunday by appointment only, with no rental pick-ups or returns permitted. That is the only schedule on the page, so confirm current hours by phone. The motorhomes page separately says Sunday drop-offs are “not a problem,” which conflicts with the winter note — ask when booking."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Fractional Toys’ pet addendum says its rental policy is pet-friendly: one small domesticated animal (50 lbs or less) or a service animal is allowed in designated RVs and trailers, with written notice before departure. Its delivery page offers delivery and truck rental for towable campers, priced by mileage zone from Oakdale. One-way rentals are not mentioned.",
+   "visitNotes": "Rents 25-, 28- and 30-foot Class C motorhomes (the 30-foot is Oakdale only), plus campers and toy haulers. Weekend hours are by appointment only and the page says no rental pick-ups or returns on weekends, so the weekend flag is off.",
+   "feeNotes": "As listed on 2026-12-03: pets $20 per night plus a $100 additional security deposit; $50 per night if an undisclosed pet is found (pet addendum). Class C motorhome rates on the motorhomes page: 25-foot $996 for 4 days / $1,743 weekly; 28-foot $1,116 / $1,953; 30-foot with slide-out $1,196 / $2,093 (Oakdale only). Mileage beyond the included allowance and generator hours are billed extra per the same page.",
+   "sources": [
+    {
+     "label": "Fractional Toys Oakdale location page",
+     "url": "https://fractionaltoys.com/About-Us/Locations/Oakdale"
+    },
+    {
+     "label": "Fractional Toys motorhome rentals",
+     "url": "https://fractionaltoys.com/Rentals/Rental-Fleet/Motorhomes"
+    },
+    {
+     "label": "Fractional Toys pet addendum",
+     "url": "https://fractionaltoys.com/Rental-Resources/Pet-Addendum"
+    },
+    {
+     "label": "Fractional Toys delivery service",
+     "url": "https://fractionaltoys.com/Rentals/Delivery-Service"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Fractional Toys — Rogers",
+   "area": "James Rd off I-94 and County Road 101, Rogers (northwest metro)",
+   "address": "14360 James Road Suite 103, Rogers, MN 55374",
+   "phone": "(763) 406-2488",
+   "website": "https://fractionaltoys.com/About-Us/Locations/Rogers",
+   "bookingUrl": "https://fractionaltoys.com/Rentals/Rental-Fleet/Motorhomes",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Rogers location page does not publish hours. The page says this shop relocated from Coon Rapids in April 2023 and sits on the route to northern Minnesota cabin country."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Fractional Toys’ pet addendum says its rental policy is pet-friendly: one small domesticated animal (50 lbs or less) or a service animal is allowed in designated RVs and trailers, with written notice before departure. Its delivery page offers delivery and truck rental for towable campers, priced by mileage zone from Oakdale. One-way rentals are not mentioned.",
+   "visitNotes": "The motorhomes page lists the 25-foot and 28-foot Class C motorhomes at Rogers. Call ahead for pick-up times.",
+   "feeNotes": "As listed on 2026-12-03: pets $20 per night plus a $100 additional security deposit; $50 per night if an undisclosed pet is found (pet addendum). Class C motorhome rates on the motorhomes page: 25-foot $996 for 4 days / $1,743 weekly; 28-foot $1,116 / $1,953; 30-foot with slide-out $1,196 / $2,093 (Oakdale only, not Rogers). Mileage beyond the included allowance and generator hours are billed extra per the same page.",
+   "sources": [
+    {
+     "label": "Fractional Toys Rogers location page",
+     "url": "https://fractionaltoys.com/About-Us/Locations/Rogers"
+    },
+    {
+     "label": "Fractional Toys motorhome rentals",
+     "url": "https://fractionaltoys.com/Rentals/Rental-Fleet/Motorhomes"
+    },
+    {
+     "label": "Fractional Toys pet addendum",
+     "url": "https://fractionaltoys.com/Rental-Resources/Pet-Addendum"
+    },
+    {
+     "label": "Fractional Toys delivery service",
+     "url": "https://fractionaltoys.com/Rentals/Delivery-Service"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pleasureland RV — Ramsey",
+   "area": "Riverdale Dr off US-10, Ramsey (north metro, Anoka County)",
+   "address": "7900 Riverdale Drive, Ramsey, MN 55303",
+   "phone": "800-725-7740",
+   "website": "https://www.pleasurelandrv.com/rentals",
+   "bookingUrl": "https://www.pleasurelandrv.com/rentals/class-c-rentals",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Rental pick-up times are not published as store hours: the rental FAQ says exact pick-up times are set within 7 days of the pick-up date and RVs must be returned by 11:00 AM. The site’s general hours (sales Monday–Friday 8 AM – 5 PM, Saturday 9 AM – 2 PM, Sunday closed) are dealership sales hours, not rental hours."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Pleasureland’s rental FAQ says dogs are allowed for a fee (no cats) and that one-way rentals are offered, with rates based on distance and season. Its rental services page offers a delivery bundle (deliver, set up, break down and pick up) for any unit, quoted by the rental office.",
+   "visitNotes": "The Class C rentals page lists Ramsey among its pick-up locations, and several units are marked “Rentals Available in … Ramsey.” Pleasureland also rents Class A and B motorhomes, travel trailers, fifth wheels and passenger vans.",
+   "feeNotes": "As listed on 2026-12-03: dog fee $150 and cleaning fees up to $200 if evidence of the dog is found; motorhome advance payment $750; motorhomes have a 7-day minimum from May 20 to Labor Day; returns after 11:00 AM incur a $200 late fee (rental FAQ). The rentals page lists Class C rentals from $1,775 weekly and Class A from $2,795 weekly.",
+   "sources": [
+    {
+     "label": "Pleasureland RV rentals",
+     "url": "https://www.pleasurelandrv.com/rentals"
+    },
+    {
+     "label": "Pleasureland Class C rentals",
+     "url": "https://www.pleasurelandrv.com/rentals/class-c-rentals"
+    },
+    {
+     "label": "Pleasureland rental FAQ",
+     "url": "https://www.pleasurelandrv.com/rentals/faq"
+    },
+    {
+     "label": "Pleasureland rental services",
+     "url": "https://www.pleasurelandrv.com/rentals/rental-services"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pleasureland RV — Shakopee",
+   "area": "Valley Park Dr, Shakopee (southwest metro, near US-169)",
+   "address": "550 Valley Park Drive, Shakopee, MN 55379",
+   "phone": "800-445-2612",
+   "website": "https://www.pleasurelandrv.com/rentals",
+   "bookingUrl": "https://www.pleasurelandrv.com/rentals/class-c-rentals",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Rental pick-up times are not published as store hours: the rental FAQ says exact pick-up times are set within 7 days of the pick-up date and RVs must be returned by 11:00 AM. The site’s general hours (sales Monday–Friday 8 AM – 5 PM, Saturday 9 AM – 2 PM, Sunday closed) are dealership sales hours, not rental hours."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Pleasureland’s rental FAQ says dogs are allowed for a fee (no cats) and that one-way rentals are offered, with rates based on distance and season. Its rental services page offers a delivery bundle (deliver, set up, break down and pick up) for any unit, quoted by the rental office.",
+   "visitNotes": "Several Class C units are marked available in Shakopee on the Class C rentals page, including a 24-foot Sprinter-based Class C listed as available only in Shakopee.",
+   "feeNotes": "As listed on 2026-12-03: dog fee $150 and cleaning fees up to $200 if evidence of the dog is found; motorhome advance payment $750; motorhomes have a 7-day minimum from May 20 to Labor Day; returns after 11:00 AM incur a $200 late fee (rental FAQ). The rentals page lists Class C rentals from $1,775 weekly and Class A from $2,795 weekly.",
+   "sources": [
+    {
+     "label": "Pleasureland RV rentals",
+     "url": "https://www.pleasurelandrv.com/rentals"
+    },
+    {
+     "label": "Pleasureland Class C rentals",
+     "url": "https://www.pleasurelandrv.com/rentals/class-c-rentals"
+    },
+    {
+     "label": "Pleasureland rental FAQ",
+     "url": "https://www.pleasurelandrv.com/rentals/faq"
+    },
+    {
+     "label": "Pleasureland rental services",
+     "url": "https://www.pleasurelandrv.com/rentals/rental-services"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Voyager Campervans — Minneapolis",
+   "area": "32nd Ave S, Minneapolis (south Minneapolis)",
+   "address": "2657 32nd Ave S, Minneapolis, MN 55406",
+   "phone": "(612) 567-0273",
+   "website": "https://voyagercampervans.com/minneapolis1/",
+   "bookingUrl": "https://voyagercampervans.com/minneapolis1/",
+   "hours": {
+    "monday": "By appointment only",
+    "tuesday": "By appointment only",
+    "wednesday": "By appointment only",
+    "thursday": "By appointment only",
+    "friday": "By appointment only",
+    "saturday": "By appointment only",
+    "sunday": "By appointment only",
+    "notes": "The Minneapolis page lists the location as “By appointment only” and publishes no fixed hours."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "Voyager’s FAQ says dogs are welcome and answers “Yes” to one-way rentals; vans can go out of state. Delivery is not mentioned.",
+   "visitNotes": "Rents campervans rather than motorhomes: the 2-person Voyager Minny and a 4-person Voyager build. Pick-up is by appointment, which can include weekends.",
+   "feeNotes": "As listed on 2026-12-03 on the Voyager FAQ: $30 additional cleaning fee if you bring a dog; if the tank is not refilled, the normal pump rate plus a $5 convenience charge.",
+   "sources": [
+    {
+     "label": "Voyager Campervans Minneapolis page",
+     "url": "https://voyagercampervans.com/minneapolis1/"
+    },
+    {
+     "label": "Voyager Campervans FAQ",
+     "url": "https://voyagercampervans.com/minneapolis1/faq/"
+    },
+    {
+     "label": "Voyager Campervans contact page",
+     "url": "https://voyagercampervans.com/minneapolis1/contact/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Adventure Camper Company — Shakopee",
+   "area": "Omega Dr, Shakopee (southwest metro)",
+   "address": "1958 Omega Dr, Shakopee, MN",
+   "phone": "(952) 444-0802",
+   "website": "https://www.adventurecampercompany.com/rv-rental-shakopee",
+   "bookingUrl": "https://www.adventurecampercompany.com/book-now",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The company’s pages do not publish office hours; every rental is picked up from its Shakopee home base, and live open dates are on its booking page."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "The FAQ says dogs are allowed in most of its rentals (pet fees apply) and that it offers full-service delivery and setup, including leveling and connecting hookups. One-way rentals are not mentioned.",
+   "visitNotes": "Rents travel trailers (bunkhouse layouts sleeping 5–8), not motorhomes — you need a tow vehicle unless you book delivery. Pick-up and drop-off are at 1958 Omega Dr; the page does not give a ZIP code.",
+   "feeNotes": "As listed on 2026-12-03 on the Shakopee page: trailers from $115 per night (fleet shown at $115, $135 and $145 per night); pet fees apply but the amount is not published.",
+   "sources": [
+    {
+     "label": "Adventure Camper Company Shakopee page",
+     "url": "https://www.adventurecampercompany.com/rv-rental-shakopee"
+    },
+    {
+     "label": "Adventure Camper Company FAQ",
+     "url": "https://www.adventurecampercompany.com/faq"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Fireside RV Rental — Buffalo (Minneapolis area)",
+   "area": "Hwy 55, Buffalo (Wright County, west of Minneapolis)",
+   "address": "1605 Hwy 55, Buffalo, MN 55313",
+   "phone": "(612) 387-0293",
+   "website": "https://buffalo.firesidervrental.com/",
+   "bookingUrl": "https://buffalo.firesidervrental.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Buffalo franchise page does not publish office hours."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The page says it rents drivable Class C motorhomes and travel trailers, with local pick-up and return or delivery from 1 to 500 miles. Pets and one-way rentals are not mentioned on the page, so those flags are off.",
+   "visitNotes": "An independently owned Fireside RV Rental franchise that serves the Twin Cities. Request a quote or delivery through the page.",
+   "sources": [
+    {
+     "label": "Fireside RV Rental Buffalo page",
+     "url": "https://buffalo.firesidervrental.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-03"
+  }
+ ]
+}
