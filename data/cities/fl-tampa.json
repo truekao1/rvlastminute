@@ -1,0 +1,350 @@
+{
+ "slug": "fl-tampa",
+ "city": "Tampa",
+ "citySlug": "tampa",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Tampa Bay depots in Tampa, Riverview and Gibsonton, plus Valrico, Plant City, Largo and Palm Harbor",
+ "lastUpdated": "2026-12-04",
+ "intro": "These Tampa Bay listings were checked on operator-owned pages on December 4, 2026. Cruise America’s Tampa depot is in Riverview on US-301, open Monday–Saturday. Journey USA RV rents motorhomes and trailers from east Tampa near the fairgrounds and is the only local fleet here that publishes a one-way option (it charges the return leg at cost). Three fleets work out of Gibsonton just south of Tampa — Tampa RV Rentals, WanderCamp and Suncoast RV — and all three deliver. Farther out are ACW RV Rentals in Valrico, H & L RVs (towable campers) in Plant City, FloridaBlueSky Adventures in Largo and Palm Harbor RV Rentals in Palm Harbor. For a last-minute weekend, Cruise America, Journey USA RV, WanderCamp and H & L publish Saturday hours; Suncoast handles weekend pick-ups only by special arrangement at extra cost. Several operators do not publish hours, and many set minimum stays of two or more nights. Hours and flags are copied from each operator’s page. This is a starting sample of verified depots, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Tampa (Riverview)",
+   "area": "US-301 South, Riverview (southeast of Tampa)",
+   "address": "6509 US Highway 301 South, Riverview, FL 33578",
+   "phone": "(813) 741-9568",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/florida/tampa",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/florida/tampa",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 5:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Tampa location page, which lists the depot as G and M Auto Sales Inc RV Rental Center in Riverview. No seasonal table is shown on that page."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "Cruise America’s rental FAQ says pets are welcomed (customer cleans up after the pet or pays a cleaning fee) and says one-way reservations are available between most rental centers by advance reservation only, subject to availability. Delivery is not mentioned.",
+   "visitNotes": "The location page lists the 30-foot Large and 25-foot Standard motorhomes in its Tampa inventory. Open Saturdays until 5 PM; closed Sundays.",
+   "feeNotes": "As listed on 2026-12-04 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; generator fee $3.50 per hour; the $300 reservation down payment is not refundable once a one-way reservation is confirmed.",
+   "sources": [
+    {
+     "label": "Cruise America Tampa location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/florida/tampa"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Journey USA RV — Tampa",
+   "area": "E US Hwy 92 near the I-4/I-75 junction and the fairgrounds, east Tampa",
+   "address": "9610 E. US Hwy 92, Tampa, FL 33610",
+   "phone": "(813) 802-9285",
+   "website": "https://journeyusarv.com/",
+   "bookingUrl": "https://journeyusarv.com/book-now/",
+   "hours": {
+    "monday": "9:00 AM – 3:30 PM",
+    "tuesday": "9:00 AM – 3:30 PM",
+    "wednesday": "9:00 AM – 3:30 PM",
+    "thursday": "9:00 AM – 3:30 PM",
+    "friday": "9:00 AM – 3:30 PM",
+    "saturday": "10:00 AM – 2:00 PM",
+    "sunday": "Not published",
+    "notes": "Hours as published on the Journey USA RV site (Mon–Fri 9:00–3:30 and Sat 10:00–2:00). Sunday hours are not published."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "The rental FAQ says it offers one-way rentals but must organize the return to Tampa, charging the return leg at cost; it allows dogs in most RVs but no cats. The site says it delivers RVs statewide across Florida, with delivery fees based on distance from Tampa.",
+   "visitNotes": "Family-owned fleet of Class A, B and C motorhomes, travel trailers and fifth wheels; pick up at the lot or ask for delivery. The rental FAQ states a two-night minimum (another page on the same site says 1 day, varying by vehicle and season), so confirm when booking.",
+   "feeNotes": "As listed on 2026-12-04 on the rental FAQ: $325 prep fee on all rentals; security deposits of $2,500–$3,000 depending on the unit (no cash); 300 miles per day included, then $0.40 per mile; 5 generator hours per day included, then $3 per hour. The site says pet-friendly rentals carry an additional cleaning fee.",
+   "sources": [
+    {
+     "label": "Journey USA RV home page",
+     "url": "https://journeyusarv.com/"
+    },
+    {
+     "label": "Journey USA RV rental FAQ",
+     "url": "https://journeyusarv.com/rental-faq/"
+    },
+    {
+     "label": "Journey USA RV rentals page",
+     "url": "https://journeyusarv.com/rentals"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Tampa RV Rentals — Gibsonton",
+   "area": "Messler Rd, Gibsonton (just off I-75, south of Tampa)",
+   "address": "11711 Messler Rd, Gibsonton, FL",
+   "phone": "(813) 322-2462",
+   "website": "https://www.tamparvrentals.com/",
+   "bookingUrl": "https://www.tamparvrentals.com/book-rv-rentals-in-tampa-fl",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office hours; it advertises flexible pick-up and drop-off times."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The site says it delivers and sets up RVs at campsites, events and homes across the Tampa Bay area and beyond, and offers an “Airport Pickup” add-on for renters flying into Tampa International. Pets and one-way rentals are not mentioned, so those flags are off.",
+   "visitNotes": "Rents Class A, B and C motorhomes and travel trailers. Pick up at the Gibsonton lot (address from the site’s FAQ) or book delivery.",
+   "sources": [
+    {
+     "label": "Tampa RV Rentals home page",
+     "url": "https://www.tamparvrentals.com/"
+    },
+    {
+     "label": "Tampa RV Rentals FAQ",
+     "url": "https://www.tamparvrentals.com/faq"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "WanderCamp RV Rentals — Gibsonton",
+   "area": "Lewis Ave, Gibsonton (south of Tampa)",
+   "address": "6128 Lewis Avenue, Gibsonton, FL 33534",
+   "phone": "813-924-1136",
+   "website": "https://wandercamprv.com/",
+   "bookingUrl": "https://wandercamprv.com/",
+   "hours": {
+    "monday": "9:00 AM – 6:00 PM",
+    "tuesday": "9:00 AM – 6:00 PM",
+    "wednesday": "9:00 AM – 6:00 PM",
+    "thursday": "9:00 AM – 6:00 PM",
+    "friday": "9:00 AM – 6:00 PM",
+    "saturday": "9:00 AM – 6:00 PM",
+    "sunday": "Not published",
+    "notes": "Hours as published on the WanderCamp site (Monday–Saturday 9am–6pm). Sunday hours are not published. The listed address is the RV pick-up and drop-off point; the site also lists a separate mailing address in Wimauma."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The site says it rents Class A–C motorhomes and travel trailers for pick-up, or can deliver anywhere in Florida with delivery and set-up packages, and advertises unlimited mileage and generator use. Pets and one-way rentals are not mentioned.",
+   "visitNotes": "Locally owned fleet serving Tampa, St. Petersburg, Clearwater, Sarasota and Sebring. Call or start a reservation on the site.",
+   "sources": [
+    {
+     "label": "WanderCamp RV Rentals home page",
+     "url": "https://wandercamprv.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Suncoast RV Rental — Gibsonton",
+   "area": "Lewis Ave, Gibsonton (south of Tampa)",
+   "address": "6114 Lewis Ave, Gibsonton, FL 33534",
+   "phone": "(813) 984-0107",
+   "website": "https://www.suncoastrvrental.com/",
+   "bookingUrl": "https://www.suncoastrvrental.com/",
+   "hours": {
+    "monday": "9:00 AM – 12:00 PM (pick-up by appointment)",
+    "tuesday": "9:00 AM – 12:00 PM (pick-up by appointment)",
+    "wednesday": "9:00 AM – 12:00 PM (pick-up by appointment)",
+    "thursday": "9:00 AM – 12:00 PM (pick-up by appointment)",
+    "friday": "9:00 AM – 12:00 PM (pick-up by appointment)",
+    "saturday": "By special pre-arrangement (additional cost)",
+    "sunday": "By special pre-arrangement (additional cost)",
+    "notes": "From the Suncoast FAQ: all pick-ups are by appointment, 9:00 AM to 12 noon on weekdays; Saturday, Sunday and holiday pick-ups need special pre-arrangement at additional cost. Returns are due by noon. The site prints the street as “6114 Lews Ave”."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The site says delivery, setup and pick-up are available statewide 7 days a week and advertises a free generator and up to 200 free miles per day. Pets and one-way rentals are not mentioned.",
+   "visitNotes": "Fleet of new Class A and Class C motorhomes booked directly with the company. The FAQ lists a 2-night (diesel) or 3-night (gas) minimum, and a 4-night minimum in the third week of March.",
+   "feeNotes": "As listed on 2026-12-04 on the FAQ: returns between noon and 2 PM are charged per hour or partial hour, between 2 and 5 PM an extra half-day, and after 5 PM an extra day.",
+   "sources": [
+    {
+     "label": "Suncoast RV Rental home page",
+     "url": "https://www.suncoastrvrental.com/"
+    },
+    {
+     "label": "Suncoast RV Rental FAQ",
+     "url": "https://www.suncoastrvrental.com/faq"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "FloridaBlueSky Adventures — Largo",
+   "area": "Starkey Rd, Largo (Pinellas County)",
+   "address": "2255 Starkey Rd, Largo, FL 33771",
+   "phone": "(727) 656-7555",
+   "website": "https://rvrentaltampabay.com/",
+   "bookingUrl": "https://rvrentaltampabay.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Office hours are not published. The site says that for rentals under 7 days, pick-up time in Tampa, Largo and Orlando is 3 PM and return is by 10 AM daily."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The site says that with a 7-day minimum rental period it delivers RVs all over Central Florida. Pets and one-way rentals are not mentioned.",
+   "visitNotes": "Family-operated private RV rental in Tampa Bay since 2017 with a small fleet of motorhomes; pick-ups also offered in Tampa and Orlando. Second phone listed: (727) 623-8575.",
+   "sources": [
+    {
+     "label": "FloridaBlueSky Adventures home page",
+     "url": "https://rvrentaltampabay.com/"
+    },
+    {
+     "label": "FloridaBlueSky Adventures contact page",
+     "url": "https://rvrentaltampabay.com/contact/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "ACW RV Rentals — Valrico",
+   "area": "Valrico (east of Tampa, near Brandon)",
+   "address": "4451 Mohican Trail, Valrico, FL 33594",
+   "phone": "(813) 502-1822",
+   "website": "https://acwrvrentals.com/",
+   "bookingUrl": "https://acwrvrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pick-up hours."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "The site describes flexible rental periods from a weekend to a month. Pets, one-way rentals and delivery are not stated as policies on the operator’s pages, so those flags are off.",
+   "visitNotes": "Family-owned business founded in 2018 renting Class C motorhomes from Valrico. Contact by phone or email (A.Wright@acwrvrentals.com).",
+   "sources": [
+    {
+     "label": "ACW RV Rentals home page",
+     "url": "https://acwrvrentals.com/"
+    },
+    {
+     "label": "ACW RV Rentals contact page",
+     "url": "https://acwrvrentals.com/contact-2/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "H & L RVs — Plant City",
+   "area": "James L Redman Pkwy, Plant City (east of Tampa)",
+   "address": "4511 James L Redman Parkway, Plant City, FL 33567",
+   "phone": "813-340-4936",
+   "website": "https://www.handlrvs.com/",
+   "bookingUrl": "https://www.handlrvs.com/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "10:00 AM – 4:00 PM",
+    "sunday": "By appointment",
+    "notes": "Dealership hours as published on the H & L RVs site. Rental campers can be viewed in person by appointment only; rental pick-up is at 3:00 PM and return by 12:00 PM (noon)."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Rents towable campers (a tow vehicle with a 2 5/16 ball hitch, brake controller and 7-pin connector is required). The site offers delivery and setup and says to ask about its pet-friendly campers. One-way rentals are not mentioned.",
+   "visitNotes": "Used-RV dealer that also rents travel trailers, with a try-before-you-buy option.",
+   "feeNotes": "As listed on 2026-12-04: delivery and setup from a $125 minimum fee covering up to 20 miles (pack-up and return to the lot at no extra charge); generators for 30-amp campers $55 per day; $95 fee if tanks are not emptied; non-refundable $125 deposit to reserve.",
+   "sources": [
+    {
+     "label": "H & L RVs home page (rental rates and terms)",
+     "url": "https://www.handlrvs.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Palm Harbor RV Rentals — Palm Harbor",
+   "area": "East Lake Rd, Palm Harbor (north Pinellas County)",
+   "address": "36181 E Lake Rd S #296, Palm Harbor, FL 34685",
+   "phone": "727-776-9248",
+   "website": "https://palmharborrvrentals.com/",
+   "bookingUrl": "https://palmharborrvrentals.com/",
+   "hours": {
+    "monday": "9:00 AM – 8:00 PM",
+    "tuesday": "9:00 AM – 8:00 PM",
+    "wednesday": "9:00 AM – 8:00 PM",
+    "thursday": "9:00 AM – 8:00 PM",
+    "friday": "9:00 AM – 8:00 PM",
+    "saturday": "9:00 AM – 8:00 PM",
+    "sunday": "9:00 AM – 8:00 PM",
+    "notes": "The site lists working hours of Mon–Sun 9AM–8PM and says the fleet can be seen by appointment only; an earlier version of the page listed Mon–Fri 9AM–8PM with weekends closed, so confirm before visiting."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "The FAQ says select RVs can be delivered and fully set up at your campsite or destination, and that some RVs are pet-friendly (check the listing details). One-way rentals are not mentioned.",
+   "visitNotes": "Family-owned rental of camper vans, travel trailers and delivered glamping campers around Tampa Bay and the Gulf Coast. Call to arrange an appointment.",
+   "sources": [
+    {
+     "label": "Palm Harbor RV Rentals home page",
+     "url": "https://palmharborrvrentals.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-04"
+  }
+ ]
+}
