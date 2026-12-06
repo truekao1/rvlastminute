@@ -1,0 +1,351 @@
+{
+ "slug": "fl-orlando",
+ "city": "Orlando",
+ "citySlug": "orlando",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Orlando depots in west Orlando, Kissimmee, Sanford and Longwood, plus delivery-only fleets serving Disney’s Fort Wilderness from southeast Orlando and Auburndale",
+ "lastUpdated": "2026-12-05",
+ "intro": "These Orlando-area listings were checked on operator-owned pages on December 5, 2026. Cruise America’s Orlando depot is in Kissimmee on North Orange Blossom Trail, open Monday–Saturday this season. Road Bear RV and El Monte RV share a depot on West Colonial Drive in west Orlando, open seven days 9 AM – 4 PM with afternoon pick-ups. Indie Campers lists an Orlando pick-up center and advertises one-way trips. North of the city, Fireside RV Rental has franchises in Sanford and Longwood that rent for pickup or delivery. Several fleets rent delivered campers only — handy for Disney’s Fort Wilderness: KORV in southeast Orlando, plus Meacham’s RV and Little Sunshine RV Rentals, both based in Auburndale about 50 miles southwest. For one-way trips, Cruise America, Road Bear and Indie Campers publish one-way options from Orlando. For a last-minute weekend, Cruise America, Road Bear, El Monte, KORV and Meacham’s publish weekend hours. Several operators do not publish hours, and many set minimum stays of three or more nights. Hours and flags are copied from each operator’s page. This is a starting sample of verified depots, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Orlando (Kissimmee)",
+   "area": "N Orange Blossom Trail, Kissimmee (south of Orlando)",
+   "address": "2915 N. Orange Blossom Tr., Kissimmee, FL 34744",
+   "phone": "(407) 931-1409",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/florida/orlando-kissimmee",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/florida/orlando-kissimmee",
+   "hours": {
+    "monday": "8:30 AM – 5:00 PM",
+    "tuesday": "8:30 AM – 5:00 PM",
+    "wednesday": "8:30 AM – 5:00 PM",
+    "thursday": "8:30 AM – 5:00 PM",
+    "friday": "8:30 AM – 5:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours from the official location page. Current season (Oct 11 – Apr 4): Mon–Fri 8:30 AM – 5:00 PM, Sat 9:00 AM – 4:00 PM, Sun closed. Apr 6 – Oct 10: Mon–Sat 8:00 AM – 5:00 PM, Sun closed. The site is an RV sales and rental center."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "The Orlando location page says Cruise America offers one-way rentals (additional fees may apply), and the rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability. Both pages say pets are welcome. Delivery is not mentioned.",
+   "visitNotes": "Open Saturdays (9 AM – 4 PM this season); closed Sundays. Book or check pricing on the location page.",
+   "feeNotes": "As listed on 2026-12-05 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; generator fee $3.50 per hour; the $300 reservation down payment is not refundable once a one-way reservation is confirmed.",
+   "sources": [
+    {
+     "label": "Cruise America Orlando (Kissimmee) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/florida/orlando-kissimmee"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Road Bear RV — Orlando",
+   "area": "W Colonial Dr, west Orlando (about 13 miles from MCO)",
+   "address": "3800 West Colonial Drive, Suite B, Orlando, FL 32808",
+   "phone": "+1 (407) 872-7730",
+   "website": "https://www.roadbearrv.com/rv-rental-locations/orlando-florida",
+   "bookingUrl": "https://www.roadbearrv.com/rv-rental-locations/orlando-florida",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "9:00 AM – 4:00 PM",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 4:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "9:00 AM – 4:00 PM",
+    "notes": "Branch hours as published on the Road Bear Orlando page (Monday–Sunday 9:00 AM – 4:00 PM). Closed New Year’s Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas. Pick-up after 1:00 PM and drop-off before 10:00 AM, scheduled during online check-in."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "Road Bear RV’s official one-way deals page lists Orlando as a pick-up and drop-off location. Confirm the route and any fee when you book. Pets and delivery are not stated for this branch.",
+   "visitNotes": "Shares a building and branch phone line with El Monte RV’s Orlando depot. Shuttle transfers from listed hotels must be requested in online check-in at least 31 days before pick-up. Standard weekday pick-up is 1–4 PM; earlier pick-up may cost extra.",
+   "feeNotes": "Late returns incur an additional fee, per the branch page; no amount is published there.",
+   "sources": [
+    {
+     "label": "Road Bear RV Orlando location page",
+     "url": "https://www.roadbearrv.com/rv-rental-locations/orlando-florida"
+    },
+    {
+     "label": "Road Bear RV one-way deals page",
+     "url": "https://www.roadbearrv.com/rental-deals/one-ways"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "El Monte RV — Orlando",
+   "area": "W Colonial Dr, west Orlando (about 13 miles from MCO)",
+   "address": "3800 West Colonial Dr., Orlando, Florida, 32808",
+   "phone": "+1 (407) 872-7730",
+   "website": "https://www.elmonterv.com/rv-rental-locations/orlando-florida",
+   "bookingUrl": "https://www.elmonterv.com/rv-rental-locations/orlando-florida",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "9:00 AM – 4:00 PM",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 4:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "9:00 AM – 4:00 PM",
+    "notes": "Branch hours as published on the El Monte RV Orlando page: Monday–Sunday 9:00 AM – 4:00 PM in both seasons (Oct 1 – Mar 31 and Apr 1 – Sep 30). Closed on major holidays. Pick-up after 1:00 PM; drop-off before 10:00 AM."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "El Monte RV runs a one-way rentals program, but the pages we checked do not say which one-way routes include Orlando, so we did not flag it; ask when booking. Pets and delivery are not stated on the Orlando branch page.",
+   "visitNotes": "Same address and branch phone as Road Bear RV Orlando. No after-hours pick-ups: late arrivals pick up the next day the office is open. Allow 1–2 hours for pick-up.",
+   "feeNotes": "As listed on 2026-12-05 on the branch page: a $1,500 security deposit is due at pick-up on a credit card in the primary renter’s name (higher during major events); late returns pay the time-slot difference plus a $50 hourly late fee.",
+   "sources": [
+    {
+     "label": "El Monte RV Orlando location page",
+     "url": "https://www.elmonterv.com/rv-rental-locations/orlando-florida"
+    },
+    {
+     "label": "El Monte RV one-way rentals page",
+     "url": "https://www.elmonterv.com/one-way-rv-rentals"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Kissimmee Orlando RV Rental (KORV) — Orlando",
+   "area": "Narcoossee Rd, southeast Orlando (delivery-only rentals)",
+   "address": "6766 Narcoossee Road, Orlando, FL 32822",
+   "phone": "(407) 368-7899",
+   "website": "https://www.korvrental.com/",
+   "bookingUrl": "https://www.korvrental.com/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "9:30 AM – 12:30 PM",
+    "notes": "Hours of operation as published on the KORV contact page (Eastern time). The contact page lists the Narcoossee Road address as the reservation pick-up location, by appointment only."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "KORV delivers and fully sets up travel trailers and fifth wheels at campgrounds and events, and says it is a Disney Featured Provider authorized to deliver to Fort Wilderness without you present. It does not rent campers for renters to tow themselves. Dogs only are allowed (pet fee applies). One-way rentals are not mentioned.",
+   "visitNotes": "Standard pricing assumes a four-night minimum; shorter stays cost more per night. Tent-site deliveries (no sewer) add a waste service fee. On pickup day, KORV arrives about an hour before campground checkout.",
+   "feeNotes": "As listed on 2026-12-05 on the KORV FAQ: tent-site waste service fee $95–$125; extra guests beyond six $25 one time; cancellations 31+ days out lose a $199 administrative fee, and cancellations within 30 days forfeit deposits; reservation change fee $35.",
+   "sources": [
+    {
+     "label": "KORV home page",
+     "url": "https://www.korvrental.com/"
+    },
+    {
+     "label": "KORV contact page",
+     "url": "https://www.korvrental.com/contact"
+    },
+    {
+     "label": "KORV FAQ",
+     "url": "https://www.korvrental.com/faq"
+    },
+    {
+     "label": "KORV Fort Wilderness page",
+     "url": "https://www.korvrental.com/fort-wilderness"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Fireside RV Rental — Sanford",
+   "area": "Riverview Ave, Sanford (north of Orlando)",
+   "address": "656 Riverview Ave, Sanford, FL 32771",
+   "phone": "(407) 808-0770",
+   "website": "https://sanford.firesidervrental.com/",
+   "bookingUrl": "https://sanford.firesidervrental.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Fireside Sanford site does not publish office or pick-up hours; times are arranged when you book."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The site says Fireside delivers, sets up and removes RVs at approved campgrounds, RV parks and event sites across Central Florida (including Fort Wilderness), or you can pick up and return locally. Rentals include Class A, Class C and travel trailers. One-way rentals and pets are not mentioned.",
+   "visitNotes": "Rentals start at a 3-night minimum, with weekly and monthly rates. Every booking includes insurance and 24/7 roadside assistance, per the site.",
+   "feeNotes": "As listed on 2026-12-05 on the Sanford site: delivery from 1 to 250 miles at $5 per mile.",
+   "sources": [
+    {
+     "label": "Fireside RV Rental Sanford home page",
+     "url": "https://sanford.firesidervrental.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Fireside RV Rental — Longwood",
+   "area": "Des Pinar Ln, Longwood (Seminole County, north of Orlando)",
+   "address": "133 Des Pinar Ln, Longwood, FL 32750",
+   "phone": "(407) 801-2546",
+   "website": "https://longwood.firesidervrental.com/",
+   "bookingUrl": "https://longwood.firesidervrental.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Fireside Longwood site does not publish office or pick-up hours; times are arranged when you book."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "The site says Fireside Longwood delivers and sets up RVs at approved campgrounds, event sites and RV parks (including Fort Wilderness and Wekiwa Springs) and can meet groups at MCO or Sanford airport with a drivable RV; local pickup and return is also offered. It says some RVs are pet-friendly, with availability and fees varying by unit. One-way rentals are not mentioned; interstate travel is allowed.",
+   "visitNotes": "Fleet includes travel trailers, Class B and drivable RVs. Note pet requests when you book.",
+   "feeNotes": "The site advertises delivery of 1–500 miles but does not publish a per-mile rate.",
+   "sources": [
+    {
+     "label": "Fireside RV Rental Longwood home page",
+     "url": "https://longwood.firesidervrental.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Indie Campers — Orlando",
+   "area": "Orlando pick-up center (address listed on the Orlando page)",
+   "address": "1013 W Michigan St, Orlando, FL 32805",
+   "phone": "+1 855-785-5096",
+   "website": "https://indiecampers.com/discover/en-us/rent-an-rv/orlando",
+   "bookingUrl": "https://indiecampers.com/discover/en-us/rent-an-rv/orlando",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Orlando page does not publish pick-up center hours; times are set when you book."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "The Orlando page advertises flexible one-way options, with drop-offs including Miami, Tampa and Nashville (fees vary by route and season), and its FAQ says the RVs are pet-friendly (one pet per motorhome, up to 30 kg, with the extra cleaning service purchased at booking). Delivery is not mentioned.",
+   "visitNotes": "The page lists 1013 W Michigan St as its pick-up center, but the map pin and business data on the same page point to a location farther north (225 E Palmetto Ave, ZIP 32750); confirm the pick-up address in your booking. Unlimited mileage and 24/7 road assistance are included, per the page.",
+   "feeNotes": null,
+   "sources": [
+    {
+     "label": "Indie Campers Orlando page",
+     "url": "https://indiecampers.com/discover/en-us/rent-an-rv/orlando"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Meacham’s RV — Auburndale (delivers to Fort Wilderness)",
+   "area": "US Hwy 92 W, Auburndale (Polk County, about 50 miles southwest of Orlando)",
+   "address": "1105 US Hwy 92 W, Auburndale, FL 33823",
+   "phone": "(941) 224-4939",
+   "website": "https://traveltrailerrent.com/",
+   "bookingUrl": "https://traveltrailerrent.com/",
+   "hours": {
+    "monday": "8:00 AM – 8:00 PM",
+    "tuesday": "8:00 AM – 8:00 PM",
+    "wednesday": "8:00 AM – 8:00 PM",
+    "thursday": "8:00 AM – 8:00 PM",
+    "friday": "8:00 AM – 8:00 PM",
+    "saturday": "8:00 AM – 8:00 PM",
+    "sunday": "8:00 AM – 8:00 PM",
+    "notes": "Hours as published on the Meacham’s RV site: Monday–Sunday 8 AM – 8 PM."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "Meacham’s RV says it is a Disney Featured Provider and rents delivered travel trailer packages for Disney’s Fort Wilderness, Westgate River Ranch and other Florida destinations. Pets and one-way rentals are not mentioned.",
+   "visitNotes": "Trailers arrive set up with bedding and a stocked kitchen, per the operator. Call or email to book.",
+   "feeNotes": null,
+   "sources": [
+    {
+     "label": "Meacham’s RV home page",
+     "url": "https://traveltrailerrent.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Little Sunshine RV Rentals — Auburndale (delivers to Orlando)",
+   "area": "Thornhill Rd, Auburndale (Polk County, about 50 miles southwest of Orlando)",
+   "address": "1815 Thornhill Rd, Auburndale, FL 33823",
+   "phone": "863-949-1330",
+   "website": "https://littlesunshinervrentals.com/",
+   "bookingUrl": "https://littlesunshinervrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office hours; call or text to check availability."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "Family-owned fleet of travel trailers that are delivered, leveled and connected at your campsite. Popular delivery areas listed include Orlando, Celebration, Davenport, Lakeland, Tampa and Ocala. Pets and one-way rentals are not mentioned.",
+   "visitNotes": "You reserve with a deposit; the balance is due on delivery day.",
+   "feeNotes": "As listed on 2026-12-05 on the home page: travel trailers from $98 to $138 per night plus taxes and fees, depending on the unit; a non-refundable $100 deposit is credited toward the rental total.",
+   "sources": [
+    {
+     "label": "Little Sunshine RV Rentals home page",
+     "url": "https://littlesunshinervrentals.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-05"
+  }
+ ]
+}
