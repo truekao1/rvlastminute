@@ -1,0 +1,318 @@
+{
+ "slug": "tx-san-antonio",
+ "city": "San Antonio",
+ "citySlug": "san-antonio",
+ "state": "TX",
+ "stateName": "Texas",
+ "focus": "San Antonio depots and fleets in Converse, north and south San Antonio, Schertz, Boerne and Canyon Lake, plus a New Braunfels delivery-only fleet",
+ "lastUpdated": "2026-12-07",
+ "intro": "These San Antonio-area listings were checked on operator-owned pages on December 7, 2026. Cruise America’s San Antonio depot is actually in Canyon Lake, north of the city, open weekdays and Saturday mornings, and it publishes one-way options to cities such as Austin and Dallas. American Dream Vacations rents motorhomes and towables from Boerne on IH-10 West and allows pets in all motorhomes. Three local fleets rent travel trailers inside the metro — ANP RV Rentals in Converse, Sunny Side Up Rentals on Bulverde Road and Granny RV in south San Antonio — and Get Out Of Town RV Rentals in Schertz offers pickup or free delivery within 30 miles. Fireside RV Rental’s San Antonio franchise rents for pickup or delivery, and Pampered Pioneer in New Braunfels delivers set-up campers to San Antonio. Several operators do not publish hours, and two publish no street address, which we note on their listings. This is a starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — San Antonio (Canyon Lake)",
+   "area": "S Access Rd, Canyon Lake (Comal County, north of San Antonio)",
+   "address": "16415 S Access Rd, Canyon Lake, TX 78133",
+   "phone": "(830) 935-4503",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/texas/san-antonio",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/texas/san-antonio",
+   "hours": {
+    "monday": "8:00 AM – 5:00 PM",
+    "tuesday": "8:00 AM – 5:00 PM",
+    "wednesday": "8:00 AM – 5:00 PM",
+    "thursday": "8:00 AM – 5:00 PM",
+    "friday": "8:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 1:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official San Antonio location page, which lists the depot as Texas Country RV, RV Rental Center. The page shows one schedule for the whole year (Jan 1 – Dec 31)."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "The San Antonio location page says renters starting or ending in San Antonio are welcome to do a one-way RV rental, for example to or from Austin or Dallas. The rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome. Delivery is not mentioned.",
+   "visitNotes": "Cruise America’s San Antonio depot is in Canyon Lake, roughly between San Antonio and New Braunfels — not in the city itself. Open Saturday mornings (9 AM – 1 PM); closed Sundays.",
+   "feeNotes": "As listed on 2026-12-07 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; a $300 reservation down payment is required, and a minimum $500 security deposit is due before departure.",
+   "sources": [
+    {
+     "label": "Cruise America San Antonio location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/texas/san-antonio"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "American Dream Vacations — San Antonio (Boerne)",
+   "area": "IH-10 West, Boerne (about 10 miles northwest of downtown San Antonio, per the operator)",
+   "address": "28840 IH 10 West, Boerne, TX 78006",
+   "phone": "830-981-8835",
+   "website": "https://www.americandreamvacations.net/website.php?wid=1",
+   "bookingUrl": "https://www.americandreamvacations.net/website.php?wid=1",
+   "hours": {
+    "monday": "8:00 AM – 6:00 PM",
+    "tuesday": "8:00 AM – 6:00 PM",
+    "wednesday": "8:00 AM – 6:00 PM",
+    "thursday": "8:00 AM – 6:00 PM",
+    "friday": "8:00 AM – 6:00 PM",
+    "saturday": "8:00 AM – 5:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental office hours as published on the operator’s San Antonio page. Rental pickups are Monday–Friday 2:00 – 5:00 PM and Saturday 11:00 AM – 2:00 PM; returns are due before 11:00 AM on all days."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "The San Antonio page says pets are allowed in all motorhomes with no extra deposit or upfront cleaning fee; renters pay for any pet damage or extra cleaning. It rents Class A, B, B+ and C motorhomes, travel trailers and tent campers. One-way rentals and delivery are not mentioned on that page.",
+   "visitNotes": "Directions from the page: take IH-10 West to Exit 545 (Balcones Creek Rd / Dietz Elkhorn Rd) and stay on the access road about 1/16 mile. Rates assume a 3-day minimum; 1–2 day rentals are available with a surcharge.",
+   "feeNotes": "As listed on 2026-12-07 on the operator’s San Antonio page: $300 hold deposit at reservation; $500 refundable damage deposit at pickup (non-U.S. residents add $2,000); generator $5/day flat; extra miles $0.45/mile beyond the included allowance (100 miles/day under a week, 150 miles/day for a week or more).",
+   "sources": [
+    {
+     "label": "American Dream Vacations San Antonio page",
+     "url": "https://www.americandreamvacations.net/website.php?wid=1"
+    },
+    {
+     "label": "American Dream Vacations locations page",
+     "url": "https://www.americandreamvacations.net/locations.php"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "ANP RV Rentals — Converse",
+   "area": "I-10 East access road, Converse (northeast San Antonio, next to Randolph AFB)",
+   "address": "14080 Interstate 10 East, Converse, TX 78109",
+   "phone": "(210) 667-1838",
+   "website": "https://www.anprvrentals.com/",
+   "bookingUrl": "https://www.anprvrentals.com/contact/",
+   "hours": {
+    "monday": "9:30 AM – 3:30 PM",
+    "tuesday": "9:30 AM – 3:30 PM",
+    "wednesday": "9:30 AM – 3:30 PM",
+    "thursday": "9:30 AM – 3:30 PM",
+    "friday": "9:30 AM – 3:30 PM",
+    "saturday": "By appointment only",
+    "sunday": "Closed",
+    "notes": "Business hours as published on the contact page: Monday–Friday 9:30 AM – 3:30 PM, Saturday by appointment only, Sunday closed."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "Travel-trailer rentals only (21′ to 36′, sleeping about 3 to 9), towed by the renter. The site does not mention one-way rentals, delivery or pets.",
+   "visitNotes": "On the eastbound I-10 access road between Exit 591 (FM 1518) and Exit 593 (Trainer Hale). Reservations are requested through the contact form or by phone.",
+   "sources": [
+    {
+     "label": "ANP RV Rentals home page",
+     "url": "https://www.anprvrentals.com/"
+    },
+    {
+     "label": "ANP RV Rentals contact & location page",
+     "url": "https://www.anprvrentals.com/contact/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Sunny Side Up Rentals — San Antonio",
+   "area": "Bulverde Rd, north San Antonio (78247)",
+   "address": "14627 Bulverde Road, San Antonio, TX 78247",
+   "phone": "830-219-4396",
+   "website": "https://ssu-rentals.com/",
+   "bookingUrl": "https://ssu-rentals.com/travel-trailers",
+   "hours": {
+    "monday": "5:00 AM – 10:00 PM",
+    "tuesday": "5:00 AM – 10:00 PM",
+    "wednesday": "5:00 AM – 10:00 PM",
+    "thursday": "5:00 AM – 10:00 PM",
+    "friday": "5:00 AM – 10:00 PM",
+    "saturday": "5:00 AM – 10:00 PM",
+    "sunday": "5:00 AM – 10:00 PM",
+    "notes": "The site footer says “Available daily 5am–10pm.” The travel-trailer page also lists (210) 254-3687 as a contact number."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "Rents travel trailers (plus utility, car-hauler and dump trailers). The site says it delivers within 100 miles; delivery pricing is by phone. One-way rentals and pets are not mentioned.",
+   "visitNotes": "Bookings are by phone (“Call to Book this Trailer”). The FAQ says reservations can be cancelled or changed up to 24 hours before pickup without extra fees.",
+   "feeNotes": "As listed on 2026-12-07 on the travel-trailer page: Vintage Cruiser $115/day; Zinger and Volante $165/day. Delivery is priced by phone.",
+   "sources": [
+    {
+     "label": "Sunny Side Up Rentals home page",
+     "url": "https://ssu-rentals.com/"
+    },
+    {
+     "label": "Sunny Side Up Rentals travel trailers page",
+     "url": "https://ssu-rentals.com/travel-trailers"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Granny RV — San Antonio",
+   "area": "Avondale Ave, south San Antonio (78223)",
+   "address": "538 Avondale Ave, San Antonio, TX 78223",
+   "phone": "(210) 404-5500",
+   "website": "https://grannyrv.com/",
+   "bookingUrl": "https://grannyrv.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish hours; it says to message or call 210-404-5500 for details or booking help and mentions flexible booking times."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "Rents travel trailers and campers; the site says delivery with setup is available. One-way rentals and pets are not mentioned.",
+   "visitNotes": "Units are booked online from the home page.",
+   "feeNotes": "As listed on 2026-12-07 on the home page: daily rates shown range from $90 to $129 a day depending on the trailer. Check the live booking page for current pricing.",
+   "sources": [
+    {
+     "label": "Granny RV home page",
+     "url": "https://grannyrv.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Get Out Of Town RV Rentals — Schertz",
+   "area": "Brook Hollow Dr, Schertz (northeast of San Antonio)",
+   "address": "4020 Brook Hollow Drive, Schertz, TX",
+   "phone": "210-796-8676",
+   "website": "https://www.getoutoftownrvrentals.com/",
+   "bookingUrl": "https://www.getoutoftownrvrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours; call 210-796-8676."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "Renters can pick up a travel trailer and return it, or have it delivered and set up. The site says delivery and setup are free within 30 miles of Schertz, with longer deliveries for a fee. Its Class A motorhome is delivery-and-setup only (renters may not drive it). One-way rentals and pets are not mentioned.",
+   "visitNotes": "Fleet is mostly travel trailers and fifth wheels, plus one Class A for delivery only.",
+   "feeNotes": "As listed on 2026-12-07 on the home page: Class A $160/night; conventional travel trailers $110–$150/night; individual units listed from $120 to $365.",
+   "sources": [
+    {
+     "label": "Get Out Of Town RV Rentals home page",
+     "url": "https://www.getoutoftownrvrentals.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Fireside RV Rental — San Antonio",
+   "area": "San Antonio (Texas Hill Country franchise; pickup or delivery)",
+   "address": "San Antonio, TX 78205 (no street address published)",
+   "phone": "737-235-8011",
+   "website": "https://sanantonio.firesidervrental.com/",
+   "bookingUrl": "https://sanantonio.firesidervrental.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The franchise page does not publish hours; call or text 737-235-8011."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The page says renters can pick up and return locally or choose delivery, and that Fireside delivers, levels and hooks up RVs at campgrounds and RV parks around Bexar County and the Hill Country (for example Guadalupe River State Park, Mission City RV Park and Canyon Lake). It rents travel trailers, fifth wheels and Class A, B and C motorhomes. Pets: the FAQ says some RVs are pet-friendly, with availability and fees varying by unit, so we did not mark it pet-friendly. One-way rentals are not mentioned.",
+   "visitNotes": "Every rental includes a pre-trip orientation and 24/7 roadside assistance, per the page. The page lists only city and ZIP, not a street address.",
+   "sources": [
+    {
+     "label": "Fireside RV Rental San Antonio page",
+     "url": "https://sanantonio.firesidervrental.com/"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Pampered Pioneer RV Rentals — New Braunfels (delivers to San Antonio)",
+   "area": "New Braunfels (delivery-only; serves San Antonio and the Hill Country)",
+   "address": "New Braunfels, TX (no street address published; delivery only)",
+   "phone": "954-304-2964",
+   "website": "https://www.pamperedpioneer.com/",
+   "bookingUrl": "https://www.pamperedpioneer.com/contact",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No office hours published. The FAQ says delivery times are between 12 and 4 PM (the tips page says typically 1–4 PM), renters must be finished with the unit by 10 AM on departure day unless arranged, and returns may not run past 1 PM. Call or text 954-304-2964."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Campers are delivered and set up at the renter’s campground, private property or event site; the contact page lists San Antonio, San Marcos, Austin, Bastrop, Gonzales and Round Top among its service areas. The FAQ says up to 2 pets are allowed for an added fee. The site describes delivered, set-up rentals only; one-way rentals are not mentioned.",
+   "visitNotes": "The FAQ lists a 3-night minimum year-round and a 4-night minimum on holidays and long weekends (2 nights Mon–Wed and Nov–April, except holidays and events). No pickups or deliveries on the actual holiday.",
+   "feeNotes": "As listed on 2026-12-07 on the FAQ: delivery, pickup and setup within 20 miles $200–$250; San Antonio Shooting Arena delivery $300; pets $100 plus a mandatory $69 interior damage policy; $500 charge if smoking or vaping is detected.",
+   "sources": [
+    {
+     "label": "Pampered Pioneer home page",
+     "url": "https://www.pamperedpioneer.com/"
+    },
+    {
+     "label": "Pampered Pioneer contact page",
+     "url": "https://www.pamperedpioneer.com/contact"
+    },
+    {
+     "label": "Pampered Pioneer FAQ",
+     "url": "https://www.pamperedpioneer.com/faqs"
+    },
+    {
+     "label": "Pampered Pioneer camping tips page",
+     "url": "https://www.pamperedpioneer.com/thing-to-know"
+    }
+   ],
+   "category": "rv-rental",
+   "lastChecked": "2026-12-07"
+  }
+ ]
+}
