@@ -1,0 +1,328 @@
+{
+ "slug": "nc-charlotte",
+ "city": "Charlotte",
+ "citySlug": "charlotte",
+ "state": "NC",
+ "stateName": "North Carolina",
+ "focus": "Charlotte-area depots and fleets in northeast Charlotte, Mint Hill, Concord, Monroe, Indian Trail, Rock Hill SC and Lake Wylie SC",
+ "lastUpdated": "2026-12-08",
+ "intro": "These Charlotte-area listings were checked on operator-owned pages on December 8, 2026. Cruise America runs three depots it names for Charlotte — Old Concord Road in northeast Charlotte, Monroe to the southeast and Rock Hill, South Carolina to the south — all open weekdays and Saturday mornings and closed Sundays; its rental FAQ describes one-way rentals between most centers and welcomes pets. Fireside RV Rental in Concord delivers and sets up trailers and motorhomes at campgrounds and race-weekend sites around the metro. Sovereign Vans rents Sprinter camper vans from its Indian Trail shop, Open Road RV rents from its Lake Wylie, SC dealership, Thomas RV Rentals operates near Mint Hill, and Charlotte RV Adventure Rentals rents a single Class A motorhome. Several operators do not publish hours, and one publishes no street address, which we note on their listings. This is a starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Charlotte (Old Concord Rd)",
+   "category": "rv-rental",
+   "area": "Old Concord Rd, northeast Charlotte (28213)",
+   "address": "8533 Old Concord Road, Charlotte, NC 28213",
+   "phone": "(704) 921-4844",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/charlotte",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/charlotte",
+   "hours": {
+    "monday": "8:00 AM – 5:30 PM",
+    "tuesday": "8:00 AM – 5:30 PM",
+    "wednesday": "8:00 AM – 5:30 PM",
+    "thursday": "8:00 AM – 5:30 PM",
+    "friday": "8:00 AM – 5:30 PM",
+    "saturday": "8:30 AM – 12:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Charlotte location page, which lists the rental center as Interstate Motor & Auto."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The closest Cruise America depot to uptown Charlotte. Open Saturday mornings (8:30 AM – 12 PM); closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 21′ Compact, 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-08 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Charlotte location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/charlotte"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Cruise America — Charlotte (Monroe)",
+   "category": "rv-rental",
+   "area": "Hwy 74 W, Monroe (Union County, southeast of Charlotte)",
+   "address": "4804 Hwy 74 W, Monroe, NC 28110",
+   "phone": "(704) 296-0607",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/charlotte-monroe",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/charlotte-monroe",
+   "hours": {
+    "monday": "10:00 AM – 4:00 PM",
+    "tuesday": "10:00 AM – 4:00 PM",
+    "wednesday": "10:00 AM – 4:00 PM",
+    "thursday": "10:00 AM – 4:00 PM",
+    "friday": "10:00 AM – 4:00 PM",
+    "saturday": "10:00 AM – 12:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Charlotte (Monroe) location page, which lists the rental center as Direct Automobile Transport. Some third-party directories show longer hours; we used the official page."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America lists this Monroe depot as “Charlotte (Monroe).” Short weekday window (10 AM – 4 PM) and Saturday 10 AM – noon; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 21′ Compact, 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-08 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Charlotte (Monroe) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/charlotte-monroe"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Cruise America — Charlotte (Rock Hill, SC)",
+   "category": "rv-rental",
+   "area": "Anderson Rd S, Rock Hill, SC (south of Charlotte across the state line)",
+   "address": "521 Anderson Road South, Rock Hill, SC 29730",
+   "phone": "(803) 366-8150",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/south-carolina/charlotte-rock-hill",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/south-carolina/charlotte-rock-hill",
+   "hours": {
+    "monday": "8:30 AM – 5:00 PM",
+    "tuesday": "8:30 AM – 5:00 PM",
+    "wednesday": "8:30 AM – 5:00 PM",
+    "thursday": "8:30 AM – 5:00 PM",
+    "friday": "8:30 AM – 5:00 PM",
+    "saturday": "9:00 AM – 1:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Charlotte (Rock Hill) location page, which lists the center as Champion Sales & Service, an RV sales and rental center. The page publishes separate sales hours."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America lists this Rock Hill, South Carolina depot as “Charlotte (Rock Hill).” Open Saturday 9 AM – 1 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 21′ Compact, 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-08 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Charlotte (Rock Hill) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/south-carolina/charlotte-rock-hill"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Fireside RV Rental — Concord",
+   "category": "rv-rental",
+   "area": "Lowe Ave NW, Concord (Cabarrus County, northeast of Charlotte)",
+   "address": "3 Lowe Ave NW, Concord, NC 28027",
+   "phone": "980-550-5068",
+   "website": "https://concord.firesidervrental.com/",
+   "bookingUrl": "https://concord.firesidervrental.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The franchise page does not publish office or pickup hours; call 980-550-5068. The street address is the one listed on the Concord page."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "The Concord page says renters can pick up and return locally or choose delivery, and that Fireside delivers, levels and hooks up RVs at campgrounds, RV parks and event sites around the Charlotte metro (for example Charlotte Motor Speedway camping, Lake Norman State Park and Carolina Pines RV Resort). It rents travel trailers, fifth wheels, Class A and Class C motorhomes and Class B camper vans, and lists Charlotte, Huntersville, Matthews, Mooresville and Kannapolis among the areas it serves. Pets: the FAQ says some RVs are pet-friendly, with availability and fees varying by unit, so we did not mark it pet-friendly. One-way rentals are not mentioned.",
+   "visitNotes": "The delivery page says delivery is an added fee on top of the nightly rate; ask for the cost to your campsite, driveway or event when you check dates. Every rental includes a pre-trip orientation and 24/7 roadside assistance, per the Concord page.",
+   "sources": [
+    {
+     "label": "Fireside RV Rental Concord page",
+     "url": "https://concord.firesidervrental.com/"
+    },
+    {
+     "label": "Fireside RV Rental Concord delivery page",
+     "url": "https://concord.firesidervrental.com/delivery/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Sovereign Vans — Indian Trail",
+   "category": "rv-rental",
+   "area": "Babbage Ln, Indian Trail (Union County, southeast of Charlotte)",
+   "address": "1418 Babbage Ln, Indian Trail, NC 28079",
+   "phone": "(704) 981-1339",
+   "website": "https://www.sovereignvans.com/rent-camper-van/",
+   "bookingUrl": "https://www.sovereignvans.com/rent-camper-van/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours; call (704) 981-1339."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "A local camper-van builder that rents Mercedes Sprinter camper vans (Class B) with a walkthrough at pickup in Indian Trail. The rental page says minimum rental periods vary by season and availability. One-way rentals, delivery and pets are not mentioned.",
+   "visitNotes": "The rental page describes the shop as a short drive from Charlotte Douglas International Airport and says fly-in renters can meet the team for a walkthrough.",
+   "sources": [
+    {
+     "label": "Sovereign Vans camper van rental page",
+     "url": "https://www.sovereignvans.com/rent-camper-van/"
+    },
+    {
+     "label": "Sovereign Vans Class B RV rental page",
+     "url": "https://www.sovereignvans.com/class-b-rv-rentals/"
+    },
+    {
+     "label": "Sovereign Vans FAQs",
+     "url": "https://www.sovereignvans.com/faqs/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Open Road RV — Lake Wylie, SC",
+   "category": "rv-rental",
+   "area": "Charlotte Hwy, Lake Wylie, SC (southwest of Charlotte across the state line)",
+   "address": "4355 Charlotte Hwy, Lake Wylie, SC 29710",
+   "phone": "(704) 507-2437",
+   "website": "https://www.openroadrvs.com/",
+   "bookingUrl": "https://www.openroadrvs.com/",
+   "hours": {
+    "monday": "10:00 AM – 5:00 PM",
+    "tuesday": "10:00 AM – 5:00 PM",
+    "wednesday": "10:00 AM – 5:00 PM",
+    "thursday": "10:00 AM – 5:00 PM",
+    "friday": "10:00 AM – 5:00 PM",
+    "saturday": "10:00 AM – 2:00 PM",
+    "sunday": "Closed",
+    "notes": "Dealership hours as published on the contact page; the page does not publish separate rental pickup hours."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "An RV dealership whose homepage says it has inventory both for sale and for rent in Lake Wylie, SC. One-way rentals, delivery and pets are not mentioned on the pages we checked; call to ask what rental units are available.",
+   "visitNotes": "Open Saturdays 10 AM – 2 PM; closed Sundays.",
+   "sources": [
+    {
+     "label": "Open Road RV homepage",
+     "url": "https://www.openroadrvs.com/"
+    },
+    {
+     "label": "Open Road RV contact page",
+     "url": "https://www.openroadrvs.com/contact-us/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Thomas RV Rentals — Charlotte (Mint Hill area)",
+   "category": "rv-rental",
+   "area": "Wilgrove Mint Hill Rd, east Charlotte near Mint Hill (28227)",
+   "address": "6724 Wilgrove Mint Hill Rd, Charlotte, NC 28227",
+   "phone": "704-545-2452",
+   "website": "https://www.thomasrvrentals.com/",
+   "bookingUrl": "https://www.thomasrvrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "We could not load the operator’s site directly on December 8, 2026, so hours are not listed here; call 704-545-2452. The address and phones (704-545-2452 and 866-602-2452) are from the operator’s contact page."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "The operator’s site describes Thomas RV as an RV rental provider that also offers RV repair and maintenance, a dump station and RV washing. One-way rentals, delivery and pets could not be confirmed, so those flags are left off.",
+   "visitNotes": "Confirm rental availability and pickup times by phone before you go.",
+   "sources": [
+    {
+     "label": "Thomas RV Rentals contact page",
+     "url": "https://www.thomasrvrentals.com/contactus"
+    },
+    {
+     "label": "Thomas RV Rentals homepage",
+     "url": "https://www.thomasrvrentals.com/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Charlotte RV Adventure Rentals",
+   "category": "rv-rental",
+   "area": "Charlotte area (about 40 minutes from Charlotte Douglas airport, per the operator)",
+   "address": "Charlotte, NC area (no street address published)",
+   "phone": null,
+   "website": "https://charlottervadventurerentals.com/",
+   "bookingUrl": "https://charlottervadventurerentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No hours published. The FAQ says pickup time is somewhat flexible; returns are due by 12:00 PM, and an RV not returned by 5:00 PM cannot be accepted that day."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "A small owner-operated rental founded in 2024 that rents a 31-foot 2024 Thor Resonate Class A motorhome (sleeps six, per the homepage), plus tent and camping-gear rentals. The site lists 125 miles a day included, 24/7 roadside support, and linens on request. It says it rents year-round but water use is limited below freezing. One-way rentals, delivery and pets are not mentioned. Contact: Michael@charlottervadventurerentals.com (no phone published).",
+   "visitNotes": "The about page says the pickup point is about 40 minutes from Charlotte Douglas International Airport, with Uber and Lyft available.",
+   "feeNotes": "As listed on 2026-12-08 on the FAQ: late returns after noon cost $35 per hour; an RV not returned by 5:00 PM is charged an additional night.",
+   "sources": [
+    {
+     "label": "Charlotte RV Adventure Rentals homepage",
+     "url": "https://charlottervadventurerentals.com/"
+    },
+    {
+     "label": "Charlotte RV Adventure Rentals about page",
+     "url": "https://charlottervadventurerentals.com/about"
+    },
+    {
+     "label": "Charlotte RV Adventure Rentals FAQ",
+     "url": "https://charlottervadventurerentals.com/faq"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  }
+ ]
+}
