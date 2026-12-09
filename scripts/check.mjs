@@ -77,9 +77,7 @@ function checkCityFile(file) {
     fail(`${expected}: listings must be a non-empty array`);
     return;
   }
-  if (data.listings.length < 8) {
-    fail(`${expected}: ${data.listings.length} listings (launch target is at least 8)`);
-  }
+  // Short-page rule (as of 2026-12-06): one sourced listing is enough; zero listings already fails above.
 
   data.listings.forEach((listing, i) => {
     const label = `${expected} listing ${i + 1} (${listing.name || "unnamed"})`;

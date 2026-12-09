@@ -49,7 +49,7 @@ Do not call depots just to fill a spreadsheet unless a later playbook says other
 
 ## 4. Aim for quality, not a quota
 
-Eight to twenty solid listings is enough for a first city page. Fewer is fine if that is all that can be verified. Zero invented rows is the hard rule.
+As of 2026-12-06, RVLastMinute ships short pages: at least one sourced listing is enough. Do not skip a city for being under 8 listings. Still never invent listings. Still official or operator sources only.
 
 Write a short, honest `intro` for the city. Mention any focus (a suburb, a side of town, a nearby city you included) instead of implying citywide coverage you did not research. Always explain that peer-to-peer platforms show live inventory.
 
