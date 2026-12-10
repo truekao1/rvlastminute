@@ -1,0 +1,240 @@
+{
+ "slug": "or-portland",
+ "city": "Portland",
+ "citySlug": "portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "focus": "Portland-area depots and camper-van fleets in southeast Portland, NE Portland near PDX, Sherwood and Cornelius",
+ "lastUpdated": "2026-12-09",
+ "intro": "These Portland-area listings were checked on operator-owned pages on December 9, 2026. Cruise America’s only Portland depot is in Sherwood, southwest of the city, open weekdays and Saturdays and closed Sundays; its rental FAQ describes one-way rentals between most centers and welcomes pets. Rent RV, a family-owned Portland business since 1973, rents motorhomes, camper vans and travel trailers from SE 76th Drive by quote. Four camper-van fleets round out the page: Excursion Van Rentals on SE Johnson Creek Blvd and Advantour Vans PDX in Cornelius both publish 7-day hours, welcome pets and deliver; Nomad Vans NW rents Winnebago Solis vans with pickup and airport delivery; and Escape Camper Vans picks up at Candlewood Suites PDX near the airport. Some operators do not publish hours or a street address, which we note on their listings. This is a starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Portland (Sherwood)",
+   "category": "rv-rental",
+   "area": "SW Grahams Ferry Rd, Sherwood (southwest of Portland)",
+   "address": "25500 SW Grahams Ferry Rd., Sherwood, OR 97140",
+   "phone": "(503) 548-4480",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/oregon/portland-sherwood",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/oregon/portland-sherwood",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Portland (Sherwood) location page, which lists the rental center as ecoShuttle Charters & Tours."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s only Portland-area depot, about 20 miles southwest of downtown. Open Saturdays 9 AM – 4 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and some restrictions, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 21′ Compact, 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-09 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Portland (Sherwood) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/oregon/portland-sherwood"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Rent RV",
+   "category": "rv-rental",
+   "area": "SE 76th Dr, southeast Portland (97206)",
+   "address": "8971 SE 76th Drive, Portland, OR 97206",
+   "phone": "503-655-9876",
+   "website": "https://rentrv.com/",
+   "bookingUrl": "https://rentrv.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours; it asks renters to confirm pickup time and arrival arrangements with the team before traveling. Call 503-655-9876."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "A family-owned Portland rental business that says it has rented RVs since 1973. It rents Class A, Class B and Class C motorhomes, camper vans, luxury units and travel trailers, quoted by request. The FAQ says units come bare (linens and kitchen kits are rented separately) and are allowed in Canada and Mexico if the renter’s insurance binder covers international travel. One-way rentals, delivery and pets are not mentioned on the pages we checked.",
+   "visitNotes": "The homepage notes there is no sales tax when you start your trip in Oregon. Ask for full pricing, included mileage, deposit, cancellation terms and pickup/return times before booking, as the site itself advises.",
+   "feeNotes": "As listed on 2026-12-09 on the FAQ: no mileage limit; each week-long rental includes 500 free miles, with more sold in 500-mile blocks (rate quoted on request).",
+   "sources": [
+    {
+     "label": "Rent RV homepage",
+     "url": "https://rentrv.com/"
+    },
+    {
+     "label": "Rent RV rental FAQ",
+     "url": "https://rentrv.com/rv-rental-faq/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Excursion Van Rentals",
+   "category": "rv-rental",
+   "area": "SE Johnson Creek Blvd, southeast Portland (97206)",
+   "address": "5807 SE Johnson Creek Blvd, Portland, OR 97206",
+   "phone": "(971) 300-4980",
+   "website": "https://www.excursionvanrentals.com/",
+   "bookingUrl": "https://www.excursionvanrentals.com/",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "9:00 AM – 4:00 PM",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 4:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "9:00 AM – 4:00 PM",
+    "notes": "Hours of operation as published in the FAQ (9:00 AM – 4:00 PM, 7 days a week); staff are not always on site. Pickups and drop-offs are by appointment only: pickups 1:00 – 4:00 PM (early pickup from 9:00 AM for a fee, if available), returns by 11:00 AM."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Rents fully equipped, off-grid camper vans (bedding, kitchen kit, fridge, camp chairs and table included; longest model 22 feet). The FAQ welcomes dogs and says vans may be driven anywhere in the US or Canada (not Mexico), and that delivery is offered within 10 miles of the facility. One-way rentals are not mentioned.",
+   "visitNotes": "Plan arrival around the 1–4 PM pickup window; the FAQ says missed windows are rescheduled to the next morning.",
+   "feeNotes": "As listed on 2026-12-09 on the FAQ: $100 pet fee; delivery $85 each trip (pick-up and drop-off) within 10 miles; 75–125 free miles per night depending on season, 200 miles/night package $30/day, excess $0.35 per mile; additional drivers beyond the first two $15; late drop-off after 11 AM incurs a fee.",
+   "sources": [
+    {
+     "label": "Excursion Van Rentals homepage",
+     "url": "https://www.excursionvanrentals.com/"
+    },
+    {
+     "label": "Excursion Van Rentals FAQs",
+     "url": "https://www.excursionvanrentals.com/faqs/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Nomad Vans NW",
+   "category": "rv-rental",
+   "area": "Portland, OR (street address not published; the operator says it is a 15–20 minute ride from PDX)",
+   "address": "Portland, OR (no street address published)",
+   "phone": "503.849.9712",
+   "website": "https://www.nomadvansnw.com/",
+   "bookingUrl": "https://www.nomadvansnw.com/",
+   "hours": {
+    "monday": "Open (hours not published)",
+    "tuesday": "Open (hours not published)",
+    "wednesday": "Open (hours not published)",
+    "thursday": "Open (hours not published)",
+    "friday": "Open (hours not published)",
+    "saturday": "Open (hours not published)",
+    "sunday": "Open (hours not published)",
+    "notes": "The site says “We are open 7 days a week” but publishes no hours. The FAQ says vans are often ready by 9 AM and drop-off is normally 2–4 PM; returns after 6 PM are charged an extra day."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "A family-run fleet of Winnebago Solis Class B pop-top camper vans (sleeping 3–4). The FAQ says pets are allowed at no extra fee (pet hair or damage comes out of the deposit), offers round-trip pickup and drop-off within 20–25 miles of Portland and airport pickups, and allows out-of-state trips (Canada if discussed first). Insurance runs through Outdoorsy or RVshare. One-way rentals are not mentioned.",
+   "visitNotes": "Contact: Matt@NomadVansNW.com. No street address is published, so confirm the pickup point when booking.",
+   "feeNotes": "As listed on 2026-12-09 on the FAQ: $300 round-trip pickup and drop-off within 20–25 miles of Portland; 150 miles per day included, then 60¢ per mile.",
+   "sources": [
+    {
+     "label": "Nomad Vans NW homepage",
+     "url": "https://www.nomadvansnw.com/"
+    },
+    {
+     "label": "Nomad Vans NW FAQ",
+     "url": "https://www.nomadvansnw.com/faq"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Advantour Vans PDX",
+   "category": "rv-rental",
+   "area": "NW Susbauer Rd, Cornelius (west of Hillsboro, Portland metro)",
+   "address": "3285 Northwest Susbauer Road, Cornelius, OR 97113",
+   "phone": "(971) 258-2331",
+   "website": "https://www.advantourvanspdx.com/",
+   "bookingUrl": "https://www.advantourvanspdx.com/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 5:00 PM",
+    "sunday": "9:00 AM – 5:00 PM",
+    "notes": "Business hours as published on the site (Mon – Sun, 9:00 AM – 5:00 PM)."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "A locally owned company renting luxury camper vans (a Mercedes-Benz Sprinter AWD and a Coachmen Pixel 2.0 on a RAM ProMaster) with off-grid solar power, kitchen, toilet and hot shower. The homepage advertises same-day pickup or delivery and pet-friendly campers, and offers 5–10% discounts for veterans, active military and referrals (restrictions apply). One-way rentals are not mentioned.",
+   "visitNotes": "The van uses an all-electric cabin system (no propane or generator) and needs no special license, per the FAQ.",
+   "sources": [
+    {
+     "label": "Advantour Vans PDX homepage",
+     "url": "https://www.advantourvanspdx.com/"
+    },
+    {
+     "label": "Advantour Vans PDX FAQs",
+     "url": "https://www.advantourvanspdx.com/faqs"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Escape Camper Vans — Portland",
+   "category": "rv-rental",
+   "area": "NE Portland near Portland International Airport (at Candlewood Suites PDX)",
+   "address": "Candlewood Suites PDX, NE Portland, OR (street address not published; pickup instructions provided at booking)",
+   "phone": "980-437-2273",
+   "website": "https://escapecampervans.com/locations/portland-camper-van-rental/",
+   "bookingUrl": "https://escapecampervans.com/locations/portland-camper-van-rental/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Portland location page does not publish pickup hours; it says additional pickup instructions are provided at booking."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "A national camper-van rental brand with a Class B rental hub in NE Portland. The page says the pickup is located at Candlewood Suites PDX, with a free shuttle from the airport, and that renters must be at least 21. One-way rentals, delivery and pets are not mentioned on the Portland page. The phone listed (980-4ESCAPE) and service@escapecampervans.com are the company’s central contacts.",
+   "visitNotes": "Fly-in friendly: take the hotel’s free airport shuttle to the pickup point, per the page.",
+   "sources": [
+    {
+     "label": "Escape Camper Vans Portland location page",
+     "url": "https://escapecampervans.com/locations/portland-camper-van-rental/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  }
+ ]
+}
