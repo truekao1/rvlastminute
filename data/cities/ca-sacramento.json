@@ -1,0 +1,332 @@
+{
+ "slug": "ca-sacramento",
+ "city": "Sacramento",
+ "citySlug": "sacramento",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "Sacramento-area depots and local fleets in east, north and south Sacramento, Rancho Cordova, Roseville, Sloughhouse and Olivehurst",
+ "lastUpdated": "2026-12-10",
+ "intro": "These Sacramento-area listings were checked on operator-owned pages on December 10, 2026. Cruise America has two depots filed under Sacramento: one on Folsom Blvd in east Sacramento and one in Olivehurst, about 40 miles north; both open weekdays and Saturday mornings and close Sundays, and the company FAQ describes one-way rentals between most centers and welcomes pets. Six local operators round out the page: Advantage Caravans on El Camino Ave (motorhomes and trailers with published day and week rates, West Coast delivery, no pets), A Family Affair RV Rentals and AdventureCat RV Rentals in south Sacramento (both mention delivery), Roseville RV Rentals in downtown Roseville (open Saturdays, pet friendly, delivers), Scenic Vans’ pet-friendly Sprinter campervans in Rancho Cordova, and Rusty’s RV Rentals with pickup in Sloughhouse. Several operators do not publish hours or a street address, which we note on their listings. 916 RV Rentals (Elk Grove) was left out because its contact details did not load from its site. This is a starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Sacramento (East)",
+   "category": "rv-rental",
+   "area": "Folsom Blvd, east Sacramento near Rosemont (95826)",
+   "address": "8631 Folsom Blvd., Sacramento, CA 95826",
+   "phone": "(916) 383-9494",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/california/sacramento-east",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/sacramento-east",
+   "hours": {
+    "monday": "8:00 AM – 5:00 PM",
+    "tuesday": "8:00 AM – 5:00 PM",
+    "wednesday": "8:00 AM – 5:00 PM",
+    "thursday": "8:00 AM – 5:00 PM",
+    "friday": "8:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 1:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Sacramento (East) location page, which lists the rental center as German Motors."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Sacramento depot inside the city, on Folsom Blvd east of downtown. Open Saturdays 9 AM – 1 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and some restrictions, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 21′ Compact, 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-10 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Sacramento (East) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/california/sacramento-east"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Cruise America — Sacramento (Olivehurst)",
+   "category": "rv-rental",
+   "area": "Hazel St, Olivehurst (Yuba County, about 40 miles north of downtown Sacramento)",
+   "address": "4131 Hazel St, Olivehurst, CA 95961",
+   "phone": "(530) 315-1947",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/california/sacramento-olivehurst",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/sacramento-olivehurst",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 12:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Sacramento (Olivehurst) location page, which lists the rental center as Trulls RV."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America files this depot under Sacramento, but it is in Olivehurst near Marysville, well north of the city. Open Saturdays 9 AM – noon; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and some restrictions, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 21′ Compact, 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-10 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Sacramento (Olivehurst) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/california/sacramento-olivehurst"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Advantage Caravans",
+   "category": "rv-rental",
+   "area": "El Camino Ave, North Sacramento between I-5 and I-80 (95815)",
+   "address": "1064 El Camino Ave, Sacramento, CA 95815",
+   "phone": "(916) 832-8824",
+   "website": "https://www.advantagervrentals.com/",
+   "bookingUrl": "https://www.advantagervrentals.com/reservations/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The contact page lists Monday – Friday 9 AM – 5 PM and no weekend hours."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "Rents Class A, B and C motorhomes and travel trailers, plus RV service and used RV sales. Its delivery page says it delivers RVs and travel trailers to West Coast states and will pick rentals up when the trip ends, including leaving the RV at the far end of a trip and flying home (quoted by phone); we flagged that as one-way. The policies page says NO PETS (minimum $500 fine), no smoking and no towing, and renters must be over 25 with their own insurance. Pickup and drop-off at Sacramento International Airport are free with motorhomes.",
+   "visitNotes": "The delivery page notes rentals slow down in winter and the shop shifts toward RV service and repairs, so call ahead for off-season availability. Minimum rental is 3 days in winter, 4 in summer and on holidays.",
+   "feeNotes": "As listed on 2026-12-10 on the policies page: Class C/Class A (29 ft, sleeps 6–8) $125/day or $750/week; travel trailers $90/day or $600/week (hitch $15); 100 miles/day free, then $0.35/mile; generator 3 hrs/day free, then $5/hr; insurance from $26/day if not using your own; non-refundable reservation deposit $100 ($200 for reservations longer than 2 weeks); $500 security deposit; $50 dump fee if not dumped; SFO pickup/drop-off $250.",
+   "sources": [
+    {
+     "label": "Advantage Caravans homepage",
+     "url": "https://www.advantagervrentals.com/"
+    },
+    {
+     "label": "Advantage Caravans contact & location",
+     "url": "https://www.advantagervrentals.com/contact/"
+    },
+    {
+     "label": "Advantage Caravans policies",
+     "url": "https://www.advantagervrentals.com/policies/"
+    },
+    {
+     "label": "Advantage Caravans delivery page",
+     "url": "https://www.advantagervrentals.com/rv-delivery/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Scenic Vans",
+   "category": "rv-rental",
+   "area": "Folsom Blvd, Rancho Cordova (east of Sacramento)",
+   "address": "11395 Folsom Blvd Suite 160, Rancho Cordova, CA 95743",
+   "phone": "(866) 707-7485",
+   "website": "https://scenicvans.com/",
+   "bookingUrl": "https://scenicvans.com/rentavan",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours. Call (866) 707-7485 or email reservations@scenicvans.com."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "offersNotes": "A Sacramento-area campervan builder that rents its own Mercedes-Benz Sprinter vans (19 ft and 23 ft) with sink, stove, refrigerator, toilet, bed and indoor shower. The rental page says it is pet friendly and does not charge for mileage, using a minimum-night policy based on destination instead. It says it does not rent for Burning Man. One-way rentals and delivery are not mentioned.",
+   "visitNotes": "The rental page has a live date search; the address is the company’s contact address as published.",
+   "sources": [
+    {
+     "label": "Scenic Vans rental page",
+     "url": "https://scenicvans.com/rentavan"
+    },
+    {
+     "label": "Scenic Vans contact page",
+     "url": "https://scenicvans.com/contactus"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Roseville RV Rentals",
+   "category": "rv-rental",
+   "area": "Atkinson St, downtown Roseville (Placer County, northeast of Sacramento)",
+   "address": "102 Atkinson St, Roseville, CA 95678",
+   "phone": "916-282-8662",
+   "website": "https://www.rosevillervrentals.com/",
+   "bookingUrl": "https://www.rosevillervrentals.com/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "10:00 AM – 5:00 PM",
+    "sunday": "Closed",
+    "notes": "Hours as published on the homepage. The FAQ says standard pickup is 2 PM and drop-off 11 AM; earlier pickup may be possible and late checkout is a paid add-on."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "Rents Class A, B and C motorhomes and travel trailers; the homepage says units are kept at an off-site storage location with pickup at the Atkinson St address. The FAQ says it is very pet friendly (pets must be pre-approved), offers delivery with full set-up priced by unit and destination, allows concerts and events with notice, and does not rent for Burning Man. Renters must disclose their destination. One-way rentals are not mentioned.",
+   "visitNotes": "The FAQ says staff can be reached 24/7 by call or text during a rental.",
+   "feeNotes": "As listed on 2026-12-10 on the FAQ: motorhomes include 150 miles per night, then $0.50 per mile; travel trailers have unlimited mileage; delivery priced by unit type and destination.",
+   "sources": [
+    {
+     "label": "Roseville RV Rentals homepage",
+     "url": "https://www.rosevillervrentals.com/"
+    },
+    {
+     "label": "Roseville RV Rentals FAQ",
+     "url": "https://www.rosevillervrentals.com/faqs"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "A Family Affair RV Rentals",
+   "category": "rv-rental",
+   "area": "Kiessig Ave, south Sacramento near Florin (95823)",
+   "address": "3413 Kiessig Ave Suite C, Sacramento, CA 95823",
+   "phone": "(916) 596-6866",
+   "website": "https://www.afamilyaffairrvrentals.com/",
+   "bookingUrl": "https://www.afamilyaffairrvrentals.com/",
+   "hours": {
+    "monday": "9:00 AM – 6:00 PM",
+    "tuesday": "9:00 AM – 6:00 PM",
+    "wednesday": "9:00 AM – 6:00 PM",
+    "thursday": "9:00 AM – 6:00 PM",
+    "friday": "9:00 AM – 6:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Business hours as published on the company’s second site (sacramentotrailerrentals.com), which also says “By Appointment Only.” The main site does not list hours."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "A locally owned business that rents Class C motorhomes (Thor, Forest River, Entegra) and travel trailers alongside RV/marine repair and upholstery. Its second site says it offers on-site delivery for both RVs and trailers. Pets and one-way rentals are not mentioned on the pages we checked.",
+   "visitNotes": "The main site lists (916) 596-6866; the second site lists (916) 661-4598. Visits are by appointment.",
+   "sources": [
+    {
+     "label": "A Family Affair RV Rentals homepage",
+     "url": "https://www.afamilyaffairrvrentals.com/"
+    },
+    {
+     "label": "A Family Affair RV Rentals contact page",
+     "url": "https://www.afamilyaffairrvrentals.com/contact-us-1"
+    },
+    {
+     "label": "A Family Affair RV Rentals (sacramentotrailerrentals.com)",
+     "url": "https://www.sacramentotrailerrentals.com/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "AdventureCat RV Rentals",
+   "category": "rv-rental",
+   "area": "47th Ave, south Sacramento (95822)",
+   "address": "1420 47th Ave, Sacramento, CA 95822",
+   "phone": "310-966-7446",
+   "website": "https://www.adventurecatrentals.com/",
+   "bookingUrl": "https://www.adventurecatrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish hours; contact by phone or ryker@me.com."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "offersNotes": "A small RV rental run by the owners of a vacation-rental management company. The homepage lists “Delivery & oneway trips” and “No Booking Fees” among its reasons to book, without further detail. The about page lists a fully stocked kitchen kit, hoses and camp basics included with every rental. Pets are not mentioned.",
+   "visitNotes": "Ask about delivery range, one-way terms, mileage and deposits before booking; the site does not publish them.",
+   "sources": [
+    {
+     "label": "AdventureCat RV Rentals homepage",
+     "url": "https://www.adventurecatrentals.com/"
+    },
+    {
+     "label": "AdventureCat RV Rentals about page",
+     "url": "https://www.adventurecatrentals.com/about"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Rusty’s RV Rentals",
+   "category": "rv-rental",
+   "area": "Sloughhouse, Sacramento County (southeast of Elk Grove); office in Elk Grove",
+   "address": "Sloughhouse, CA (no street address published; pickup details provided on contact)",
+   "phone": "916-385-4341",
+   "website": "https://www.rustysrvrentals.com/",
+   "bookingUrl": "https://www.rustysrvrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish hours; it says to call or text 916-385-4341 to speak with the owner."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "offersNotes": "A locally owned fleet of Class B and Class C motorhomes (Entegra, Jayco, Winnebago, Coachmen, Forest River, Fleetwood). The site says booking, payment and insurance are handled on third-party booking platforms linked from each RV’s page, and that it does not sell insurance itself. One-way rentals, delivery and pets are not mentioned.",
+   "visitNotes": "RV pickup is in Sloughhouse; the corporate office in Elk Grove is a separate location.",
+   "sources": [
+    {
+     "label": "Rusty’s RV Rentals homepage",
+     "url": "https://www.rustysrvrentals.com/"
+    },
+    {
+     "label": "Rusty’s RV Rentals contact page",
+     "url": "https://www.rustysrvrentals.com/contact/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  }
+ ]
+}
