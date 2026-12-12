@@ -1,0 +1,168 @@
+{
+ "slug": "mi-detroit",
+ "city": "Detroit",
+ "citySlug": "detroit",
+ "state": "MI",
+ "stateName": "Michigan",
+ "focus": "Metro Detroit depots and local fleets in Westland, Canton, Clawson and Rochester Hills",
+ "lastUpdated": "2026-12-11",
+ "intro": "These Metro Detroit listings were checked on operator-owned pages on December 11, 2026. Cruise America’s only Detroit-area depot is on S Newburgh Rd in Westland; it opens weekdays and Saturday mornings and closes Sundays, and the company FAQ describes one-way rentals between locations and welcomes pets. Three small local operators round out the page: The Travel Brothers in Clawson (travel trailers with published day rates), Day Dream RV in Canton (Thor motorhomes and a travel trailer with published nightly rates), and Kehela Camping in Rochester Hills (one pet-friendly travel trailer you can tow yourself or have delivered and set up at a state park, with all fees published). The local operators do not publish office hours, and two do not publish a street address, which we note on their listings. Several other Detroit-area rental sites did not load when we checked, so they were left out; the Michigan DNR also keeps a statewide list of vendors permitted to deliver rental campers into state parks. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Westland",
+   "category": "rv-rental",
+   "area": "S Newburgh Rd, Westland (Wayne County, about 20 miles west of downtown Detroit)",
+   "address": "1118 S Newburgh Rd., Westland, MI 48186",
+   "phone": "(734) 721-3677",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/michigan/westland",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/michigan/westland",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "8:00 AM – 12:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Westland location page, which lists the rental center as Modern Classics Inc."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The only Cruise America depot in Metro Detroit. Open Saturdays 8 AM – noon; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says it provides thousands of one-way rentals a year across more than 120 US and Canadian locations, approved when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-11 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Westland location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/michigan/westland"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "The Travel Brothers",
+   "category": "rv-rental",
+   "area": "Rochester Rd, Clawson (Oakland County, north of Royal Oak)",
+   "address": "855 Rochester Rd, Clawson, MI 48017",
+   "phone": "239-699-5017",
+   "website": "https://thetravelbrothers.com/",
+   "bookingUrl": "https://thetravelbrothers.com/bookings/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours; contact by phone or Rob@thetravelbrothers.com."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "The homepage mentions 24/7 support during a trip. Its how-to pages cover hitching, leveling and campsite hookups, so plan on towing the trailer yourself unless the owner tells you otherwise.",
+   "offersNotes": "A Metro Detroit rental of travel trailers (Forest River Hideout 175LHS, Wolf Pup 18TO, Wildwood 178BHSK) plus add-on e-bikes and a portable generator. Delivery, one-way rentals and pets are not mentioned on the pages we checked.",
+   "feeNotes": "As listed on 2026-12-11 on the homepage: each of the three travel trailers $125/day; electric bicycle $25/day; portable generator $75/day.",
+   "sources": [
+    {
+     "label": "The Travel Brothers homepage",
+     "url": "https://thetravelbrothers.com/"
+    },
+    {
+     "label": "The Travel Brothers FAQs",
+     "url": "https://thetravelbrothers.com/faqs/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Day Dream RV",
+   "category": "rv-rental",
+   "area": "Canton (western Wayne County)",
+   "address": "Canton, MI (no street address published)",
+   "phone": "734-265-0732",
+   "website": "https://www.daydreamrv.com/",
+   "bookingUrl": "https://www.daydreamrv.com/book-online-1",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish hours; contact by phone or jyahara@DayDreamRV.com."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "A small family-owned business; the homepage says each rental comes with the essentials so renters only bring bedding, clothes and food. Ask for the pickup address when booking.",
+   "offersNotes": "Rents Thor motorhomes (Freedom Elite 30FE, Hurricane 34J, Challenger 37TB — the site says the Hurricane sleeps up to 10) and a 2018 Aerolite 34 ft travel trailer. Delivery, one-way rentals and pets are not mentioned on the homepage.",
+   "feeNotes": "As listed on 2026-12-11 on the homepage: Freedom Elite 30FE $235/night; Hurricane 34J $285/night; Challenger 37TB $335/night; Aerolite travel trailer $150/night.",
+   "sources": [
+    {
+     "label": "Day Dream RV homepage",
+     "url": "https://www.daydreamrv.com/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Kehela Camping",
+   "category": "rv-rental",
+   "area": "Rochester Hills (Oakland County, north of Troy)",
+   "address": "Rochester Hills, MI 48306 (no street address published; pickup in Rochester Hills)",
+   "phone": "(443) 900-0020",
+   "website": "https://www.kehelacamping.com/",
+   "bookingUrl": "https://www.kehelacamping.com/rv-instant-booking/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office hours; booking is online and instant. Contact info@kehelacamping.com or (443) 900-0020."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "One family travel trailer (2021 Rockwood Geo Pro 20BHS, sleeps up to 6). Tow it yourself from Rochester Hills (hitch and sway bar included; the site says many mid-size SUVs can tow it) or have it delivered and set up. The site says it is a Michigan DNR permitted vendor approved to deliver to every Lower Peninsula state park; delivery is cheapest to Stony Creek Metropark and Addison Oaks County Park.",
+   "offersNotes": "Delivery and setup at your campsite is priced as a flat fee per park; a “Just Show Up” package at Stony Creek Metropark or Addison Oaks includes the campsite, setup, linens and firewood. Pets are welcome with a cleaning fee. Booking is instant online with no approval wait. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-11 on the homepage: $130/night, 3-night minimum; $500 refundable deposit ($1,000 with pets); $85 prep fee per trip; pets +$60 cleaning fee; delivery and setup from $60 (Stony Creek, Addison Oaks) plus a $75 dumping fee; Just Show Up $180/night including campsite plus a $300 package. Cancel 60+ days out for a full refund minus 3%, 30–59 days 50%, under 30 days no refund.",
+   "sources": [
+    {
+     "label": "Kehela Camping homepage",
+     "url": "https://www.kehelacamping.com/"
+    },
+    {
+     "label": "Kehela Camping online booking",
+     "url": "https://www.kehelacamping.com/rv-instant-booking/"
+    },
+    {
+     "label": "Michigan DNR camping unit and RV rentals (permitted vendors)",
+     "url": "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/rv-rentals"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  }
+ ]
+}
