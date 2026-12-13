@@ -1,0 +1,158 @@
+{
+ "slug": "tx-austin",
+ "city": "Austin",
+ "citySlug": "austin",
+ "state": "TX",
+ "stateName": "Texas",
+ "focus": "Austin-area depots and local fleets in north Austin, southeast Austin, Kyle and Granger",
+ "lastUpdated": "2026-12-12",
+ "intro": "These Austin-area listings were checked on operator-owned pages on December 12, 2026. Cruise America’s Austin (North) depot on N IH 35 opens weekdays and Saturdays until 3 PM, and the company FAQ describes one-way rentals between locations and welcomes pets. Three local fleets round out the page: American Dream Vacations @ RV Land on I-35 in Kyle (motorhomes, travel trailers and pop-ups, pet friendly with no pet fee, Saturday pickups), Woody RV Rentals in Granger (more than 100 RVs, with delivery and setup at Central Texas campgrounds and COTA-area events), and Tom Nooks RV on US 183 S near SH 45 (Class C motorhomes booked online). This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Austin (North)",
+   "category": "rv-rental",
+   "area": "N IH 35 frontage, north Austin (78753)",
+   "address": "10106 N IH 35, Austin, TX 78753",
+   "phone": "(512) 275-0202",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/texas/austin-north",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/texas/austin-north",
+   "hours": {
+    "monday": "8:30 AM – 5:30 PM",
+    "tuesday": "8:30 AM – 5:30 PM",
+    "wednesday": "8:30 AM – 5:30 PM",
+    "thursday": "8:30 AM – 5:30 PM",
+    "friday": "8:30 AM – 5:30 PM",
+    "saturday": "8:30 AM – 3:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Austin (North) location page, which lists the rental center as Annihilator Customs Inc."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Austin depot sits on the I-35 corridor in north Austin. Open Saturdays until 3 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says it provides thousands of one-way rentals a year across more than 120 US and Canadian locations, approved when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-12 on the Cruise America rental FAQ: pet cleaning fee up to $250 if the unit is not returned in the same condition; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Austin (North) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/texas/austin-north"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "American Dream Vacations @ RV Land — Austin South (Kyle)",
+   "category": "rv-rental",
+   "area": "I-35 northbound frontage road in Kyle, about 1 mile north of Exit 213 (Hays County, south of Austin)",
+   "address": "23401 I-35, Kyle, TX 78640",
+   "phone": "512-234-6978",
+   "website": "https://www.americandreamvacations.net/website.php?wid=43",
+   "bookingUrl": "https://www.americandreamvacations.net/website.php?wid=43",
+   "hours": {
+    "monday": "8:30 AM – 5:30 PM",
+    "tuesday": "8:30 AM – 5:30 PM",
+    "wednesday": "8:30 AM – 5:30 PM",
+    "thursday": "8:30 AM – 5:30 PM",
+    "friday": "8:30 AM – 5:30 PM",
+    "saturday": "9:00 AM – 5:00 PM",
+    "sunday": "Closed",
+    "notes": "Sales & rental office hours from the location page. Rental pickups: Monday–Friday 1:00–4:00 PM and Saturday 11:00 AM–2:00 PM; all returns before 11:00 AM."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Owned and operated by LSD RV Rentals, LLC dba RV Land RV Rentals. Coming from Austin, take I-35 south to Exit 210 (Yarrington Rd), cross over and continue about 1.5 miles on the northbound frontage road, per the location page.",
+   "offersNotes": "Rents Class A, Class B/B+ and Class C motorhomes, diesel pushers, travel trailers (19′–40′) and tent campers; motorhomes need only a regular Class C driver’s license. Pet-friendly with no added pet deposit or cleaning fee (renter pays for pet damage). 3-day minimum, with 1–2 day rentals available for a short-term surcharge. Insurance and 24/7 roadside assistance are included. One-way rentals and delivery are not mentioned on the location page.",
+   "feeNotes": "As listed on 2026-12-12 on the location page: travel trailers $90–$200 per night; motorhome mileage 100 miles/day included under 1 week, 150 miles/day for 1 week or longer, extra miles $0.45; generator $5.00/day flat; motorhome damage deposit $500 at pickup and $300 reservation deposit; travel trailer damage deposit $200 and $200 reservation hold; non-U.S. residents add a $2,000 refundable deposit; collision deductible $3,500, reducible to $2,500 with CDR.",
+   "sources": [
+    {
+     "label": "American Dream Vacations @ RV Land (Kyle) location page",
+     "url": "https://www.americandreamvacations.net/website.php?wid=43"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Woody RV Rentals",
+   "category": "rv-rental",
+   "area": "Granger (Williamson County, northeast of Austin)",
+   "address": "2800 County Road 320, Granger, TX",
+   "phone": "(512) 944-5800",
+   "website": "https://www.woodyrvrentals.com/",
+   "bookingUrl": "https://www.woodyrvrentals.com/",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "9:00 AM – 4:00 PM",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 1:30 PM",
+    "saturday": "By appointment only",
+    "sunday": "By appointment only",
+    "notes": "Hours as published in the site footer; weekends are by appointment only."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Family-run since 2009. Quote first: send dates and destination, and the company confirms availability, rates, deposit, fees and delivery cost in writing before anything is reserved. Pick up in Granger or have the RV delivered, leveled and hooked up.",
+   "offersNotes": "The homepage lists 111 RVs: Class A (5), Class B & C (16), fifth wheels (33) and travel trailers (57), plus cargo and flatbed trailers by quote. Delivery and setup to campgrounds, RV parks, COTA-area event campgrounds, job sites and private property; nationwide travel allowed; short- and long-term rentals. Several featured units are marked pet friendly. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-12 on the homepage (featured units): 2017 Alante Class A from $295.00/day; 2020 Grayhawk Class C from $325.00/day; fifth wheels from $385.00–$425.00/day. Delivery pricing varies by distance, unit and event and is quoted.",
+   "sources": [
+    {
+     "label": "Woody RV Rentals homepage",
+     "url": "https://www.woodyrvrentals.com/"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Tom Nooks RV",
+   "category": "rv-rental",
+   "area": "US 183 S at the SH 45 toll road, southeast Austin (about 9 miles south of the airport)",
+   "address": "10777 U.S. Highway 183 S, Austin, TX 78747",
+   "website": "https://tomnooksrv.com/",
+   "bookingUrl": "https://tomnooksrv.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours or a phone number; contact info@tomnooksrv.com or book online."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Renters must be at least 25. Linens, towels, toiletries, kitchenware and hookup gear are included; you only put dishes in the sink at return, per the FAQ.",
+   "offersNotes": "Rents Class C motorhomes with instant online quotes. Pets are welcome with a cleaning fee (amount not published). Minimum rental is typically two nights, longer at peak times. Add-ons include early check-in and post-trip waste dumping; tailgate and festival bookings automatically include full cleaning. One-way rentals and delivery are not mentioned.",
+   "sources": [
+    {
+     "label": "Tom Nooks RV homepage",
+     "url": "https://tomnooksrv.com/"
+    },
+    {
+     "label": "Tom Nooks RV FAQ",
+     "url": "https://tomnooksrv.com/faq/"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  }
+ ]
+}
