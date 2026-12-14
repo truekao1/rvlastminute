@@ -1,0 +1,177 @@
+{
+ "slug": "mo-kansas-city",
+ "city": "Kansas City",
+ "citySlug": "kansas-city",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "Kansas City-area depots and local fleets in Lee’s Summit, Gardner (KS), Independence and Bonner Springs (KS)",
+ "lastUpdated": "2026-12-13",
+ "intro": "These Kansas City–area listings were checked on operator-owned pages on December 13, 2026. Cruise America’s Kansas City depot is in Lee’s Summit and opens Monday–Saturday 8 AM – 5 PM, and the company FAQ describes one-way rentals between locations and welcomes pets. Three local options round out the page: Olathe Ford RV’s rental department in Gardner, Kansas (motorhomes and travel trailers, pickups by appointment, closed December 24 – January 2), KC Getaway in Independence (furnished travel trailers, with delivery and setup at your campsite or self-tow), and KC Camp Life in Bonner Springs (towable campers). This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Kansas City (East), Lee’s Summit",
+   "category": "rv-rental",
+   "area": "Hwy 50 & 291 South, Lee’s Summit (southeast of Kansas City)",
+   "address": "1650 Southwest Market St, Lee’s Summit, MO 64081",
+   "phone": "(816) 577-0425",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/missouri/kansas-city",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/missouri/kansas-city",
+   "hours": {
+    "monday": "8:00 AM – 5:00 PM",
+    "tuesday": "8:00 AM – 5:00 PM",
+    "wednesday": "8:00 AM – 5:00 PM",
+    "thursday": "8:00 AM – 5:00 PM",
+    "friday": "8:00 AM – 5:00 PM",
+    "saturday": "8:00 AM – 5:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Kansas City location page, which lists the address as 1650 Southwest Market St, Hwy 50 & 291 South."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Kansas City depot is in Lee’s Summit; the location page puts it about 24 minutes from downtown. Open Saturdays 8 AM – 5 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says it approves one-way rentals between its US and Canadian locations when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-13 on the Cruise America rental FAQ: cleaning fee up to $250 if the interior is not cleaned; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Kansas City location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/missouri/kansas-city"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Olathe Ford RV Center — Rentals",
+   "category": "rv-rental",
+   "area": "I-35 at Exit 207 (Gardner Road), Gardner, Kansas (southwest of Kansas City)",
+   "address": "19310 S Gardner Road, Gardner, KS 66030",
+   "phone": "(913) 856-8145",
+   "website": "https://www.olathefordrv.com/rentals",
+   "bookingUrl": "https://www.olathefordrv.com/rv-rental",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "Scheduled pickups and returns only",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 4:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "Closed (unstaffed returns allowed)",
+    "notes": "Rental department hours from the dealer’s rental page: open Monday, Tuesday, Thursday, Friday and Saturday 9 AM – 4 PM. Wednesdays are for scheduled pickups and returns only (no walk-ins). Closed Sundays, but Sunday returns are allowed with no staff on site. Pickup and drop-off are by appointment. The site says all RV departments close for the holidays from December 24 and reopen January 2."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "The dealer posted that I-35 Exit 207 (Gardner Rd) is closed during construction and links to detour directions. There is one rental agent; if you can’t get through by phone, the dealer suggests texting. Online bookings are not charged online; the dealer calls to collect payment.",
+   "offersNotes": "The rentals page shows a fleet of Coachmen, Forest River and Keystone units, including Class C motorhomes (Freelander, Leprechaun), a Class A (Pursuit) and travel trailers (Clipper, Surveyor, Cougar). A 2026 Rental Information Packet and FAQ are linked from the rental page. One-way rentals, pets and delivery are not stated on the pages we checked.",
+   "sources": [
+    {
+     "label": "Olathe Ford RV rental booking page",
+     "url": "https://www.olathefordrv.com/rv-rental"
+    },
+    {
+     "label": "Olathe Ford RV rental fleet page",
+     "url": "https://www.olathefordrv.com/rentals"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "KC Getaway RV Rentals",
+   "category": "rv-rental",
+   "area": "Independence, Missouri (eastern Kansas City metro); street address not published",
+   "address": "Independence, MO",
+   "phone": "+1 (816) 320-5400",
+   "website": "https://kcgetaway.com/rv-rentals",
+   "bookingUrl": "https://kcgetaway.com/rv-rentals",
+   "hours": {
+    "monday": "9:30 AM – 5:30 PM",
+    "tuesday": "9:30 AM – 5:30 PM",
+    "wednesday": "9:30 AM – 5:30 PM",
+    "thursday": "9:30 AM – 5:30 PM",
+    "friday": "9:30 AM – 5:30 PM",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Office working hours from the contact page. The FAQ says trailers rent 7 days a week, with pickup and drop-off scheduled before the trip (pickup after 3 PM, drop-off by 11 AM unless agreed)."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "Family-run. Each RV page has its own rates and availability calendar. Delivery times are scheduled with your delivery driver and campground check-in time, per the FAQ.",
+   "offersNotes": "Rents travel trailers and a fifth wheel (for example a 2022 29 ft Grand Design Transcend that sleeps 6). Two ways to rent: delivery and setup at your reserved campsite, or self-towing. RVs come furnished with kitchen items, towels, sheets and camp chairs (no pillowcases or blankets), per the What’s Included page. Pet rules and one-way rentals are not stated.",
+   "sources": [
+    {
+     "label": "KC Getaway RV rentals page",
+     "url": "https://kcgetaway.com/rv-rentals"
+    },
+    {
+     "label": "KC Getaway Ways to Stay (delivery and self-tow)",
+     "url": "https://kcgetaway.com/ways-to-stay"
+    },
+    {
+     "label": "KC Getaway Support & FAQ",
+     "url": "https://kcgetaway.com/support-faq"
+    },
+    {
+     "label": "KC Getaway contact page",
+     "url": "https://kcgetaway.com/contact"
+    },
+    {
+     "label": "KC Getaway What’s Included",
+     "url": "https://kcgetaway.com/whats-included"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "KC Camp Life",
+   "category": "rv-rental",
+   "area": "Stillwell Road, Bonner Springs, Kansas (west of Kansas City)",
+   "address": "13542 Stillwell Road, Bonner Springs, KS 66012",
+   "phone": "(913) 303-8827",
+   "website": "https://kccamplife.com/",
+   "bookingUrl": "https://kccamplife.com/book-now",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours; call or use the contact form."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "The booking page asks renters to confirm their tow vehicle exceeds the weight capacities listed for the camper before booking.",
+   "offersNotes": "Camper (towable) rentals with online booking and add-ons, per the site menu. Details such as fleet, pets, delivery and one-way rules load in the booking tool and are not stated in the page text we could verify.",
+   "sources": [
+    {
+     "label": "KC Camp Life homepage",
+     "url": "https://kccamplife.com/"
+    },
+    {
+     "label": "KC Camp Life booking page",
+     "url": "https://kccamplife.com/book-now"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  }
+ ]
+}
