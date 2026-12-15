@@ -1,0 +1,125 @@
+{
+ "slug": "mo-st-louis",
+ "city": "St. Louis",
+ "citySlug": "st-louis",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "St. Louis-area local fleets in Eureka, Lake St. Louis and north St. Louis County (Hazelwood / Florissant)",
+ "lastUpdated": "2026-12-14",
+ "intro": "These St. Louis–area listings were checked on operator-owned pages on December 14, 2026. Cruise America has no St. Louis depot, so this short page lists three local options: Byerly RV’s rental department in Eureka (a dealer-owned fleet of Class A, B and C motorhomes and travel trailers, with published fees and weekday-afternoon pickups by appointment), Fireside RV Rental in Lake St. Louis (travel trailers, motorhomes and fifth-wheels, with delivery and setup at your campsite), and Memories in Motion, a single family-owned motorhome picked up in Hazelwood or Florissant and booked through RVshare or Outdoorsy. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Byerly RV — Rentals",
+   "category": "rv-rental",
+   "area": "East 5th Street, Eureka, Missouri (I-44 corridor, southwest of St. Louis)",
+   "address": "295 E. 5th Street, Eureka, MO 63025",
+   "phone": "(636) 938-2018",
+   "website": "https://www.byerlyrv.com/rv-rentals/",
+   "bookingUrl": "https://www.byerlyrv.com/rv-rentals/",
+   "hours": {
+    "monday": "9:00 AM – 6:00 PM",
+    "tuesday": "9:00 AM – 6:00 PM",
+    "wednesday": "9:00 AM – 6:00 PM",
+    "thursday": "9:00 AM – 6:00 PM",
+    "friday": "9:00 AM – 6:00 PM",
+    "saturday": "9:00 AM – 5:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental department hours from the dealer’s rental pages. Pick-ups are by scheduled appointment Monday–Friday between 1:30 PM and 4:30 PM, and all rentals must be returned by 10:00 AM; the FAQ says pick-ups and drop-offs are not scheduled on Saturdays, Sundays or holidays."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Family-owned dealer serving St. Louis since 1948 that owns and maintains its own rental fleet. Minimum rentals: motorhomes 7 days May 1–September 30 and 4 days October 1–April 30; travel trailers 4 days year-round. Because pickups are weekday afternoons only, this is not a same-day weekend option.",
+   "offersNotes": "The rentals page lists 9 motorized units (Class A, Class B/B+ camper vans and Class C motorhomes, such as the Thor Four Winds and Winnebago Minnie Winnie) and 5 travel trailers, including single-axle models. Motorhomes include 150 miles per day. A $50 pet fee is listed, so pets are allowed. One-way rentals and delivery are not mentioned.",
+   "feeNotes": "As listed on 2026-12-14 on the rental resources page: $500 security deposit; $149 prep fee on every contract; extra miles $0.45 per mile or a $350 block of 1,000 miles; Collision Damage Waiver $29/day (motorhomes 31′ and under) or $38/day (32′ and over) if your insurance does not cover the RV; optional trailer coverage upgrade $12.95/day; $50 non-refundable pet fee; optional cancellation protection $89 per rental (otherwise $350 fee 15–30 days out and $500 within 14 days); optional $99 prepaid cleaning/dumping.",
+   "sources": [
+    {
+     "label": "Byerly RV rentals page (fleet, hours, address)",
+     "url": "https://www.byerlyrv.com/rv-rentals/"
+    },
+    {
+     "label": "Byerly RV rental resources and FAQ (fees, pickup rules)",
+     "url": "https://www.byerlyrv.com/rv-rental-resources/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Fireside RV Rental — Lake St. Louis",
+   "category": "rv-rental",
+   "area": "Lake St. Louis, Missouri, serving Wentzville, O’Fallon, St. Peters and St. Charles; street address not published",
+   "address": "Lake St. Louis, MO 63367",
+   "phone": "(636) 492-2670",
+   "website": "https://lakestlouis.firesidervrental.com/",
+   "bookingUrl": "https://lakestlouis.firesidervrental.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site does not publish office or pickup hours; call or text."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "Offers local pickup and return as well as delivery and setup at campgrounds, parks or private property; the homepage offers delivery of 1–500 miles, and the delivery page says delivery is an added fee on top of the nightly rate. Also offers long-term RV rentals for temporary housing.",
+   "offersNotes": "The site lists travel trailers, Class C and Class A motorhomes and fifth-wheels, with insurance and 24/7 roadside assistance on every booking. Pet rules and one-way rentals are not stated on the pages we checked.",
+   "feeNotes": "No rental rates are published in the page text; delivery is quoted separately when you check dates.",
+   "sources": [
+    {
+     "label": "Fireside RV Rental Lake St. Louis homepage",
+     "url": "https://lakestlouis.firesidervrental.com/"
+    },
+    {
+     "label": "Fireside RV Rental Lake St. Louis delivery page",
+     "url": "https://lakestlouis.firesidervrental.com/delivery/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Memories in Motion RV Rental",
+   "category": "rv-rental",
+   "area": "North St. Louis County — pickup in Hazelwood or Florissant, Missouri; exact address sent after booking",
+   "address": "Hazelwood or Florissant, MO",
+   "phone": null,
+   "website": "https://www.memoriesinmotion.info/",
+   "bookingUrl": "https://www.memoriesinmotion.info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No hours are published; the site says it typically replies to email within 2 hours."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "A single family-owned motorhome, booked through RVshare or Outdoorsy (the site links to both); questions go to info@memoriesinmotion.info. Festival and tailgating friendly; no smoking.",
+   "offersNotes": "One RV that sleeps 10 with 6 seatbelts (2 queen beds, dinette, fold-out sofa, bunk bed). Includes linens, kitchen essentials, camping chairs and an outdoor mat; 100 free miles and 4 generator hours per day. The site says no pets.",
+   "feeNotes": "Prices are shown only on the booking platforms, not on the host’s site.",
+   "sources": [
+    {
+     "label": "Memories in Motion RV Rental homepage",
+     "url": "https://www.memoriesinmotion.info/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  }
+ ]
+}
