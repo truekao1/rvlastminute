@@ -1,0 +1,129 @@
+{
+ "slug": "oh-cincinnati",
+ "city": "Cincinnati",
+ "citySlug": "cincinnati",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cincinnati area: Cruise America in Fairfield plus two Dayton-area fleets that serve Cincinnati",
+ "lastUpdated": "2026-12-15",
+ "intro": "These Cincinnati-area listings were checked on operator-owned pages on December 15, 2026. Cruise America’s Cincinnati rental center is at REI Pro in Fairfield, north of the city, with Saturday-morning hours and its national one-way program. We did not find another fleet with its own site and a Cincinnati address, so this short page adds two Dayton-area operators that are about an hour north: RV Life Is Good on W. Dorothy Lane (Class A, B and C motorhomes, travel trailers and fifth-wheels, with delivery for a quoted fee and dogs allowed) and Bird’s RV Rental, a veteran-owned fleet that says it serves the Cincinnati area and delivers to your door. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend, including privately owned RVs around Cincinnati and Northern Kentucky. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Cincinnati (REI Pro), Fairfield",
+   "category": "rv-rental",
+   "area": "Bobmeyer Rd, Fairfield, Ohio (Butler County, north of Cincinnati)",
+   "address": "2619 Bobmeyer Rd, Fairfield, OH 45014",
+   "phone": "(513) 512-5656",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/ohio/cincinnati",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/ohio/cincinnati",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "9:00 AM – 4:00 PM",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 4:00 PM",
+    "saturday": "9:00 AM – 1:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Cincinnati location page, which lists the rental center as REI Pro at 2619 Bobmeyer Rd, Fairfield."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Cincinnati rental center is run from REI Pro in Fairfield. Open Saturday mornings 9 AM – 1 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says it approves one-way rentals between its US and Canadian locations when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned; the FAQ says renters arrange their own airport transportation. The location page lists 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-15 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Cincinnati location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/ohio/cincinnati"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "RV Life Is Good",
+   "category": "rv-rental",
+   "area": "W. Dorothy Ln, Dayton, Ohio (about an hour north of Cincinnati; lists a 513 number)",
+   "address": "2021 W. Dorothy Ln, Dayton, OH 45439",
+   "phone": "937-949-3030 ext. 1",
+   "website": "https://rvlifeisgood.com/",
+   "bookingUrl": "https://rvlifeisgood.com/",
+   "hours": {
+    "monday": "10:00 AM – 4:30 PM (pickup by appointment)",
+    "tuesday": "10:00 AM – 4:30 PM (pickup by appointment)",
+    "wednesday": "10:00 AM – 4:30 PM (pickup by appointment)",
+    "thursday": "10:00 AM – 4:30 PM (pickup by appointment)",
+    "friday": "10:00 AM – 4:30 PM (pickup by appointment)",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Office hours are not published. The FAQ says pickups are at a pre-arranged time between 10 AM and 4:30 PM, Monday–Friday, and that there are no Saturday or Sunday pickups unless arranged in advance. Returns are due by 10 AM; after-hours returns (until 10 PM) go through Kirk at 513-617-1074, the after-hours line listed on the homepage."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Dayton-area RV rental, storage and service company. Free parking for one vehicle per rental in a secured rear lot, free tank dump on return, and a full orientation at pickup. Renters must be 25 or older, per the FAQ.",
+   "offersNotes": "Fleet listed on the homepage: Class A gas and diesel motorhomes, Class B and Class C RVs, travel trailers and fifth-wheels, plus temporary housing. The FAQ says delivery, setup and pickup are available for a quoted mileage-based fee, dogs (not cats) are allowed, and one-way rentals are “not usually” available.",
+   "feeNotes": "As listed on 2026-12-15 on the FAQ and deposit page: refundable security deposit $500 (travel trailers) or $1,500 (RVs); 125 free miles per day when booked online or 150 when booked by phone/text, then $0.49 per mile (prepaid miles $0.44); 4 free generator hours per day, then $4 per hour; pet fee $95 for one dog or $150 for two; nightly rates vary by unit plus a one-time prep fee.",
+   "sources": [
+    {
+     "label": "RV Life Is Good homepage (address, fleet, phones)",
+     "url": "https://rvlifeisgood.com/"
+    },
+    {
+     "label": "RV Life Is Good FAQ (pickup times, pets, delivery, one-way, mileage)",
+     "url": "https://rvlifeisgood.com/faq/"
+    },
+    {
+     "label": "RV Life Is Good deposit & payment page (pet rules)",
+     "url": "https://rvlifeisgood.com/deposit-payment/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Bird’s RV Rental",
+   "category": "rv-rental",
+   "area": "Dayton, Ohio area; serves the Columbus, Dayton and Cincinnati areas, with delivery; street address not published",
+   "address": "Dayton, OH",
+   "phone": "(937) 992-4074",
+   "website": "https://birdsrvrental.com/",
+   "bookingUrl": "https://birdsrvrental.com/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 5:00 PM",
+    "sunday": "12:00 PM – 5:00 PM",
+    "notes": "Business hours as published on the website (Monday–Saturday 9am–5pm, Sunday 12pm–5pm). Pickup times are not separately published."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Veteran-owned, family-run fleet that says it serves the Columbus, Dayton and Cincinnati areas. Rentals come fully stocked (linens, towels, cookware, coffee maker, camp chairs, griddle) and include an in-person demonstration.",
+   "offersNotes": "The site shows a Thor Axis 25.2 (26′ mini Class A, sleeps 4). Delivery to your front door and end-of-trip pickup are offered for a fee. One dog under 55 pounds is allowed for a fee; no cats. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-15: from $205/night with a 3-night minimum (10% off for 7+ nights and for military veterans); 100 miles per night included, then $0.55/mile; 4 generator hours per night included, then $4/hour; $1,500 refundable security deposit; commercial RV coverage included; pet fee $150; delivery or pickup each from $125 ($2.50 per mile).",
+   "sources": [
+    {
+     "label": "Bird’s RV Rental homepage (fleet, rates, hours)",
+     "url": "https://birdsrvrental.com/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  }
+ ]
+}
