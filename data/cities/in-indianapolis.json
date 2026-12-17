@@ -1,0 +1,133 @@
+{
+ "slug": "in-indianapolis",
+ "city": "Indianapolis",
+ "citySlug": "indianapolis",
+ "state": "IN",
+ "stateName": "Indiana",
+ "focus": "Indianapolis area: Cruise America in Noblesville and Plainfield, plus Hoosier RV in Zionsville",
+ "lastUpdated": "2026-12-16",
+ "intro": "These Indianapolis-area listings were checked on operator-owned pages on December 16, 2026. Cruise America has two rental centers in the metro: Noblesville to the north (at Schwartz’s Bait & Tackle, open Saturdays 9 AM – 4 PM) and Plainfield to the west (at Indy Mobile Auto & Truck Repair, Saturdays 9 AM – 2 PM), both closed Sundays and both part of Cruise America’s national one-way program. We also list Hoosier RV, a family-owned fleet based in Zionsville that publishes seven-day hours, welcomes dogs and delivers campers to Indiana campgrounds; its street address is not yet published. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend, including privately owned RVs around Fishers, Greenwood and the rest of central Indiana — useful for Indianapolis 500 and race-weekend demand. Prices are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Indianapolis-Noblesville (Schwartz’s Bait & Tackle)",
+   "category": "rv-rental",
+   "area": "Cicero Rd, Noblesville, Indiana (Hamilton County, north of Indianapolis)",
+   "address": "118 Cicero Road, Noblesville, IN 46060",
+   "phone": "(317) 773-6020",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/indiana/indianapolis-noblesville",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/indiana/indianapolis-noblesville",
+   "hours": {
+    "monday": "9:00 AM – 4:00 PM",
+    "tuesday": "9:00 AM – 4:00 PM",
+    "wednesday": "9:00 AM – 4:00 PM",
+    "thursday": "9:00 AM – 4:00 PM",
+    "friday": "9:00 AM – 4:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Indianapolis-Noblesville location page, which lists the rental center as Schwartz’s Bait & Tackle at 118 Cicero Road."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Noblesville rental center is run from Schwartz’s Bait & Tackle. Open Saturdays 9 AM – 4 PM, the same as weekdays; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says it approves one-way rentals between its US and Canadian locations when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned; the FAQ says renters arrange their own airport transportation. The location page lists 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-16 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Indianapolis-Noblesville location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/indiana/indianapolis-noblesville"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Cruise America — Indianapolis-Plainfield (Indy Mobile Auto & Truck Repair)",
+   "category": "rv-rental",
+   "area": "E US 40, Plainfield, Indiana (Hendricks County, west of Indianapolis)",
+   "address": "4164 E US 40, Plainfield, IN 46168",
+   "phone": "(888) 959-8350",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/indiana/indianapolis-plainfield",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/indiana/indianapolis-plainfield",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 2:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Indianapolis-Plainfield location page, which lists the rental center as Indy Mobile Auto & Truck Repair at 4164 E US 40."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Plainfield rental center is run from Indy Mobile Auto & Truck Repair on US 40. Open Saturdays 9 AM – 2 PM; closed Sundays. The phone listed on the location page is a toll-free number.",
+   "offersNotes": "Cruise America’s rental FAQ says it approves one-way rentals between its US and Canadian locations when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned; the FAQ says renters arrange their own airport transportation. The location page lists 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-16 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Indianapolis-Plainfield location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/indiana/indianapolis-plainfield"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Hoosier RV",
+   "category": "rv-rental",
+   "area": "Zionsville, Indiana (northwest of Indianapolis with I-65 access); street address not yet published",
+   "address": "Zionsville, IN 46074",
+   "phone": "(317) 804-1508",
+   "website": "https://hoosierrv.com/",
+   "bookingUrl": "https://hoosierrv.com/book/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 5:00 PM",
+    "sunday": "9:00 AM – 5:00 PM",
+    "notes": "The contact page lists hours of Mon–Sun 9a–5p, and the FAQ says the lot is open 7 days a week, 9a–5p, with flexible pickup windows."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Family-owned RV and camper rental company that says it has been based in Zionsville since 2017. Its contact page lists the lot as “Zionsville, IN 46074 (address TBD)”, so confirm the pickup location when you book. Every renter gets a walkthrough before leaving the lot, and a standard driver’s license is enough, per the FAQ.",
+   "offersNotes": "The FAQ says rigs come stocked with kitchenware, linens and a starter kit, with generator hours and unlimited miles for in-state trips (a prepaid mileage package applies to cross-country trips). Dogs are welcome. The delivery page says the company will drop, level, hook up and pick up an RV at any Indiana campground, lake property or back yard within a 100+ mile radius. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-16: one-time $75 pet cleaning fee per trip; delivery $2.50 per mile round-trip; optional day-rate insurance from $19/night through a partner. Cancellation: full refund 14+ days out, 50% at 7–14 days, deposit non-refundable within 7 days. Nightly rates are not published on these pages.",
+   "sources": [
+    {
+     "label": "Hoosier RV contact page (phone, hours, location)",
+     "url": "https://hoosierrv.com/contact-us/"
+    },
+    {
+     "label": "Hoosier RV FAQ (pets, pickup, cancellation)",
+     "url": "https://hoosierrv.com/faq/"
+    },
+    {
+     "label": "Hoosier RV delivery service page",
+     "url": "https://hoosierrv.com/rv-delivery-service/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  }
+ ]
+}
