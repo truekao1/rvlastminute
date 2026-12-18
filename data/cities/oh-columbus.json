@@ -1,0 +1,125 @@
+{
+ "slug": "oh-columbus",
+ "city": "Columbus",
+ "citySlug": "columbus",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Columbus area: Cruise America in Hilliard, Road Adventures by Mark Wahlberg on West Broad St, and Adventure Bound Rentals in Columbus",
+ "lastUpdated": "2026-12-17",
+ "intro": "These Columbus-area listings were checked on operator-owned pages on December 17, 2026. Cruise America operates a rental center in Hilliard (at Lee’s RV & Boat Storage on Scioto Darby Rd), open Monday through Saturday 9:00 AM – 6:00 PM, closed Sundays, and part of Cruise America’s national one-way program. Road Adventures by Mark Wahlberg operates a Columbus rental office on West Broad St (Monday through Friday 9:00 AM – 5:00 PM, closed weekends; dogs welcome, no cats; 3-night minimum). Adventure Bound Rentals serves Columbus with weekday office hours (9:00 AM – 5:00 PM), weekend hours by appointment, and campground delivery and setup; its street address is not published on its homepage. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend across central Ohio. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Columbus (Hilliard) (Lee’s RV & Boat Storage)",
+   "category": "rv-rental",
+   "area": "Scioto Darby Rd, Hilliard, Ohio (west of Columbus)",
+   "address": "3790 Scioto Darby Rd, Hilliard, OH 43026",
+   "phone": "(614) 876-0599",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/ohio/columbus-hilliard",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/ohio/columbus-hilliard",
+   "hours": {
+    "monday": "9:00 AM – 6:00 PM",
+    "tuesday": "9:00 AM – 6:00 PM",
+    "wednesday": "9:00 AM – 6:00 PM",
+    "thursday": "9:00 AM – 6:00 PM",
+    "friday": "9:00 AM – 6:00 PM",
+    "saturday": "9:00 AM – 6:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Columbus (Hilliard) location page, which lists the rental center as Lee’s RV & Boat Storage at 3790 Scioto Darby Rd."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Columbus-area rental center operates out of Lee’s RV & Boat Storage in Hilliard, about 13 miles from Columbus. Open Saturdays 9:00 AM – 6:00 PM, matching weekday hours; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says it approves one-way rentals between its US and Canadian locations when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned; the FAQ says renters arrange their own airport transportation. The location page lists 25′ Standard and 30′ Large Class C motorhomes.",
+   "feeNotes": "As listed on 2026-12-17 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Columbus (Hilliard) location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/ohio/columbus-hilliard"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Road Adventures by Mark Wahlberg — Columbus",
+   "category": "rv-rental",
+   "area": "West Broad St, west side of Columbus, Ohio (43228)",
+   "address": "3865 West Broad St. Suite 200, Columbus, OH 43228",
+   "phone": "(614) 255-5790",
+   "website": "https://roadadventures.com/",
+   "bookingUrl": "https://roadadventures.com/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the FAQ are M–F 9 AM – 5 PM, closed Saturdays and Sundays. Pickup appointments are scheduled roughly 1 week prior on Tuesday–Friday between 10 AM and 3 PM (allow 1 hour)."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Renters must be at least 25 years old with a valid state-issued driver’s license and major credit card. Pickup appointments are scheduled Tuesday–Friday 10 AM – 3 PM; weekday returns are due by 3 PM and weekend returns by dark. Also lists toll-free Columbus line (844) 357-1879 in the FAQ. Rents year-round (units are winterized in winter).",
+   "offersNotes": "Rents motorhomes and travel trailers with a 3-night minimum. Dogs are allowed at no extra charge (cats are not allowed; a cleaning fee may apply if returned unclean). Travel is permitted in the continental US and Canada (no Mexico). Generator usage is not charged. One-way rentals and delivery are not offered on the FAQ.",
+   "feeNotes": "As listed on 2026-12-17 on the Road Adventures FAQ: reservation deposit is 20% of rental fee or $250 (whichever is greater); security deposit $500–$1,500 at pickup; motorhomes include 1,000 free miles per week then $0.55/mile (no mileage fee on travel trailers); $200 dumping fee if tanks are not returned empty; late return 1.5x daily rate per day; cancellation 30+ days out refunds deposit minus $50 or 20% of deposit (whichever is greater), 14–29 days forfeits deposit, under 14 days forfeits full rental amount.",
+   "sources": [
+    {
+     "label": "Road Adventures by Mark Wahlberg contact page",
+     "url": "https://roadadventures.com/contact-us/"
+    },
+    {
+     "label": "Road Adventures by Mark Wahlberg FAQ",
+     "url": "https://roadadventures.com/faq/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Adventure Bound Rentals",
+   "category": "rv-rental",
+   "area": "Columbus, Ohio (street address not published on homepage)",
+   "address": "Columbus, OH",
+   "phone": "(614) 686-6111",
+   "website": "https://adventureboundrentals.com/",
+   "bookingUrl": "https://adventureboundrentals.com/",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "By appointment",
+    "sunday": "By appointment",
+    "notes": "Hours as published on the homepage: Monday – Friday 9am – 5pm; Saturday – Sunday by appointment."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "Columbus-based camper and RV rental operator that also offers mobile RV repair and temporary mobile housing rentals. Its homepage lists Columbus, Ohio without a street address, so confirm pickup or delivery arrangements when booking.",
+   "offersNotes": "The homepage lists towable rentals (use your own tow vehicle) as well as delivery and setup to any campground or location where RVs are welcomed. Pet policy and one-way rentals are not published on the homepage.",
+   "feeNotes": "Nightly rates, delivery fees, and deposit terms are not published on the homepage (checked 2026-12-17).",
+   "sources": [
+    {
+     "label": "Adventure Bound Rentals homepage",
+     "url": "https://adventureboundrentals.com/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  }
+ ]
+}
