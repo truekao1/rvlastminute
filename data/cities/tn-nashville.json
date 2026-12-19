@@ -1,0 +1,219 @@
+{
+ "slug": "tn-nashville",
+ "city": "Nashville",
+ "citySlug": "nashville",
+ "state": "TN",
+ "stateName": "Tennessee",
+ "focus": "Nashville area: Indie Campers in Nashville, Travel Nashville RV Rentals in Old Hickory, Nashville RV in Franklin, Cruise America in Lebanon, and Open Trails Rentals in Lascassas",
+ "lastUpdated": "2026-12-18",
+ "intro": "These Nashville-area listings were checked on operator-owned pages on December 18, 2026. Indie Campers runs a Nashville pick-up center on Haynie Ave and says one-way rentals are available from Nashville to its other US pick-up centers. Travel Nashville RV Rentals is based in Old Hickory and offers delivery and setup to campsites, festivals, and driveways. Nashville RV, a locally owned dealer in Franklin, rents travel trailers and motorhomes, delivers to campsites, and lists rental hours of Monday–Friday 8:30 AM – 5:30 PM with weekends closed. Cruise America’s Nashville rental center operates from Lebanon RV Center in Lebanon, open Monday–Friday 8:00 AM – 4:00 PM and Saturday 8:00 AM – 12:00 PM, closed Sundays. Open Trails Rentals in Lascassas rents travel trailers and delivers and sets them up within 50 miles. Among the three candidate metros, Nashville had the most RV rental operators we could verify on their own websites (Baltimore and Pittsburgh each had fewer). This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend across Middle Tennessee. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Indie Campers — Nashville",
+   "category": "rv-rental",
+   "area": "Haynie Ave, Nashville, Tennessee",
+   "address": "418 Haynie Ave, Nashville, TN 37207",
+   "phone": "+1 855-785-5096",
+   "website": "https://indiecampers.com/discover/en-us/rent-an-rv/nashville",
+   "bookingUrl": "https://indiecampers.com/discover/en-us/rent-an-rv/nashville",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Nashville page lists the pick-up center address but does not publish pick-up hours."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Indie Campers’ Nashville page lists its pick-up center at 418 Haynie Ave, Nashville, TN 37207. Confirm pick-up and drop-off times when booking.",
+   "offersNotes": "The page says one-way rentals are available from Nashville to all active Indie Campers US pick-up centers, including Atlanta, Chicago, Dallas, Houston, Miami, New York, and Orlando. Its FAQ says its RVs are pet-friendly if the extra cleaning service is purchased during booking (marketplace bookings depend on the vehicle rules). Delivery is not mentioned on the page.",
+   "feeNotes": "Pet cleaning is an extra service purchased during booking; its price is not listed on the Nashville page (checked 2026-12-18). The page says every Indie Campers booking includes unlimited mileage.",
+   "sources": [
+    {
+     "label": "Indie Campers Nashville page",
+     "url": "https://indiecampers.com/discover/en-us/rent-an-rv/nashville"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Travel Nashville RV Rentals",
+   "category": "rv-rental",
+   "area": "Old Hickory, Tennessee (northeast of Nashville); street address not published",
+   "address": "Old Hickory, TN",
+   "phone": "+1 (615) 357-8747",
+   "website": "https://www.travelnashvillervrentals.com/",
+   "bookingUrl": "https://www.travelnashvillervrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The website does not publish hours."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "The site says renters can pick up and tow from its location in Old Hickory, just minutes from the Cumberland River, but does not publish a street address. Its booking flow offers an “Airport Pickup” add-on for travelers flying into BNA.",
+   "offersNotes": "The homepage says it rents motorhomes, travel trailers, and camper vans, and offers delivery and setup to campsites and venues such as Seven Points Campground at Percy Priest Lake, Cedars of Lebanon, and Bonnaroo, or to driveways in Old Hickory or Franklin. The FAQ says it delivers all over Tennessee and out of state. Pet policy and one-way rentals are not published on the pages checked.",
+   "feeNotes": "Nightly rates and delivery fees are not published on the homepage, FAQ, or contact page (checked 2026-12-18); the FAQ says pricing is transparent with no hidden fees.",
+   "sources": [
+    {
+     "label": "Travel Nashville RV Rentals homepage",
+     "url": "https://www.travelnashvillervrentals.com/"
+    },
+    {
+     "label": "Travel Nashville RV Rentals FAQ",
+     "url": "https://www.travelnashvillervrentals.com/faq"
+    },
+    {
+     "label": "Travel Nashville RV Rentals contact page",
+     "url": "https://www.travelnashvillervrentals.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Nashville RV — Franklin",
+   "category": "rv-rental",
+   "area": "Long Ln, Franklin, Tennessee (south of Nashville)",
+   "address": "4242 Long Ln, Franklin, TN 37064",
+   "phone": "615-884-5000",
+   "website": "https://nashvillervrentals.com/",
+   "bookingUrl": "https://nashvillervrentals.com/",
+   "hours": {
+    "monday": "8:30 AM – 5:30 PM",
+    "tuesday": "8:30 AM – 5:30 PM",
+    "wednesday": "8:30 AM – 5:30 PM",
+    "thursday": "8:30 AM – 5:30 PM",
+    "friday": "8:30 AM – 5:30 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "nashvillervrentals.com lists “Service and Rentals: M-F – 8:30am-5:30pm” without weekend hours. The dealer’s nashvillerv.com rentals page lists “Service and Rentals: Mon-Fri — 8:30am-5:30pm, Sat - Sun — Closed,” which is used for Saturday and Sunday."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Locally owned RV dealer and rental company in Franklin. nashvillervrentals.com lists 4242 Long Ln, Franklin, TN 37064, while the dealer’s nashvillerv.com rentals page lists the pick-up/drop-off location as 4246 Long Ln; confirm the pickup spot when booking. The rentals site says a reservation request is not a guarantee until confirmed.",
+   "offersNotes": "Rents travel trailers and Class A and Class C motorhomes. The delivery page says RVs can be delivered to your campsite, with delivery options discussed when the reservation is confirmed. The rental policy says select vehicles are pet friendly with a pet fee. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-18 on the Nashville RV rental policy: select vehicles are pet friendly with a pet fee; $500 fumigation fee for non-pet-friendly units that show evidence of pets. Delivery fees and nightly rates are quoted through the reservation process.",
+   "sources": [
+    {
+     "label": "Nashville RV rentals site (nashvillervrentals.com)",
+     "url": "https://nashvillervrentals.com/"
+    },
+    {
+     "label": "Nashville RV delivery page",
+     "url": "https://nashvillervrentals.com/resources/delivery/"
+    },
+    {
+     "label": "Nashville RV rental policy",
+     "url": "https://nashvillervrentals.com/resources/rental-policy/"
+    },
+    {
+     "label": "Nashville RV dealer rentals page (nashvillerv.com)",
+     "url": "https://www.nashvillerv.com/rv-rentals"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Cruise America — Nashville (Lebanon RV Center)",
+   "category": "rv-rental",
+   "area": "Tott St, Lebanon, Tennessee (east of Nashville)",
+   "address": "443 Tott St, Lebanon, TN 37087",
+   "phone": "(615) 784-4334",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/tennessee/nashville",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/tennessee/nashville",
+   "hours": {
+    "monday": "8:00 AM – 4:00 PM",
+    "tuesday": "8:00 AM – 4:00 PM",
+    "wednesday": "8:00 AM – 4:00 PM",
+    "thursday": "8:00 AM – 4:00 PM",
+    "friday": "8:00 AM – 4:00 PM",
+    "saturday": "8:00 AM – 12:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Nashville, TN location page, which lists the rental center as Lebanon RV Center at 443 Tott St. The page title also refers to the location as “Nashville, TN (Brentwood).”"
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "Cruise America’s Nashville-area rental center operates out of Lebanon RV Center in Lebanon, east of Nashville. Open Saturdays 8:00 AM – 12:00 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says it approves one-way rentals between its US and Canadian locations when the pickup location can stay above its minimum fleet, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way or pet rules. Delivery is not mentioned. The location page lists 25′ Standard and 30′ Large motorhomes.",
+   "feeNotes": "As listed on 2026-12-18 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return.",
+   "sources": [
+    {
+     "label": "Cruise America Nashville, TN location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/tennessee/nashville"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Open Trails Camper & Trailer Rentals",
+   "category": "rv-rental",
+   "area": "Lascassas Pike, Lascassas, Tennessee (southeast of Nashville, near Murfreesboro)",
+   "address": "7523 Lascassas Pike, Lascassas, TN",
+   "phone": "615-229-5775",
+   "website": "https://www.opentrailsrentals.com/",
+   "bookingUrl": "https://www.opentrailsrentals.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The website does not publish business hours; it says 24/7 emergency response is available for urgent needs."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "Family-owned Middle Tennessee trailer rental company based in Lascassas, serving the area since 2015, per its About page. It also rents smokers, refrigerated trailers, restroom trailers, and cargo trailers.",
+   "offersNotes": "Rents travel trailers sleeping 6–8 people. The site says it delivers and sets up within 50 miles of Lascassas, covering most of Middle Tennessee including Murfreesboro, Nashville, Smyrna, Lebanon, and Shelbyville. Pet policy and one-way rentals are not published on the pages checked.",
+   "feeNotes": "As listed on 2026-12-18: campers range from $99 to $175 per night with a 3-night minimum; delivery is $4 per mile one way, with no fuel surcharges or setup fees.",
+   "sources": [
+    {
+     "label": "Open Trails Rentals homepage",
+     "url": "https://www.opentrailsrentals.com/"
+    },
+    {
+     "label": "Open Trails Rentals FAQ",
+     "url": "https://www.opentrailsrentals.com/faq-page"
+    },
+    {
+     "label": "Open Trails Rentals About page",
+     "url": "https://www.opentrailsrentals.com/about-us"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  }
+ ]
+}
