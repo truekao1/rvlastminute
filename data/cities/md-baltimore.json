@@ -1,0 +1,98 @@
+{
+ "slug": "md-baltimore",
+ "city": "Baltimore",
+ "citySlug": "baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "focus": "Baltimore area: Hancock Brothers Trailer and RV Rentals in Jarrettsville (Harford County) and Beckley’s RVs rentals in Frederick",
+ "lastUpdated": "2026-12-19",
+ "intro": "These Baltimore-area listings were checked on operator-owned pages on December 19, 2026. Hancock Brothers Trailer and RV Rentals in Jarrettsville, in Harford County northeast of Baltimore, rents two travel RVs that it delivers and sets up within 100 miles of its lot; its RVs cannot be picked up on the lot. Beckley’s RVs runs its rental pickup point at 7633 Devilbiss Bridge Rd in Frederick, west of Baltimore, with motorhomes, travel trailers, and pop-up campers, and offers free delivery to campgrounds within 30 drivable miles. Cruise America’s former “Baltimore (Elkton)” location page now redirects to its Maryland overview, so it is not listed. Pittsburgh and Cleveland were not compared in depth because Baltimore had more than one verifiable operator. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Baltimore. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Hancock Brothers Trailer and RV Rentals — Jarrettsville",
+   "category": "rv-rental",
+   "area": "Baldwin Mill Rd, Jarrettsville, Maryland, in Harford County northeast of Baltimore",
+   "address": "1204 Baldwin Mill Rd, Jarrettsville, MD 21084",
+   "phone": "(410) 505-7447",
+   "website": "https://trailerandrvrentals.com/",
+   "bookingUrl": "https://trailerandrvrentals.com/rvs",
+   "hours": {
+    "monday": "Pickup 5:30 AM – 9:00 PM",
+    "tuesday": "Pickup 5:30 AM – 9:00 PM",
+    "wednesday": "Pickup 5:30 AM – 9:00 PM",
+    "thursday": "Pickup 5:30 AM – 9:00 PM",
+    "friday": "Pickup 5:30 AM – 9:00 PM",
+    "saturday": "Pickup 5:30 AM – 9:00 PM",
+    "sunday": "Pickup 5:30 AM – 9:00 PM",
+    "notes": "The website says pickup is available daily anytime between 5:30 AM and 9:00 PM, using a contactless system with pickup instructions sent by text. Its RVs are delivery-only (see below)."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "The RV page lists two RVs, the Artic Wolf RV and the Dutchmen RV. Both must be delivered rather than picked up on the lot; the company delivers and sets them up. The company also rents utility, cargo, and livestock trailers.",
+   "offersNotes": "Delivery is offered within 100 miles of the Jarrettsville lot; the service-area page says this reaches across Harford County and well into surrounding Maryland counties. Renters can book 1 day, multi-day, or multi-week rentals and can cancel or modify up to 24 hours before pickup. Pet policy and one-way rentals are not published on the pages checked.",
+   "feeNotes": "As listed on 2026-12-19: the Artic Wolf RV is $215 per day and the Dutchmen RV is $190 per day; delivery is quoted by phone, with no flat delivery fee published. The site says longer bookings get a bigger discount.",
+   "sources": [
+    {
+     "label": "Hancock Brothers Trailer and RV Rentals homepage",
+     "url": "https://trailerandrvrentals.com/"
+    },
+    {
+     "label": "Hancock Brothers RV rentals page",
+     "url": "https://trailerandrvrentals.com/rvs"
+    },
+    {
+     "label": "Hancock Brothers FAQ",
+     "url": "https://trailerandrvrentals.com/faq"
+    },
+    {
+     "label": "Hancock Brothers service areas",
+     "url": "https://trailerandrvrentals.com/service-areas"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Beckley’s RVs — Frederick rentals",
+   "category": "rv-rental",
+   "area": "Frederick, Maryland, west of Baltimore; rental pickup point on Devilbiss Bridge Rd",
+   "address": "7633 Devilbiss Bridge Rd, Frederick, MD 21701",
+   "phone": "800-301-4787",
+   "website": "https://www.beckleysrvs.com/rentals/rv-rental",
+   "bookingUrl": "https://www.beckleysrvs.com/rentals/rv-rental",
+   "hours": {
+    "monday": "9:00 AM – 6:00 PM",
+    "tuesday": "9:00 AM – 6:00 PM",
+    "wednesday": "9:00 AM – 6:00 PM",
+    "thursday": "9:00 AM – 6:00 PM",
+    "friday": "9:00 AM – 6:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "Closed",
+    "notes": "The rentals page lists rental hours of Monday–Friday 9am–6pm and Saturday 9am–4pm, and the Frederick rentals block on the contact page lists Sunday closed. Pickups run Monday through Saturday by appointment only, with no same-day rentals; weekend drop-off uses a key drop box with check-in the next business day. Checked 2026-12-19."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "offersNotes": "The rentals page marks several rental units as “I’m pet friendly!” It offers free delivery to campgrounds within 30 drivable miles (taxes and set-up fees additional), which must be requested at reservation. One-way trips are not mentioned.",
+   "visitNotes": "The rentals page says the fleet includes smaller towables such as A-frame pop-ups and larger motorized RVs, with about 30 RVs available to rent. Motorhomes include 100 free miles per day, renters and drivers must be 25 or older, and smoking is not allowed in rental units. Beckley’s sales and service are in Thurmont; the Frederick address is the rental pickup point.",
+   "feeNotes": "As listed on 2026-12-19: the rentals page shows motorhomes from $248 per night, travel trailers and other towables from $79 to $165 per night depending on unit; extra motorhome miles $0.50 each; refundable security deposit $1,000 on motorhomes, $500 on towable RVs. Rates vary by unit and season.",
+   "sources": [
+    {
+     "label": "Beckley’s RVs rentals page",
+     "url": "https://www.beckleysrvs.com/rentals/rv-rental"
+    },
+    {
+     "label": "Beckley’s RVs contact page",
+     "url": "https://www.beckleysrvs.com/contact-us"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  }
+ ]
+}
