@@ -1,0 +1,137 @@
+{
+ "slug": "oh-cleveland",
+ "city": "Cleveland",
+ "citySlug": "cleveland",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cleveland area: Cruise America Cleveland (Euclid) rental center at Ruffs RV Center in Painesville Township, Mark Wahlberg Airstream & RV of Cleveland in Lorain, and Overland Tonight in Akron",
+ "lastUpdated": "2026-12-20",
+ "intro": "These Cleveland-area listings were checked on operator-owned pages on December 20, 2026. Cruise America’s Cleveland (Euclid) rental center operates at Ruffs RV Center, 140 Blackbrook Rd in Painesville Township, northeast of Cleveland (Monday–Friday 8:00 AM – 6:00 PM, Saturday 10:00 AM – 1:00 PM, closed Sunday). Mark Wahlberg Airstream & RV of Cleveland, at 4500 Grove Ave in Lorain west of Cleveland, rents motorhomes and trailers with a 3-night minimum and welcomes dogs. Overland Tonight in Akron, south of Cleveland, rents overland travel trailers and offers delivery within 100 miles of Akron. Pittsburgh was compared as the other candidate: its only operator we could verify on an operator-owned page was Cruise America’s Carnegie rental center, and Brad’s Camper Rentals in Beaver Falls could not be verified because its former website now shows unrelated content. Cleveland therefore had more verifiable operators. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Cleveland. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Cleveland (Euclid) (Ruffs RV Center)",
+   "category": "rv-rental",
+   "area": "Blackbrook Rd, Painesville Township, Ohio, northeast of Cleveland; Cruise America titles this location “Cleveland, OH (Euclid)”",
+   "address": "140 Blackbrook Rd, Painesville TWP, OH 44077",
+   "phone": "(216) 812-3820",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/ohio/painesville-twp",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/ohio/painesville-twp",
+   "hours": {
+    "monday": "8:00 AM – 6:00 PM",
+    "tuesday": "8:00 AM – 6:00 PM",
+    "wednesday": "8:00 AM – 6:00 PM",
+    "thursday": "8:00 AM – 6:00 PM",
+    "friday": "8:00 AM – 6:00 PM",
+    "saturday": "10:00 AM – 1:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Cruise America Painesville Township location page, which lists the rental center as Ruffs RV Center. Checked 2026-12-20."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The location page lists 30’ Large and 25’ Standard Class C motorhomes in its inventory. Open Saturdays 10:00 AM – 1:00 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way, pet rules, or delivery.",
+   "feeNotes": "As listed on 2026-12-20 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Cleveland (Euclid) / Painesville Township location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/ohio/painesville-twp"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Mark Wahlberg Airstream & RV of Cleveland — Lorain rentals",
+   "category": "rv-rental",
+   "area": "4500 Grove Ave, Lorain, Ohio, west of Cleveland; the dealer describes itself as serving the Lorain, Elyria, and Cleveland areas",
+   "address": "4500 Grove Ave, Lorain, OH 44055",
+   "phone": "440-282-5600",
+   "website": "https://www.markwahlbergrvcleveland.com/",
+   "bookingUrl": "https://www.markwahlbergrvcleveland.com/rent-a-make--xrentals",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "Closed",
+    "notes": "The rental FAQ says the team is available year-round Monday to Friday 9 a.m. to 5 p.m. and Saturday 9 a.m. to 4 p.m., closed Sundays. Pickup appointments are scheduled about one week before the rental, Tuesday to Friday between 10 a.m. and 3 p.m. Checked 2026-12-20."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The rental pages say renters must be at least 25, with a current driver’s license and a major credit card. The dealer rents motorhomes and towable models and offers hitch rentals. Returns are due by 3 p.m. on weekdays and by dark on weekends.",
+   "offersNotes": "The rental FAQ says dogs are welcome in rental units at no additional charge, with a 3-night minimum, and that travel is allowed in the continental United States and Canada but not Mexico. Towing cars or boats behind rentals is not allowed. One-way rentals and delivery are not mentioned.",
+   "feeNotes": "As listed on 2026-12-20 on the rental FAQ: reservation deposit 20% of the rental fee or $250 (whichever is greater); security deposit $500 to $1,500 at pickup; no mileage fee on travel trailers; RVs include 1,000 free miles per week, then $0.55 per mile; $100 dumping fee if tanks are not returned empty; late returns charged 1.5x the daily rate per day. Generator usage is not charged.",
+   "sources": [
+    {
+     "label": "Mark Wahlberg Airstream & RV of Cleveland RV rental near Cleveland page",
+     "url": "https://www.markwahlbergrvcleveland.com/--rv-rental-near-cleveland-oh"
+    },
+    {
+     "label": "Mark Wahlberg Airstream & RV of Cleveland RV rental FAQ",
+     "url": "https://www.markwahlbergrvcleveland.com/--rv-rental-faq-cleveland-oh"
+    },
+    {
+     "label": "Mark Wahlberg Airstream & RV of Cleveland rental inquiry page",
+     "url": "https://www.markwahlbergrvcleveland.com/rent-a-make--xrentals"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Overland Tonight — Akron",
+   "category": "rv-rental",
+   "area": "Akron, Ohio (44319), south of Cleveland; street address not published on the site",
+   "address": "Akron, OH 44319",
+   "phone": "330-212-6612",
+   "website": "https://overlandtonight.com/",
+   "bookingUrl": "https://overlandtonight.com/reserve-now",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The FAQ does not publish daily office hours. It says pickup is available anytime after 9am and drop-offs can occur between 9am and 5pm, with exceptions possible if arranged before booking."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Overland Tonight rents overland and off-road travel trailers, including the Intech Luna Rover, Intech Flyer Explore, Ushi Chuck Max, and Intech Aucta Magnolia. Renters must be over 25 with a valid driver’s license, and insurance coverage is required during each trip. The site lists Akron, Ohio 44319 without a street address.",
+   "offersNotes": "The FAQ says delivery is an added option that includes setup, pickup, and cleaning, with cost depending on distance; the homepage says delivery is offered within 100 miles of Akron. It says one-way rentals are not offered in most cases. Cats and dogs are allowed, with a maximum of two pets. Minimum rental is 2 nights.",
+   "feeNotes": "As listed on 2026-12-20: the homepage shows minimum bookings of 2 nights at $119 a night for the Luna Rover and the Ushi Chuck Max; the FAQ lists a $75 pet fee, $95 post-trip cleaning if the renter does not clean, and a $95 trip protection package. Delivery cost depends on distance.",
+   "sources": [
+    {
+     "label": "Overland Tonight homepage",
+     "url": "https://overlandtonight.com/"
+    },
+    {
+     "label": "Overland Tonight FAQ",
+     "url": "https://overlandtonight.com/faq"
+    },
+    {
+     "label": "Overland Tonight reservations page",
+     "url": "https://overlandtonight.com/reserve-now"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  }
+ ]
+}
