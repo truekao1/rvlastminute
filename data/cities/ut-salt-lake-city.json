@@ -1,0 +1,125 @@
+{
+ "slug": "ut-salt-lake-city",
+ "city": "Salt Lake City",
+ "citySlug": "salt-lake-city",
+ "state": "UT",
+ "stateName": "Utah",
+ "focus": "Salt Lake City area: Cruise America Salt Lake City in Millcreek, El Monte RV Salt Lake City in West Valley City, and VanCraft Campervans in Salt Lake City",
+ "lastUpdated": "2026-12-21",
+ "intro": "These Salt Lake City-area listings were checked on operator-owned pages on December 21, 2026. Cruise America’s Salt Lake City rental center is at 4125 South State Street in Millcreek, just south of the city; in its current winter season it is open Monday–Friday 8:30 AM – 5:00 PM and Saturday 9:00 AM – 4:00 PM, and closed Sunday. El Monte RV’s Salt Lake City branch is at 2222 West 2300 South in West Valley City, west of the city; from October through March it is open Monday–Friday 9:00 AM – 3:30 PM and closed on weekends. VanCraft Campervans rents campervans from 2111 South 1260 West in Salt Lake City and does not publish daily hours. Pittsburgh, PA was compared as the other candidate: the only Pittsburgh-area operator we could verify on an operator-owned page was Cruise America’s Pittsburgh (Carnegie) rental center, so Salt Lake City had more verifiable operators. SLC RV Rentals (South Jordan) and Mighty Vans also advertise Salt Lake City RV or campervan rentals, but their own pages did not publish a street address, so they are not listed. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Salt Lake City. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Salt Lake City",
+   "category": "rv-rental",
+   "area": "South State Street, Millcreek, Utah, just south of Salt Lake City; Cruise America titles this location “Salt Lake City, UT”",
+   "address": "4125 South State Street, Millcreek, UT 84107",
+   "phone": "(801) 288-0930",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/utah/salt-lake-city",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/utah/salt-lake-city",
+   "hours": {
+    "monday": "8:30 AM – 5:00 PM",
+    "tuesday": "8:30 AM – 5:00 PM",
+    "wednesday": "8:30 AM – 5:00 PM",
+    "thursday": "8:30 AM – 5:00 PM",
+    "friday": "8:30 AM – 5:00 PM",
+    "saturday": "9:00 AM – 4:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Cruise America Salt Lake City location page. The page lists seasonal rental hours: October 11 – April 4, Monday–Friday 8:30 AM – 5:00 PM, Saturday 9:00 AM – 4:00 PM, Sunday closed (the current season on 2026-12-21); April 6 – October 10, Monday–Saturday 8:00 AM – 5:00 PM, Sunday closed. The page lists the rentals phone as (801) 288-0930 and a separate sales phone. Checked 2026-12-21."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The location page describes this as an RV sales and rental center and lists the 30’ Large Class C motorhome in its inventory. Open Saturdays 9:00 AM – 4:00 PM in the current season; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcome (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way, pet rules, or delivery.",
+   "feeNotes": "As listed on 2026-12-21 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Salt Lake City location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/utah/salt-lake-city"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "El Monte RV — Salt Lake City (West Valley City)",
+   "category": "rv-rental",
+   "area": "West Valley City, Utah, west of Salt Lake City; the location page says it is 8.1 miles from Salt Lake City International Airport",
+   "address": "2222 West 2300 South, West Valley City, UT 84119",
+   "phone": "+1 (801) 256-6818",
+   "website": "https://www.elmonterv.com/rv-rental-locations/salt-lake-city-utah",
+   "bookingUrl": "https://www.elmonterv.com/rv-rental-locations/salt-lake-city-utah",
+   "hours": {
+    "monday": "9:00 AM – 3:30 PM",
+    "tuesday": "9:00 AM – 3:30 PM",
+    "wednesday": "9:00 AM – 3:30 PM",
+    "thursday": "9:00 AM – 3:30 PM",
+    "friday": "9:00 AM – 3:30 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Hours as published on the official El Monte RV Salt Lake City location page. The page lists seasonal hours: 01 October – 31 March, Monday–Friday 9:00 AM – 3:30 PM, Saturday and Sunday closed (the current season on 2026-12-21); 01 April – 30 September, Monday–Friday 8:00 AM – 4:30 PM, Saturday and Sunday closed. It says the branch is closed on New Year’s Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, and Christmas Day. Checked 2026-12-21."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "The location page says standard pick-up is after 1:00 PM on weekdays and drop-off is before 10:00 AM, with pick-up and return time slots chosen during online self check-in, which opens 30 days before arrival. It lists a branch direct number, +1 (801) 256-6818, and a toll-free number, 888-337-2214.",
+   "offersNotes": "One-way rentals appear in El Monte RV’s site navigation, but the Salt Lake City location page does not say the program applies to this branch, so one-way is not flagged. Pet rules and delivery are not stated on the location page.",
+   "feeNotes": "As listed on 2026-12-21 on the location page: late returns incur an additional fee, and earlier pick-up options may be available for a fee. No fee amounts are published on the page.",
+   "sources": [
+    {
+     "label": "El Monte RV Salt Lake City location page",
+     "url": "https://www.elmonterv.com/rv-rental-locations/salt-lake-city-utah"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "VanCraft Campervans — Salt Lake City",
+   "category": "rv-rental",
+   "area": "South 1260 West, Salt Lake City, Utah; VanCraft lists Salt Lake City as one of its campervan locations alongside Denver and San Diego",
+   "address": "2111 South 1260 West, Salt Lake City, UT 84119",
+   "phone": "1-888-381-7333",
+   "website": "https://van-craft.com/campervan-locations/salt-lake-city/",
+   "bookingUrl": "https://van-craft.com/rent/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "VanCraft’s Salt Lake City location page and rentals page do not publish daily hours (checked 2026-12-21)."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "VanCraft rents campervans; its rentals page lets renters filter by location, including Salt Lake City. The address and phone are from VanCraft’s own location page footer.",
+   "offersNotes": "One-way, delivery, and pet rules are not stated on the VanCraft pages checked, so none is flagged.",
+   "feeNotes": null,
+   "sources": [
+    {
+     "label": "VanCraft Salt Lake City location page",
+     "url": "https://van-craft.com/campervan-locations/salt-lake-city/"
+    },
+    {
+     "label": "VanCraft campervan rentals page",
+     "url": "https://van-craft.com/rent/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  }
+ ]
+}
