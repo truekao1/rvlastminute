@@ -1,0 +1,125 @@
+{
+ "slug": "ca-san-jose",
+ "city": "San Jose",
+ "citySlug": "san-jose",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "San Jose area: BayCampr in south San Jose, Family RV in Morgan Hill, and Crystal RV in Mountain View",
+ "lastUpdated": "2026-12-22",
+ "intro": "These San Jose-area listings were checked on operator-owned pages on December 22, 2026. BayCampr is based at 18750 Annie Ln in south San Jose and rents motorhomes, camper vans and travel trailers. Family RV rents motorhomes, camper vans and travel trailers from 1170 Diana Avenue in Morgan Hill, south of San Jose, and says it serves San Jose and the South Bay; its rental hours are Monday, Tuesday, Thursday and Friday 8:00 AM - 4:30 PM, closed Wednesday, Saturday 9:00 AM - 5:00 PM and Sunday 10:00 AM - 5:00 PM. Crystal RV is based at 1001 La Avenida St in Mountain View and delivers Class C motorhomes anywhere in San Jose or to SJC, with self-pickup by appointment daily 8 AM – 6 PM. San Jose was chosen over the other candidates in line: Jacksonville, FL, where Jacksonville RV Rentals and several delivery-only camper businesses advertise rentals but did not publish a street address on the pages we checked, and no Cruise America Jacksonville location page was found; and Pittsburgh, PA, where the only operator we could verify with an address was Cruise America’s Pittsburgh (Carnegie) rental center at 23 Chestnut St (K Rentals in Jeannette says it is no longer renting motorhomes). San Jose therefore had the most verifiable operators with published addresses. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around San Jose. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "BayCampr — San Jose",
+   "category": "rv-rental",
+   "area": "San Jose (South Bay, 95120); BayCampr says it is based in San Jose, serving the South Bay and Greater Bay Area",
+   "address": "18750 Annie Ln, San Jose, CA 95120",
+   "phone": "408-982-7576",
+   "website": "https://www.baycampr.com/",
+   "bookingUrl": "https://www.baycampr.com/booknow",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "BayCampr’s rental policies publish standard pickup between 1pm-4pm and standard returns between 9am-12pm, without saying which days. Early pickup and/or late return options can be added during booking, subject to confirmation. Checked 2026-12-22."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Independent San Jose rental business renting motorhomes, camper vans and travel trailers. Every rental includes an orientation covering the RV’s essential systems, equipment, and safe operation.",
+   "offersNotes": "The rental policies say pets are permitted in certain units only and with advance approval from BayCampr, and that delivery and setup may be available for eligible RVs and destinations. One-way rentals are not mentioned on the pages checked.",
+   "feeNotes": "As listed on 2026-12-22 on BayCampr’s rental policies: additional mileage is charged at $0.49 per mile for up to 500 overages and then $0.69 beyond that; additional generator use is charged at $4 per hour.",
+   "sources": [
+    {
+     "label": "BayCampr home page",
+     "url": "https://www.baycampr.com/"
+    },
+    {
+     "label": "BayCampr rental policies",
+     "url": "https://www.baycampr.com/rental-policies"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Family RV — Morgan Hill",
+   "category": "rv-rental",
+   "area": "Morgan Hill, California, south of San Jose; the rentals page says Family RV is conveniently located near San Jose and the South Bay and serves Morgan Hill, San Jose, Santa Cruz, Monterey and the Bay Area",
+   "address": "1170 Diana Avenue, Morgan Hill, CA 95037",
+   "phone": "408.612.4700",
+   "website": "https://www.familyrv.com/rental-rvs-dealership--rentals",
+   "bookingUrl": "https://www.familyrv.com/rental-rvs-dealership--rentals",
+   "hours": {
+    "monday": "8:00 AM - 4:30 PM",
+    "tuesday": "8:00 AM - 4:30 PM",
+    "wednesday": "Closed",
+    "thursday": "8:00 AM - 4:30 PM",
+    "friday": "8:00 AM - 4:30 PM",
+    "saturday": "9:00 AM - 5:00 PM",
+    "sunday": "10:00 AM - 5:00 PM",
+    "notes": "Rental Hours as published on Family RV’s home page: Monday, Tue, Thur, Fri 8:00 AM - 4:30 PM; Wednesday Closed; Saturday 9:00 AM - 5:00 PM; Sunday 10:00 AM - 5:00 PM. Sales hours differ (Wednesday closed; Saturday 9:00 AM - 5:00 PM; Sunday 10:00 AM - 5:00 PM; other days 8:30 AM - 5:00 PM). Checked 2026-12-22."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Family RV describes itself as an RV rental and sales company offering Class A motorhomes, Class B camper vans, Class C motorhomes, diesel RVs and travel trailers. Its home page also lists a service center at 7900 Arroyo Cir., Gilroy.",
+   "offersNotes": "The rentals page lists “Pet-Friendly Options” and “Delivery Available” and says that for qualifying rentals and locations, Family RV may be able to deliver the RV to a campground, festival or event. One-way rentals are not mentioned on the pages checked.",
+   "feeNotes": "The rentals page says delivery availability, distance and pricing vary by rental and destination; no fee amounts are published (checked 2026-12-22).",
+   "sources": [
+    {
+     "label": "Family RV rentals page",
+     "url": "https://www.familyrv.com/rental-rvs-dealership--rentals"
+    },
+    {
+     "label": "Family RV home page (rental hours)",
+     "url": "https://www.familyrv.com/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Crystal RV — Mountain View (serves San Jose)",
+   "category": "rv-rental",
+   "area": "Mountain View, California, about 12 miles north of downtown San Jose by the operator’s description; Crystal RV’s San Jose page says it delivers anywhere in San Jose",
+   "address": "1001 La Avenida St, Mountain View, CA 94043",
+   "phone": "(669) 245-5636",
+   "website": "https://crystalrv.com/rv-rental-san-jose.html",
+   "bookingUrl": "https://crystalrv.com/rv-rental-san-jose.html",
+   "hours": {
+    "monday": "8 AM – 6 PM (by appointment)",
+    "tuesday": "8 AM – 6 PM (by appointment)",
+    "wednesday": "8 AM – 6 PM (by appointment)",
+    "thursday": "8 AM – 6 PM (by appointment)",
+    "friday": "8 AM – 6 PM (by appointment)",
+    "saturday": "8 AM – 6 PM (by appointment)",
+    "sunday": "8 AM – 6 PM (by appointment)",
+    "notes": "The Crystal RV San Jose page says self-pickup is available at its Mountain View location and “We run pickups daily 8AM–6PM by appointment.” Checked 2026-12-22."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Crystal RV rents four Class C motorhomes, each listed as sleeping 5 or 6. Drivers must be 25+ with 2+ years of licensed driving experience. The page says free cancellation is available up to 5 days before pickup.",
+   "offersNotes": "The San Jose page says Crystal RV delivers door to door anywhere in San Jose and to SJC airport, and that self-pickup in Mountain View has no delivery charge. One fleet vehicle, the 2021 Thor Daybreak 22GOC, is listed as pet friendly. One-way rentals are not mentioned on the page.",
+   "feeNotes": "As listed on 2026-12-22 on the Crystal RV San Jose page: all rentals include 100 miles/day; a $1,500 refundable deposit applies; delivery cost depends on distance from Mountain View and is shown at checkout. Nightly rates vary by vehicle and season and are not copied here.",
+   "sources": [
+    {
+     "label": "Crystal RV San Jose page",
+     "url": "https://crystalrv.com/rv-rental-san-jose.html"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  }
+ ]
+}
