@@ -1,0 +1,227 @@
+{
+ "slug": "fl-jacksonville",
+ "city": "Jacksonville",
+ "citySlug": "jacksonville",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Jacksonville area: Cruise America Jacksonville (Yulee) on US-17, Jacksonville RV Rentals, White Sparrow Caravan Co., One Adventure RV Rentals, and Go Green Outdoors Florida in Hilliard",
+ "lastUpdated": "2026-12-23",
+ "intro": "These Jacksonville-area listings were checked on operator-owned pages on December 23, 2026. Cruise America’s Jacksonville (Yulee) rental center operates at Southern Boat & RV Storage, 850700 US-17 in Yulee, north of Jacksonville (Monday–Friday 8:00 AM – 5:00 PM, Saturday 9:00 AM – 1:00 PM, closed Sunday). Jacksonville RV Rentals rents Class A, B and C motorhomes and travel trailers, with pickup near the I-95/I-295 corridor or delivery to places such as Hanna Park and the Jacksonville beaches. White Sparrow Caravan Co. is a delivery-only camper rental company serving Jacksonville and surrounding areas. One Adventure RV Rentals rents a 2021 Coachman Apex travel trailer near Jacksonville, with delivery or self-tow. Go Green Outdoors Florida, based in Hilliard, rents bunkhouse, toy hauler and fifth-wheel campers with delivery and setup or customer pickup. Jacksonville was chosen over Pittsburgh, PA, the other candidate: Pittsburgh’s verifiable operators on operator-owned pages were Cruise America’s Pittsburgh (Carnegie) rental center at 23 Chestnut St and Butler RV Center, which rents RVs from 196 Pittsburgh Road in Butler, north of Pittsburgh. Jacksonville therefore had more verifiable operators. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Jacksonville. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Jacksonville (Yulee)",
+   "category": "rv-rental",
+   "area": "US-17 in Yulee, Florida, north of Jacksonville; Cruise America titles this location “Jacksonville (Yulee), FL”",
+   "address": "850700 US-17, Yulee, FL 32097",
+   "phone": "(904) 849-1362",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/florida/jacksonville-yulee",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/florida/jacksonville-yulee",
+   "hours": {
+    "monday": "8:00 AM – 5:00 PM",
+    "tuesday": "8:00 AM – 5:00 PM",
+    "wednesday": "8:00 AM – 5:00 PM",
+    "thursday": "8:00 AM – 5:00 PM",
+    "friday": "8:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 1:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Cruise America Jacksonville (Yulee) location page, which lists the rental center as Southern Boat & RV Storage. Checked 2026-12-23."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The location page lists 30’ Large and 25’ Standard Class C motorhomes in its inventory. Open Saturdays 9:00 AM – 1:00 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcomed (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way, pet rules, or delivery.",
+   "feeNotes": "As listed on 2026-12-23 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Jacksonville (Yulee), FL location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/florida/jacksonville-yulee"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Jacksonville RV Rentals",
+   "category": "rv-rental",
+   "area": "Jacksonville, Florida; the home page says pickup is from its location in Jacksonville near the I-95/I-295 corridor",
+   "address": "Jacksonville, FL (no street address published)",
+   "phone": "+1 904-537-5219",
+   "website": "https://www.jacksonvillervrentals.com/",
+   "bookingUrl": "https://www.jacksonvillervrentals.com/book-rv-rentals-in-jacksonville-fl",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No office or pickup hours are published on the home, about, FAQ, contact or booking pages checked 2026-12-23."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "Locally run Jacksonville rental business offering Class A, Class C and Class B motorhomes plus large bunkhouse and small travel trailers. The home page says renters can pick up from its Jacksonville location near the I-95/I-295 corridor, and the booking page offers an “Airport Pickup” add-on for travelers flying into JAX.",
+   "offersNotes": "The home page says it delivers and sets up at Kathryn Abbey Hanna Park, Little Talbot Island and Fort Clinch State Park, and also delivers to Anastasia State Park in St. Augustine. The FAQ says it delivers all over the state as well as out of state to campgrounds and events. Pet rules and one-way rentals are not stated on the pages checked.",
+   "feeNotes": "No fee amounts are published on the pages checked (2026-12-23); the FAQ says each trip comes with 24/7 roadside assistance.",
+   "sources": [
+    {
+     "label": "Jacksonville RV Rentals home page",
+     "url": "https://www.jacksonvillervrentals.com/"
+    },
+    {
+     "label": "Jacksonville RV Rentals FAQ",
+     "url": "https://www.jacksonvillervrentals.com/faq"
+    },
+    {
+     "label": "Jacksonville RV Rentals booking page",
+     "url": "https://www.jacksonvillervrentals.com/book-rv-rentals-in-jacksonville-fl"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "White Sparrow Caravan Co. — Jacksonville (delivered campers)",
+   "category": "rv-rental",
+   "area": "Jacksonville, Florida, and surrounding areas (per its contact page)",
+   "address": "Jacksonville, FL and surrounding areas (no street address published; delivery only)",
+   "phone": "904-314-6095",
+   "website": "https://www.whitesparrowcaravanco.com/",
+   "bookingUrl": "https://www.whitesparrowcaravanco.com/book-now",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No office hours are published on the home, about, FAQ or contact pages checked 2026-12-23. The FAQ says delivery and pick-up times vary with the campground’s check-in and check-out times."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Full-service camper rental company offering redesigned, decorated campers. The FAQ says towing is not offered at this time (“Delivery only”).",
+   "offersNotes": "The FAQ says delivery and pick-up service is set up within Florida, and that pets are allowed only with approval before departure. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-23 on the White Sparrow FAQ: delivery and pick-up within 50 miles starts at $225 and is $4.00 per mile over 50 miles; pet fee $75 flat per trip; 2-night minimum, with a 3-night minimum for peak and holiday dates. A 50% reservation deposit (minimum $300) is charged at booking.",
+   "sources": [
+    {
+     "label": "White Sparrow Caravan Co. home page",
+     "url": "https://www.whitesparrowcaravanco.com/"
+    },
+    {
+     "label": "White Sparrow Caravan Co. FAQ",
+     "url": "https://www.whitesparrowcaravanco.com/faq"
+    },
+    {
+     "label": "White Sparrow Caravan Co. contact page",
+     "url": "https://www.whitesparrowcaravanco.com/contact-3"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "One Adventure RV Rentals — near Jacksonville",
+   "category": "rv-rental",
+   "area": "Near Jacksonville, Florida (per the contact page title); serves the North Florida/Jacksonville region",
+   "address": "Near Jacksonville, FL (no street address published)",
+   "phone": "(786) 423-6496 (call or text)",
+   "website": "https://www.oneadventurellc.com/",
+   "bookingUrl": "https://www.oneadventurellc.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No office or pickup hours are published on the home, FAQ, contact or extra-information pages checked 2026-12-23."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Florida-based rental business offering one travel trailer, a 2021 Coachman Apex 245BHS listed as accommodating up to 8 people. Renters who have towed before and have a 1/2 ton pickup can tow it themselves.",
+   "offersNotes": "The home page says delivery is offered up to 300 miles from Jacksonville, with a minimum 1-week stay for longer deliveries. The FAQ says pets are allowed. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-23 on the One Adventure FAQ fee list: cleaning and prep fee $100; refundable security damage deposit $800; pet fee $50 flat rate ($200 for undisclosed pets); dump fee $50 if tanks are not left empty; delivery within 50 miles $175, over 50 miles base rate plus $2.80 per mile (max 300 miles, requires at least a 7-day rental). The same FAQ’s delivery answer instead says “$2.6 per mile with a minimum of $150,” so confirm the delivery charge when booking.",
+   "sources": [
+    {
+     "label": "One Adventure RV Rentals home page",
+     "url": "https://www.oneadventurellc.com/"
+    },
+    {
+     "label": "One Adventure RV Rentals FAQ",
+     "url": "https://www.oneadventurellc.com/faqs"
+    },
+    {
+     "label": "One Adventure RV Rentals contact page",
+     "url": "https://www.oneadventurellc.com/contact-us"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Go Green Outdoors Florida — Hilliard (serves Jacksonville)",
+   "category": "rv-rental",
+   "area": "Hilliard, Florida, northwest of Jacksonville; says it serves Jacksonville and Northeast Florida",
+   "address": "Hilliard, FL (no street address published)",
+   "phone": "904-477-9983",
+   "website": "https://www.gogreenoutdoorsflorida.com/",
+   "bookingUrl": "https://www.gogreenoutdoorsflorida.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "No office or pickup hours are published on the home, about, pricing, services or rental process pages checked 2026-12-23. The rental process page says delivery and pickup are completed during daylight hours."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": true,
+    "delivery": true
+   },
+   "visitNotes": "Locally owned camper rental company based in Hilliard offering a family bunkhouse, a toy hauler and a luxury fifth wheel, with delivery and setup or customer pickup (“tow it yourself”).",
+   "offersNotes": "The home page says it provides camper rentals throughout Northeast Florida and into South Georgia, including Jacksonville, with delivery to campgrounds, festivals, motorsports facilities and events. The services page says pets are welcome, preferably small to mid-sized. One-way rentals are not mentioned.",
+   "feeNotes": "As listed on 2026-12-23 on the Go Green pricing page: bunkhouse or toy hauler $130 nightly, fifth wheel $170 nightly; prep fee $75; special events $250; tank clean out $75; generator $40/night. A $500 refundable security deposit is due three days before the rental (rental process page).",
+   "sources": [
+    {
+     "label": "Go Green Outdoors Florida home page",
+     "url": "https://www.gogreenoutdoorsflorida.com/"
+    },
+    {
+     "label": "Go Green Outdoors Florida pricing",
+     "url": "https://www.gogreenoutdoorsflorida.com/pricing"
+    },
+    {
+     "label": "Go Green Outdoors Florida services",
+     "url": "https://www.gogreenoutdoorsflorida.com/services"
+    },
+    {
+     "label": "Go Green Outdoors Florida rental process",
+     "url": "https://www.gogreenoutdoorsflorida.com/rental-process"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  }
+ ]
+}
