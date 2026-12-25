@@ -1,0 +1,26 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list RV rental dealers and depots, with pickup hours and one-way options only where the operator's own page says so. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/rvlastminute/): overview and the full list of cities covered
+- [Need an RV this weekend? How to find a last-minute RV rental](https://truekao1.github.io/rvlastminute/guides/need-an-rv-this-weekend-how-to-find-a-last-minute-rv-rental/)
+- [About {{site.name | safe}}](https://truekao1.github.io/rvlastminute/about/): how listings are chosen and checked
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/rvlastminute/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [TruckParkTonight](https://truekao1.github.io/truckparktonight/): where a big rig can park overnight near big metros
