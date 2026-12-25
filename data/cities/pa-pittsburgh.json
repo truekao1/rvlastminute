@@ -1,0 +1,94 @@
+{
+ "slug": "pa-pittsburgh",
+ "city": "Pittsburgh",
+ "citySlug": "pittsburgh",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "focus": "Pittsburgh area: Cruise America Pittsburgh (Carnegie) at 23 Chestnut St in Carnegie, and Butler RV Center rentals at 196 Pittsburgh Road in Butler, north of Pittsburgh",
+ "lastUpdated": "2026-12-24",
+ "intro": "These Pittsburgh-area listings were checked on operator-owned pages on December 24, 2026. Cruise America’s Pittsburgh (Carnegie) rental center, listed as 23JL LLC, is at 23 Chestnut St in Carnegie, southwest of Pittsburgh (Monday–Friday 8:30 AM – 5:00 PM, Saturday 9:00 AM – 1:00 PM, closed Sunday). Butler RV Center, which describes itself as serving Greater Pittsburgh and says it is about 30 minutes north of Pittsburgh off Route 8, rents RVs from 196 Pittsburgh Road in Butler (sales hours Monday–Friday 9:00 AM – 5:00 PM, Saturday 9:00 AM – 3:00 PM, closed Sunday). Virginia Beach, VA, was compared as the alternative candidate, but we could verify only one operator-owned rental business serving Virginia Beach (Compass and Code, a delivered-RV operator based in Hampton), so Pittsburgh had more verifiable operators. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Pittsburgh. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Pittsburgh (Carnegie)",
+   "category": "rv-rental",
+   "area": "Chestnut St in Carnegie, Pennsylvania, southwest of Pittsburgh; Cruise America titles this location “Pittsburgh (Carnegie), PA”",
+   "address": "23 Chestnut St, Carnegie, PA 15106",
+   "phone": "(412) 489-6557",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/pennsylvania/pittsburgh-carnegie",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/pennsylvania/pittsburgh-carnegie",
+   "hours": {
+    "monday": "8:30 AM – 5:00 PM",
+    "tuesday": "8:30 AM – 5:00 PM",
+    "wednesday": "8:30 AM – 5:00 PM",
+    "thursday": "8:30 AM – 5:00 PM",
+    "friday": "8:30 AM – 5:00 PM",
+    "saturday": "9:00 AM – 1:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Cruise America Pittsburgh (Carnegie) location page, which lists the rental center as 23JL LLC. Checked 2026-12-24."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The location page lists 30’ Large and 25’ Standard Class C motorhomes in its inventory. Open Saturdays 9:00 AM – 1:00 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcomed (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way, pet rules, or delivery.",
+   "feeNotes": "As listed on 2026-12-24 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Pittsburgh (Carnegie), PA location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/pennsylvania/pittsburgh-carnegie"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Butler RV Center — Rentals (Butler, north of Pittsburgh)",
+   "category": "rv-rental",
+   "area": "Pittsburgh Road in Butler, Pennsylvania; the dealer’s FAQ says it is just 30 minutes north of Pittsburgh off Route 8",
+   "address": "196 Pittsburgh Road, Butler, PA 16001",
+   "phone": "724-282-4161 (rental department)",
+   "website": "https://butlerrvcenter.com/rv-rental",
+   "bookingUrl": "https://butlerrvcenter.com/rv-rental",
+   "hours": {
+    "monday": "9:00 AM – 5:00 PM",
+    "tuesday": "9:00 AM – 5:00 PM",
+    "wednesday": "9:00 AM – 5:00 PM",
+    "thursday": "9:00 AM – 5:00 PM",
+    "friday": "9:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 3:00 PM",
+    "sunday": "Closed",
+    "notes": "Sales hours as published on the Butler RV Center site (Monday–Friday 9 AM – 5 PM, Saturday 9 AM – 3 PM, closed Sunday); separate rental-department hours are not published. The site header says evening hours are available by appointment. Checked 2026-12-24."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "Family-owned RV dealer that rents RVs in Western PA. The rental page says every rental unit is inspected by its certified technicians, a valid driver’s license is required for all renters, and no dewinterization is available November through March. Rentals are arranged through a rental inquiry form or by calling the rental department.",
+   "offersNotes": "The rental page says holiday weekends (Memorial Day, 4th of July, and Labor Day) require a minimum 4-day rental reservation. One-way rentals, pet rules, and delivery are not stated on the pages checked.",
+   "feeNotes": "No rental rates or fee amounts are published on the rental, FAQ or contact pages checked (2026-12-24).",
+   "sources": [
+    {
+     "label": "Butler RV Center RV rentals page",
+     "url": "https://butlerrvcenter.com/rv-rental"
+    },
+    {
+     "label": "Butler RV Center FAQ",
+     "url": "https://butlerrvcenter.com/faq"
+    },
+    {
+     "label": "Butler RV Center contact page",
+     "url": "https://butlerrvcenter.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ]
+}
