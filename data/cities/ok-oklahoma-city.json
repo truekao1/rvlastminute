@@ -1,0 +1,129 @@
+{
+ "slug": "ok-oklahoma-city",
+ "city": "Oklahoma City",
+ "citySlug": "oklahoma-city",
+ "state": "OK",
+ "stateName": "Oklahoma",
+ "focus": "Oklahoma City area: Cruise America Oklahoma City at 950 N Council Rd, Ron Hoover RV of Oklahoma City at 1600 E Reno Ave, and RentMyCampers at 14414 N. Lincoln Blvd in Edmond, north of Oklahoma City",
+ "lastUpdated": "2026-12-25",
+ "intro": "These Oklahoma City-area listings were checked on operator-owned pages on December 25, 2026. Cruise America’s Oklahoma City rental center, listed as Bigger Better Movers, is at 950 N Council Rd in west Oklahoma City (rentals Monday–Friday 8:30 AM – 5:00 PM, Saturday 8:30 AM – 2:00 PM, closed Sunday). Ron Hoover RV of Oklahoma City (formerly Lewis RV Center) rents motorhomes and travel trailers from 1600 E Reno Ave (sales hours Monday–Friday 9:00 AM – 6:00 PM, Saturday 9:00 AM – 5:00 PM, closed Sunday) and says rentals are only available for pickup in Oklahoma City. RentMyCampers rents travel trailers from 14414 N. Lincoln Blvd in Edmond, north of Oklahoma City, with pickup or delivery. We compared the other candidate metros: for Milwaukee we verified RV Great Lakes (Milwaukee) and Prosser RV (Sturtevant); for Raleigh we verified Cruise America Durham and Johnson’s Motorhome Rentals; and for Virginia Beach we verified Compass and Code Collective. Oklahoma City had the most verifiable operators. American Dream Vacations’ site still describes an Oklahoma City location, but its locations list no longer includes Oklahoma City and we could not find an address on its own pages, so it is not listed. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Oklahoma City. Prices and fees are labeled as listed on a date.",
+ "listings": [
+  {
+   "name": "Cruise America — Oklahoma City",
+   "category": "rv-rental",
+   "area": "N Council Rd in west Oklahoma City (73127)",
+   "address": "950 N Council Rd, Oklahoma City, OK 73127",
+   "phone": "(405) 595-9589",
+   "website": "https://www.cruiseamerica.com/rv-rental-locations/oklahoma/oklahoma-city",
+   "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/oklahoma/oklahoma-city",
+   "hours": {
+    "monday": "8:30 AM – 5:00 PM",
+    "tuesday": "8:30 AM – 5:00 PM",
+    "wednesday": "8:30 AM – 5:00 PM",
+    "thursday": "8:30 AM – 5:00 PM",
+    "friday": "8:30 AM – 5:00 PM",
+    "saturday": "8:30 AM – 2:00 PM",
+    "sunday": "Closed",
+    "notes": "Rental hours as published on the official Cruise America Oklahoma City location page, which lists the rental center as Bigger Better Movers. Checked 2026-12-25."
+   },
+   "flags": {
+    "oneWay": true,
+    "weekendHours": true,
+    "petFriendly": true,
+    "delivery": false
+   },
+   "visitNotes": "The location page lists 30’ Large and 25’ Standard Class C motorhomes in its inventory. Open Saturdays 8:30 AM – 2:00 PM; closed Sundays.",
+   "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcomed (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way, pet rules, or delivery.",
+   "feeNotes": "As listed on 2026-12-25 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way cancellations forfeit the reservation down payment.",
+   "sources": [
+    {
+     "label": "Cruise America Oklahoma City, OK location page",
+     "url": "https://www.cruiseamerica.com/rv-rental-locations/oklahoma/oklahoma-city"
+    },
+    {
+     "label": "Cruise America rental FAQs",
+     "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Ron Hoover RV of Oklahoma City (formerly Lewis RV Center) — Rentals",
+   "category": "rv-rental",
+   "area": "E Reno Ave in Oklahoma City (73117)",
+   "address": "1600 E Reno Ave, Oklahoma City, OK 73117",
+   "phone": "405-232-1800",
+   "website": "https://www.ronhooverrvs.com/rv-rentals",
+   "bookingUrl": "https://www.ronhooverrvs.com/rv-rentals",
+   "hours": {
+    "monday": "9:00 AM – 6:00 PM",
+    "tuesday": "9:00 AM – 6:00 PM",
+    "wednesday": "9:00 AM – 6:00 PM",
+    "thursday": "9:00 AM – 6:00 PM",
+    "friday": "9:00 AM – 6:00 PM",
+    "saturday": "9:00 AM – 5:00 PM",
+    "sunday": "Closed",
+    "notes": "Sales hours and parts & service hours as published on the Ron Hoover RV Oklahoma City dealership page (Monday–Friday 9:00 AM – 6:00 PM, Saturday 9:00 AM – 5:00 PM, Sunday closed); separate rental-department hours are not published. Checked 2026-12-25."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": true,
+    "petFriendly": false,
+    "delivery": false
+   },
+   "visitNotes": "RV dealer that rents motorhomes and travel trailers. The rentals page says RV rentals are only available for pickup in Oklahoma City. Rentals are arranged through a rental request or by contacting the dealership.",
+   "offersNotes": "The rental guide says a motorhome rental from Ron Hoover RV of Oklahoma City comes with prepaid mileage and prepaid generator hours, and asks renters to indicate on the rental request if they are traveling with an animal, without stating a pet policy for this location. One-way rentals and delivery are not stated on the pages checked.",
+   "feeNotes": "No rental rates or fee amounts are published on the rentals, rental guide or dealership pages checked (2026-12-25).",
+   "sources": [
+    {
+     "label": "Ron Hoover RV rentals in Oklahoma City page",
+     "url": "https://www.ronhooverrvs.com/rv-rentals"
+    },
+    {
+     "label": "Ron Hoover RV Oklahoma City dealership page",
+     "url": "https://www.ronhooverrvs.com/rv-dealer-oklahoma-city-lewis-rv-center"
+    },
+    {
+     "label": "Ron Hoover RV rental guide",
+     "url": "https://www.ronhooverrvs.com/rv-rental-guide"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "RentMyCampers (Edmond, north of Oklahoma City)",
+   "category": "rv-rental",
+   "area": "N. Lincoln Blvd in Edmond, Oklahoma, north of Oklahoma City (73013)",
+   "address": "14414 N. Lincoln Blvd, Edmond, OK 73013",
+   "phone": "405-408-8192",
+   "website": "https://rentmycampers.com/",
+   "bookingUrl": "https://rentmycampers.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The RentMyCampers site does not publish hours. Checked 2026-12-25."
+   },
+   "flags": {
+    "oneWay": false,
+    "weekendHours": false,
+    "petFriendly": false,
+    "delivery": true
+   },
+   "visitNotes": "Small travel trailer rental operator listing three trailers (2016 Wildwood X-Lite, 2017 Forest River Cruise Lite, 2018 Jayco Jay Flight SLX). The site says renters can pick up or have the trailer delivered, and that bookings are made through three booking websites linked from its Book Now button. All drivers must be at least 25 with a valid US driver’s license. The site lists an owner/manager.",
+   "offersNotes": "The site says cookware, linens and hookup equipment are provided and the trailer is fully insured for the trip. Pet rules and one-way rentals are not stated.",
+   "feeNotes": "As listed on 2026-12-25 on the RentMyCampers site: all units are non-smoking, and a $250 smoking fine is deducted from the security deposit if a unit has been smoked in. No nightly rates are published on the site.",
+   "sources": [
+    {
+     "label": "RentMyCampers official site",
+     "url": "https://rentmycampers.com/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ]
+}
