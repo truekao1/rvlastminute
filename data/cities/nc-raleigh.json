@@ -1,0 +1,129 @@
+{
+  "slug": "nc-raleigh",
+  "city": "Raleigh",
+  "citySlug": "raleigh",
+  "state": "NC",
+  "stateName": "North Carolina",
+  "focus": "Raleigh-Durham area: Cruise America and Johnson’s Motorhome Rentals at 5412 US-70 in Durham, and Johnson’s Motorhome Rentals in Benson",
+  "lastUpdated": "2026-12-26",
+  "intro": "These Raleigh-area listings were checked on operator-owned pages on December 26, 2026. None of the depots listed is in Raleigh itself. Cruise America’s Durham rental center, listed as Westside Rentals, and Johnson’s Motorhome Rentals’ travel trailer location share the address 5412 US-70 in Durham, west of Raleigh. Johnson’s Motorhome Rentals also has a motorhome location at 578 Old Roberts Rd, Space 150H, in Benson, southeast of Raleigh. East Coast RV Rentals, which publishes a Benson location without a street address, is not listed separately. We compared other candidate metros, including Virginia Beach, Providence, Milwaukee, Louisville and Richmond, and found fewer verifiable depots with published street addresses in each. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Raleigh. Prices and fees are labeled as listed on a date.",
+  "listings": [
+    {
+      "name": "Cruise America — Durham",
+      "category": "rv-rental",
+      "area": "US-70 in Durham (27705), west of Raleigh",
+      "address": "5412 US-70, Durham, NC 27705",
+      "phone": "(919) 384-8645",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/durham",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/durham",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "9:00 AM – 12:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official Cruise America Durham location page, which lists the rental center as Westside Rentals. Checked 2026-12-26."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "The location page lists 30’ Large and 25’ Standard Class C motorhomes in its inventory. Cruise America’s FAQ says customers must arrange their own transportation to and from the airport.",
+      "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcomed (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way, pet rules, or delivery.",
+      "feeNotes": "As listed on 2026-12-26 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way reservations require a $300 reservation down payment, which is not refundable upon confirmation.",
+      "sources": [
+        {
+          "label": "Cruise America Durham, NC location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/north-carolina/durham"
+        },
+        {
+          "label": "Cruise America rental FAQs",
+          "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Johnson’s Motorhome Rentals — Durham",
+      "category": "rv-rental",
+      "area": "US-70 in Durham (27705), west of Raleigh",
+      "address": "5412 US-70, Durham, NC 27705",
+      "phone": "(919) 908-4804",
+      "website": "https://www.johnsonmotorhomerentals.com/",
+      "bookingUrl": "https://www.johnsonmotorhomerentals.com/",
+      "hours": {
+        "monday": "9:00 AM – 6:00 PM",
+        "tuesday": "9:00 AM – 6:00 PM",
+        "wednesday": "9:00 AM – 6:00 PM",
+        "thursday": "9:00 AM – 6:00 PM",
+        "friday": "9:00 AM – 6:00 PM",
+        "saturday": "9:00 AM – 6:00 PM",
+        "sunday": "Returns by appointment only, 1:00 PM – 5:00 PM",
+        "notes": "Johnson’s policies page publishes hours of Mon–Sat 9am–6pm. Pick-ups are by appointment only Mon–Sat 2–6pm; returns are due by 11am Mon–Sat, and Sunday returns are by appointment only 1–5pm. Checked 2026-12-26."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "This Johnson’s location is for travel trailers. Johnson’s describes itself as an independently owned business in Garner serving Durham, Raleigh, Chapel Hill, Falls Lake, Jordan Lake and Clayton. Its Durham and Benson locations are two depots of the same business. All drivers must be at least 25 and provide a driver’s license and proof of insurance.",
+      "offersNotes": "Animals are permitted in some units only with prior approval. One-way rentals and delivery are not stated on the operator pages checked.",
+      "feeNotes": "As listed on 2026-12-26: refundable damage deposit $500, or $1,000 for motorhomes, due 48 hours before pickup; minimum $250 cleaning fee for smoking or for animals without prior approval; hitch rentals or adjustments $25 per camping trip; minimum $50 cleaning fee if the camper is not returned clean; $100 waste disposal fee if waste tanks are not empty upon return.",
+      "sources": [
+        {
+          "label": "Johnson’s Motorhome Rentals official site",
+          "url": "https://www.johnsonmotorhomerentals.com/"
+        },
+        {
+          "label": "Johnson’s Motorhome Rentals policies and info",
+          "url": "https://www.johnsonmotorhomerentals.com/policies-info/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Johnson’s Motorhome Rentals — Benson",
+      "category": "rv-rental",
+      "area": "Old Roberts Rd in Benson (27504), southeast of Raleigh",
+      "address": "578 Old Roberts Rd, Space 150H, Benson, NC 27504",
+      "phone": "(919) 908-4804",
+      "website": "https://www.johnsonmotorhomerentals.com/",
+      "bookingUrl": "https://www.johnsonmotorhomerentals.com/",
+      "hours": {
+        "monday": "9:00 AM – 6:00 PM",
+        "tuesday": "9:00 AM – 6:00 PM",
+        "wednesday": "9:00 AM – 6:00 PM",
+        "thursday": "9:00 AM – 6:00 PM",
+        "friday": "9:00 AM – 6:00 PM",
+        "saturday": "9:00 AM – 6:00 PM",
+        "sunday": "Returns by appointment only, 1:00 PM – 5:00 PM",
+        "notes": "Johnson’s policies page publishes hours of Mon–Sat 9am–6pm. Pick-ups are by appointment only Mon–Sat 2–6pm; returns are due by 11am Mon–Sat, and Sunday returns are by appointment only 1–5pm. Checked 2026-12-26."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "This Johnson’s location is for motorhomes. Johnson’s describes itself as an independently owned business in Garner serving Durham, Raleigh, Chapel Hill, Falls Lake, Jordan Lake and Clayton. Its Durham and Benson locations are two depots of the same business. All drivers must be at least 25 and provide a driver’s license and proof of insurance.",
+      "offersNotes": "Animals are permitted in some units only with prior approval. One-way rentals and delivery are not stated on the operator pages checked.",
+      "feeNotes": "As listed on 2026-12-26: refundable damage deposit $500, or $1,000 for motorhomes, due 48 hours before pickup; minimum $250 cleaning fee for smoking or for animals without prior approval; hitch rentals or adjustments $25 per camping trip; minimum $50 cleaning fee if the camper is not returned clean; $100 waste disposal fee if waste tanks are not empty upon return.",
+      "sources": [
+        {
+          "label": "Johnson’s Motorhome Rentals official site",
+          "url": "https://www.johnsonmotorhomerentals.com/"
+        },
+        {
+          "label": "Johnson’s Motorhome Rentals policies and info",
+          "url": "https://www.johnsonmotorhomerentals.com/policies-info/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ]
+}
