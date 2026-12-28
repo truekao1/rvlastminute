@@ -1,0 +1,121 @@
+{
+  "slug": "va-richmond",
+  "city": "Richmond",
+  "citySlug": "richmond",
+  "state": "VA",
+  "stateName": "Virginia",
+  "focus": "Richmond area: Cruise America in Richmond, Freedom RV Rentals in Ashland, and Scenic View RV farther east in West Point",
+  "lastUpdated": "2026-12-27",
+  "intro": "These Richmond-area listings were checked on operator-owned pages on December 27, 2026. Cruise America’s Richmond rental center, listed as Turner’s Auto Service, is on N Arthur Ashe Blvd in Richmond. Freedom RV Rentals in Ashland rents motorhomes and travel trailers and offers delivery anywhere in Virginia. Scenic View RV rents travel trailers from West Point, east of Richmond. We compared other candidate metros, including Virginia Beach, Providence, Milwaukee, Louisville and Memphis; Richmond had the most verifiable depots with published street addresses. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Richmond. Prices and fees are labeled as listed on a date.",
+  "listings": [
+    {
+      "name": "Cruise America — Richmond",
+      "category": "rv-rental",
+      "area": "N Arthur Ashe Blvd in Richmond (23230)",
+      "address": "3308 N Arthur Ashe Blvd., Richmond, VA 23230",
+      "phone": "(804) 658-1422",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/virginia/richmond",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/virginia/richmond",
+      "hours": {
+        "monday": "9:00 AM – 3:00 PM",
+        "tuesday": "9:00 AM – 3:00 PM",
+        "wednesday": "9:00 AM – 3:00 PM",
+        "thursday": "9:00 AM – 3:00 PM",
+        "friday": "9:00 AM – 3:00 PM",
+        "saturday": "9:00 AM – 12:00 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official Cruise America Richmond location page, which lists the rental center as Turner’s Auto Service. Checked 2026-12-27."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "The location page lists 30’ Large and 25’ Standard motorhomes in its Richmond inventory.",
+      "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcomed (customer cleans up after the pet or pays a cleaning fee). The location page itself does not mention one-way, pet rules, or delivery.",
+      "feeNotes": "As listed on 2026-12-27 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way reservations require a $300 reservation down payment, which is not refundable upon confirmation.",
+      "sources": [
+        {
+          "label": "Cruise America Richmond, VA location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/virginia/richmond"
+        },
+        {
+          "label": "Cruise America rental FAQs",
+          "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Freedom RV Rentals",
+      "category": "rv-rental",
+      "area": "Ashland (23005), north of Richmond",
+      "address": "11256 Old Telegraph Road, Ashland, VA 23005",
+      "phone": "804-798-3379",
+      "website": "https://freedomrv.com/",
+      "bookingUrl": "https://freedomrv.com/",
+      "hours": {
+        "monday": "9:00 AM – 5:00 PM",
+        "tuesday": "9:00 AM – 5:00 PM",
+        "wednesday": "9:00 AM – 5:00 PM",
+        "thursday": "9:00 AM – 5:00 PM",
+        "friday": "9:00 AM – 5:00 PM",
+        "saturday": "By appointment",
+        "sunday": "By appointment",
+        "notes": "The official website lists Monday–Friday 9am–5pm and says to call for an appointment after 5pm and on the weekend. Checked 2026-12-27."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": true
+      },
+      "visitNotes": "Rents drivable motorhomes and pull-behind travel trailers, including rentals for NASCAR races at Richmond Raceway.",
+      "offersNotes": "The official website says it offers delivery anywhere in Virginia, including setting up and later picking up a trailer. It does not mention one-way rentals or pet rules.",
+      "feeNotes": "Fees not published on the page checked.",
+      "sources": [
+        {
+          "label": "Freedom RV Rentals official website",
+          "url": "https://freedomrv.com/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Scenic View RV",
+      "category": "rv-rental",
+      "area": "West Point (23181), east of Richmond",
+      "address": "18727 Eltham Road, West Point, VA 23181",
+      "phone": "804-843-7222",
+      "website": "https://www.scenicviewrv.net/rv-rentals",
+      "bookingUrl": "https://www.scenicviewrv.net/rv-rentals",
+      "hours": {
+        "monday": "9:30 AM – 5:30 PM",
+        "tuesday": "9:30 AM – 5:30 PM",
+        "wednesday": "9:30 AM – 5:30 PM",
+        "thursday": "9:30 AM – 5:30 PM",
+        "friday": "9:30 AM – 5:30 PM",
+        "saturday": "9:00 AM – 1:00 PM",
+        "sunday": "Closed",
+        "notes": "Dealership hours published on the official rental page. The page also says the business will be open New Year’s Eve, closed New Year’s Day and open on 1/2/2027. Checked 2026-12-27."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "visitNotes": "Rents travel trailers and also offers long-term rentals.",
+      "offersNotes": "The rental page does not mention one-way rentals, pet rules or delivery.",
+      "feeNotes": "Fees not published on the page checked.",
+      "sources": [
+        {
+          "label": "Scenic View RV official rentals page",
+          "url": "https://www.scenicviewrv.net/rv-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ]
+}
