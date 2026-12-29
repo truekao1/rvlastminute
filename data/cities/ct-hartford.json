@@ -1,0 +1,133 @@
+{
+  "slug": "ct-hartford",
+  "city": "Hartford",
+  "citySlug": "hartford",
+  "state": "CT",
+  "stateName": "Connecticut",
+  "focus": "Hartford area: Cruise America in Enfield, Bolton Notch RV in Bolton, and Hitch and Go RV in Somers",
+  "lastUpdated": "2026-12-28",
+  "intro": "These Hartford-area listings were checked on operator-owned pages on December 28, 2026. All three are north or northeast of Hartford in Connecticut. Cruise America rents motorhomes from Enfield, Bolton Notch RV rents Class C motorhomes from Bolton, and Hitch and Go RV in Somers rents and delivers travel trailers and fifth wheels. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Hartford. Prices and fees are labeled as listed on a date.",
+  "listings": [
+    {
+      "name": "Cruise America — Hartford",
+      "category": "rv-rental",
+      "area": "Enfield (06082), north of Hartford",
+      "address": "150 Enfield St, Enfield, CT 06082",
+      "phone": "(860) 741-5999",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/connecticut/hartford",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/connecticut/hartford",
+      "hours": {
+        "monday": "8:00 AM – 5:30 PM",
+        "tuesday": "8:00 AM – 5:30 PM",
+        "wednesday": "8:00 AM – 5:30 PM",
+        "thursday": "8:00 AM – 5:30 PM",
+        "friday": "8:00 AM – 5:30 PM",
+        "saturday": "8:00 AM – 5:30 PM",
+        "sunday": "Closed",
+        "notes": "Rental hours as published on the official Cruise America Hartford location page, which lists the rental center as Global Events Rental. Checked 2026-12-28."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "The location page lists 30’ Large and 25’ Standard motorhomes in its Hartford inventory.",
+      "offersNotes": "Cruise America’s rental FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and restrictions, and that pets are welcomed (customer cleans up after the pet or pays a cleaning fee). The FAQ also says customers must arrange their own transportation to and from the airport.",
+      "feeNotes": "As listed on 2026-12-28 on the Cruise America rental FAQ: cleaning fee up to $250 if the unit is not returned in the condition received after a pet; estimated mileage is charged up front at 39¢ per mile (100 miles per night local, 250 miles per night one-way) and reconciled at return. One-way reservations require a $300 reservation down payment, which is not refundable upon confirmation.",
+      "sources": [
+        {
+          "label": "Cruise America Hartford, CT location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/connecticut/hartford"
+        },
+        {
+          "label": "Cruise America rental FAQs",
+          "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Bolton Notch RV — CT RV Rentals",
+      "category": "rv-rental",
+      "area": "Bolton (06043), northeast of Hartford",
+      "address": "17 Howard Rd., Bolton, CT 06043",
+      "phone": "(860) 645-8233",
+      "website": "https://www.certifiedonsiterv.com/rv-rentals",
+      "bookingUrl": "https://www.certifiedonsiterv.com/rv-rentals",
+      "hours": {
+        "monday": "8:30 AM – 4:30 PM",
+        "tuesday": "8:30 AM – 4:30 PM",
+        "wednesday": "8:30 AM – 4:30 PM",
+        "thursday": "8:30 AM – 4:30 PM",
+        "friday": "8:30 AM – 4:30 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Business hours published on the official rental page. Checked 2026-12-28."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "Certified On-Site RV Service operates under Bolton Notch RV. Its rental page offers three Class C motorhomes; the FAQ states a three-night minimum rental.",
+      "offersNotes": "The FAQ says the company does not offer one-way RV rentals. Dogs are allowed in all of its RVs, with a combined weight limit of 100 pounds for more than one dog; no other pets are permitted.",
+      "feeNotes": "As listed on 2026-12-28 on the official rental FAQ: $950 deposit; one-time deep cleaning fee of $89 per dog.",
+      "sources": [
+        {
+          "label": "Certified On-Site RV Service official rental page",
+          "url": "https://www.certifiedonsiterv.com/rv-rentals"
+        },
+        {
+          "label": "Certified On-Site RV Service rental FAQs",
+          "url": "https://www.certifiedonsiterv.com/rv-rental-questions"
+        },
+        {
+          "label": "Certified On-Site RV Service official website",
+          "url": "https://www.certifiedonsiterv.com/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Hitch and Go RV",
+      "category": "rv-rental",
+      "area": "Somers (06071), northeast of Hartford",
+      "address": "37 Beverly Drive, Somers, CT 06071",
+      "phone": "860-394-5746",
+      "website": "https://www.hitchandgorv.com/",
+      "bookingUrl": "https://www.hitchandgorv.com/rental-units.html",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official pages checked do not publish weekly pickup or office hours. Checked 2026-12-28."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": true,
+        "delivery": true
+      },
+      "visitNotes": "Rents travel trailers and fifth wheels. The terms of service say winter season rentals do not have running water, working toilets, or showers.",
+      "offersNotes": "The official website says it delivers and sets up campers, with delivery available across the Northeast. Its terms permit one small pet under 30 pounds.",
+      "feeNotes": "As listed on 2026-12-28 on the official terms of service: refundable security deposit of $1,500 for deliveries and $3,000 for clients towing units; cleaning fee up to $399 if the unit is not returned clean.",
+      "sources": [
+        {
+          "label": "Hitch and Go RV official website",
+          "url": "https://www.hitchandgorv.com/"
+        },
+        {
+          "label": "Hitch and Go RV terms of service",
+          "url": "https://www.hitchandgorv.com/terms-of-service.html"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ]
+}
