@@ -1,0 +1,94 @@
+{
+  "slug": "wi-milwaukee",
+  "city": "Milwaukee",
+  "citySlug": "milwaukee",
+  "state": "WI",
+  "stateName": "Wisconsin",
+  "focus": "Milwaukee area: RV Great Lakes in Milwaukee and Prosser RV in Sturtevant",
+  "lastUpdated": "2026-12-29",
+  "intro": "These Milwaukee-area listings were checked on operator-owned pages on December 29, 2026. RV Great Lakes rents Mercedes Benz RVs from Milwaukee and offers local and airport delivery. Prosser RV, south of Milwaukee in Sturtevant, rents travel trailers and a folding camper. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Milwaukee.",
+  "listings": [
+    {
+      "name": "RV Great Lakes — Milwaukee",
+      "category": "rv-rental",
+      "area": "Milwaukee (53211)",
+      "address": "1726 E Linnwood Ave, Milwaukee, WI 53211",
+      "phone": "(414) 214-0247",
+      "website": "https://www.rvgreatlakes.com/",
+      "bookingUrl": "https://www.rvgreatlakes.com/booknow",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "RV Great Lakes does not publish weekly pickup or office hours on its home page or contact page. Its home page says support is available 24/7 for customers already traveling; that is not a pickup schedule. Checked 2026-12-29."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": true,
+        "delivery": true
+      },
+      "visitNotes": "1726 E Linnwood Ave is listed as the company’s head office. The company rents Mercedes Benz RVs and lists RV capacity as sleeps 2–6.",
+      "offersNotes": "The home page is marked pet friendly and says renters can bring two little pets. It offers local and airport delivery (MKE, ORD, ATW, MSN). The company’s “What is included?” page lists kitchen, bed and bath, cleaning and outdoor supplies.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "RV Great Lakes home page",
+          "url": "https://www.rvgreatlakes.com/"
+        },
+        {
+          "label": "RV Great Lakes contact page",
+          "url": "https://www.rvgreatlakes.com/contact-us"
+        },
+        {
+          "label": "RV Great Lakes — what is included",
+          "url": "https://www.rvgreatlakes.com/whatsincluded"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Prosser RV — Sturtevant",
+      "category": "rv-rental",
+      "area": "Sturtevant (53177), south of Milwaukee",
+      "address": "13815 Leetsbir Rd, Sturtevant, WI 53177",
+      "phone": "262-898-2610",
+      "website": "https://www.prosserrv.com/rentals",
+      "bookingUrl": "https://www.prosserrv.com/rentals",
+      "hours": {
+        "monday": "8:30 AM – 4:00 PM",
+        "tuesday": "8:30 AM – 4:00 PM",
+        "wednesday": "8:30 AM – 4:00 PM",
+        "thursday": "Closed",
+        "friday": "Closed",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "The “Our Hours” table on Prosser RV’s rentals page shows Monday–Wednesday 8:30 am–4:00 pm and Thursday–Sunday Closed. The same page has a holiday hours banner: Dec. 21–23 & Dec. 28–30, 8:30 a.m.–4 p.m. CT; closed Dec. 24–27 & Dec. 31–Jan. 3. Confirm pickup hours with the dealer. Checked 2026-12-29."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": true
+      },
+      "visitNotes": "The rentals page lists an Aliner Ranger, a bunkhouse travel trailer and a large travel trailer for rent.",
+      "offersNotes": "Prosser RV’s rental pricing guide names Prosser RV among providers that offer delivery and pickup services within the Milwaukee area and other Wisconsin locations.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Prosser RV rentals page",
+          "url": "https://www.prosserrv.com/rentals"
+        },
+        {
+          "label": "Prosser RV rental pricing guide",
+          "url": "https://www.prosserrv.com/wisconsin-rv-rental-pricing-guide"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
