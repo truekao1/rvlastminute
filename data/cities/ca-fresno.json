@@ -1,0 +1,129 @@
+{
+  "slug": "ca-fresno",
+  "city": "Fresno",
+  "citySlug": "fresno",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "Fresno area: A Class RV in Fresno, Cruise America in Clovis, and RVs 4 Less in nearby Madera",
+  "lastUpdated": "2026-12-30",
+  "intro": "These listings were checked on operator-owned pages on December 30, 2026. A Class RV rents from Fresno, Cruise America has an RV rental center in Clovis, and RVs 4 Less is in Madera, a separate city included here as a nearby option. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Fresno.",
+  "listings": [
+    {
+      "name": "Cruise America — Fresno (Clovis)",
+      "category": "rv-rental",
+      "area": "Clovis (93612)",
+      "address": "707 Jefferson Avenue, Clovis, CA 93612",
+      "phone": "(559) 299-9603",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/california/fresno-clovis",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/california/fresno-clovis",
+      "hours": {
+        "monday": "7:00 AM – 4:00 PM",
+        "tuesday": "7:00 AM – 4:00 PM",
+        "wednesday": "7:00 AM – 4:00 PM",
+        "thursday": "7:00 AM – 4:00 PM",
+        "friday": "7:00 AM – 4:00 PM",
+        "saturday": "8:00 AM – 2:00 PM",
+        "sunday": "Closed",
+        "notes": "The Cruise America location page publishes these under “Rentals”. Checked 2026-12-30."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "Cruise America lists this RV Rental Center under the name Clovis Truck Rental. Its FAQ says customers must arrange their own transportation to and from the airport.",
+      "offersNotes": "Cruise America’s FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and some restrictions. Pets are welcomed; customers must clean up after their pet.",
+      "feeNotes": "As listed on 2026-12-30: Cruise America’s FAQ states a cleaning fee up to $250 if the unit is not returned in the condition received. One-way drop fees may vary by location, dates and vehicle availability.",
+      "sources": [
+        {
+          "label": "Cruise America Fresno (Clovis) location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/california/fresno-clovis"
+        },
+        {
+          "label": "Cruise America RV rental FAQs",
+          "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "A Class RV — Fresno",
+      "category": "rv-rental",
+      "area": "Fresno (93705)",
+      "address": "2557 W Cambridge Ave, Fresno, CA 93705",
+      "phone": "559-264-1920",
+      "website": "https://aclassrv.com/",
+      "bookingUrl": "https://aclassrv.com/",
+      "hours": {
+        "monday": "8:00 AM – 12:00 PM, 1:00 PM – 5:00 PM",
+        "tuesday": "8:00 AM – 12:00 PM, 1:00 PM – 5:00 PM",
+        "wednesday": "8:00 AM – 12:00 PM, 1:00 PM – 5:00 PM",
+        "thursday": "8:00 AM – 12:00 PM, 1:00 PM – 5:00 PM",
+        "friday": "8:00 AM – 12:00 PM, 1:00 PM – 5:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "The home page lists Monday–Friday 8.00–5.00, closed from 12pm–1pm for lunch, and Saturday–Sunday closed. Checked 2026-12-30."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": true
+      },
+      "visitNotes": "The company lists Class A and Class C motorhomes, travel trailers and toy haulers. It says all of its rental units are non-smoking.",
+      "offersNotes": "A Class RV offers delivery, setup and pickup. It also says complimentary airport service is available for one week rentals or more.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "A Class RV home page",
+          "url": "https://aclassrv.com/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "RVs 4 Less — Madera",
+      "category": "rv-rental",
+      "area": "Madera (93636), outside the Fresno metro",
+      "address": "14334 hwy 41, Madera, CA 93636",
+      "phone": "(559) 291-7848",
+      "website": "https://www.rvs4lessca.com/",
+      "bookingUrl": "https://www.rvs4lessca.com/en/rv-rentals/rent-now.cfm",
+      "hours": {
+        "monday": "8:30 AM – 5:00 PM",
+        "tuesday": "8:30 AM – 5:00 PM",
+        "wednesday": "8:30 AM – 5:00 PM",
+        "thursday": "8:30 AM – 5:00 PM",
+        "friday": "8:30 AM – 5:00 PM",
+        "saturday": "8:30 AM – 4:00 PM",
+        "sunday": "Closed",
+        "notes": "Sales & Rentals hours from the operator’s Hours and Location page. Checked 2026-12-30."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": false,
+        "delivery": false
+      },
+      "visitNotes": "This dealer is in Madera. The Hours and Location page, contact details and structured data give 14334 hwy 41, but the header of the operator’s pages shows 14234 hwy 41; confirm the address before visiting. The operator also publishes 559-822-7848 in its footer.",
+      "offersNotes": "The home page lists Class A and Class C rentals, travel trailers and toy haulers. For pets, the FAQ describes an “invisible pet rule”: bringing a pet doubles the security deposit, and the RV must be returned with no sign of a pet. The FAQ requires renters to provide full coverage insurance.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "RVs 4 Less home page",
+          "url": "https://www.rvs4lessca.com/"
+        },
+        {
+          "label": "RVs 4 Less hours and location",
+          "url": "https://www.rvs4lessca.com/en/about-us/map--hours.cfm"
+        },
+        {
+          "label": "RVs 4 Less rental FAQ",
+          "url": "https://www.rvs4lessca.com/en/rv-rentals/faq.cfm"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ]
+}
