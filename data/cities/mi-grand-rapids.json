@@ -1,0 +1,90 @@
+{
+  "slug": "mi-grand-rapids",
+  "city": "Grand Rapids",
+  "citySlug": "grand-rapids",
+  "state": "MI",
+  "stateName": "Michigan",
+  "focus": "Grand Rapids area: Cruise America in Cedar Springs and Dave’s RVs in Walker",
+  "lastUpdated": "2026-12-31",
+  "intro": "These listings were checked on operator-owned pages on December 31, 2026. Cruise America has an RV rental center in Cedar Springs, north of Grand Rapids, and Dave’s RVs rents from Walker. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Grand Rapids.",
+  "listings": [
+    {
+      "name": "Cruise America — Grand Rapids (Cedar Springs)",
+      "category": "rv-rental",
+      "area": "Cedar Springs (49319)",
+      "address": "12315 Northland Drive, Cedar Springs, MI 49319",
+      "phone": "(616) 696-0959",
+      "website": "https://www.cruiseamerica.com/rv-rental-locations/michigan/grand-rapids",
+      "bookingUrl": "https://www.cruiseamerica.com/rv-rental-locations/michigan/grand-rapids",
+      "hours": {
+        "monday": "10:00 AM – 5:00 PM",
+        "tuesday": "10:00 AM – 5:00 PM",
+        "wednesday": "10:00 AM – 5:00 PM",
+        "thursday": "10:00 AM – 5:00 PM",
+        "friday": "10:00 AM – 5:00 PM",
+        "saturday": "10:00 AM – 1:00 PM",
+        "sunday": "Closed",
+        "notes": "The Cruise America location page publishes these under “Rentals”. Checked 2026-12-31."
+      },
+      "flags": {
+        "oneWay": true,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "Cruise America lists this RV Rental Center under the name Michigan RV Rentals Plus. Its FAQ says customers must arrange their own transportation to and from the airport.",
+      "offersNotes": "Cruise America’s FAQ says one-way reservations are available between most rental centers by advance reservation only, subject to availability and some restrictions. Pets are welcomed; customers must clean up after their pet.",
+      "feeNotes": "As listed on 2026-12-31: Cruise America’s FAQ states a cleaning fee up to $250 if the unit is not returned in the condition received. One-way drop fees may vary by location, dates and vehicle availability.",
+      "sources": [
+        {
+          "label": "Cruise America Grand Rapids location page",
+          "url": "https://www.cruiseamerica.com/rv-rental-locations/michigan/grand-rapids"
+        },
+        {
+          "label": "Cruise America RV rental FAQs",
+          "url": "https://www.cruiseamerica.com/rv-rentals/renters-resources/rv-rental-faqs"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Dave’s RVs — Walker",
+      "category": "rv-rental",
+      "area": "Walker (49534)",
+      "address": "11450 3rd Ave NW, Walker, MI 49534",
+      "phone": "(616) 259-0031",
+      "website": "https://www.davesrvs.com/",
+      "bookingUrl": "https://www.davesrvs.com/",
+      "hours": {
+        "monday": "Pickup 3:00 PM – 7:00 PM",
+        "tuesday": "Pickup 3:00 PM – 7:00 PM",
+        "wednesday": "Pickup 3:00 PM – 7:00 PM",
+        "thursday": "Pickup 3:00 PM – 7:00 PM",
+        "friday": "Pickup 3:00 PM – 7:00 PM",
+        "saturday": "Pickup 3:00 PM – 7:00 PM",
+        "sunday": "No Sunday pickups",
+        "notes": "Published pickup times are 3 PM – 7 PM Monday through Saturday, scheduled in 2-hour increments. The FAQ lists drop-offs at 11 AM and says Sunday returns are okay but may be unsupervised. Times may vary or change based on staff availability. Checked 2026-12-31."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": true,
+        "petFriendly": true,
+        "delivery": false
+      },
+      "visitNotes": "Dave’s RVs asks renters to allow 60–90 minutes for orientation and paperwork.",
+      "offersNotes": "The operator rents its own fleet of Class B, Class C and Class A motorhomes and a toy hauler trailer. Its FAQ allows house-trained, well-mannered, non-shedding, hypoallergenic small to medium dogs of 60 lbs or less, with no cats. It offers shorter rentals during the off season, November through March.",
+      "feeNotes": "As listed on 2026-12-31: a $50 pet fee applies in addition to any other cleaning upgrades. Late drop-off may incur a minimum fee of $50 up to the cost of one night’s rental.",
+      "sources": [
+        {
+          "label": "Dave’s RVs contact page",
+          "url": "https://www.davesrvs.com/contact-us/"
+        },
+        {
+          "label": "Dave’s RVs FAQ",
+          "url": "https://www.davesrvs.com/faqs/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ]
+}
