@@ -1,0 +1,90 @@
+{
+  "slug": "al-birmingham",
+  "city": "Birmingham",
+  "citySlug": "birmingham",
+  "state": "AL",
+  "stateName": "Alabama",
+  "focus": "Birmingham area: Dufourfun RV in Leeds and Robbins RV Rental in Birmingham",
+  "lastUpdated": "2027-01-01",
+  "intro": "These listings were checked on operator-owned pages on January 1, 2027. Dufourfun RV is headquartered in Leeds, east of Birmingham, and offers visits by appointment only; Robbins RV Rental delivers and sets up campers from Birmingham. This is a short starting sample of verified operators, not a full inventory, and it does not cache live RV availability. Peer-to-peer platforms such as RVshare and Outdoorsy show live inventory for a specific weekend around Birmingham.",
+  "listings": [
+    {
+      "name": "Dufourfun RV & Luxury Vans — Leeds",
+      "category": "rv-rental",
+      "area": "Leeds (35094), east of Birmingham",
+      "address": "1072 Goldenrod St, Leeds, AL 35094",
+      "phone": "205.560.0408",
+      "website": "https://www.dufourfunrentals.com/",
+      "bookingUrl": "https://www.dufourfunrentals.com/rv-rental-alabama-georgia-tennessee-colorado-nationwide.html",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The contact page says headquarters visits are by appointment only. It does not publish hours by day. Checked 2027-01-01."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": true,
+        "delivery": true
+      },
+      "visitNotes": "Dufourfun lists its headquarters in Leeds, Alabama, as appointments only. Its rules and optional fees page states a minimum age of 25 for insurance purposes, while its RV rental page states 20; confirm the minimum age with the operator.",
+      "offersNotes": "Dufourfun rents RVs and luxury vans. Its rules page says most units are pet friendly and lists delivery and pickup as an add-on. No smoking or vaping is allowed.",
+      "feeNotes": "As listed on 2027-01-01: Dufourfun lists propane refill, tank dumping, and fuel refill charges if the RV is not returned as received, plus optional mileage and generator charges. It says prices and descriptions are available during checkout.",
+      "sources": [
+        {
+          "label": "Dufourfun contact page",
+          "url": "https://www.dufourfunrentals.com/contact.html"
+        },
+        {
+          "label": "Dufourfun RV rental page",
+          "url": "https://www.dufourfunrentals.com/rv-rental-alabama-georgia-tennessee-colorado-nationwide.html"
+        },
+        {
+          "label": "Dufourfun rules and optional fees",
+          "url": "https://www.dufourfunrentals.com/rules--optional-fees.html"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Robbins RV Rental — Birmingham",
+      "category": "rv-rental",
+      "area": "Birmingham, Alabama; street address not published",
+      "address": "Birmingham, AL",
+      "phone": "205.835.0260",
+      "website": "https://www.robbinsrvrental.com/",
+      "bookingUrl": "https://www.robbinsrvrental.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The website does not publish hours. Checked 2027-01-01."
+      },
+      "flags": {
+        "oneWay": false,
+        "weekendHours": false,
+        "petFriendly": false,
+        "delivery": true
+      },
+      "visitNotes": "Robbins lists Birmingham, AL, but does not publish a street address on its homepage.",
+      "offersNotes": "Robbins rents campers and offers delivery and setup at an RV park, campground or special event. Its listed delivery occasions include weddings, NASCAR races, NCAA tournaments and trips to the Gulf Coast beaches.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Robbins RV Rental homepage",
+          "url": "https://www.robbinsrvrental.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ]
+}
